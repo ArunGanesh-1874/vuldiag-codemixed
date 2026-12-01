@@ -1,0 +1,14 @@
+nohup: ignoring input
+08:50:12 DONE mbert hinglish_sentiment records=1319 orig=519 median_rel=0.0006 IG_ok(rel<0.05)=0.99 IG-vs-occlusion_spearman=0.36 time=4.7min
+08:54:37 DONE muril hinglish_sentiment records=1323 orig=523 median_rel=0.3277 IG_ok(rel<0.05)=0.11 IG-vs-occlusion_spearman=0.23 time=4.4min
+08:59:11 DONE xlmr  hinglish_sentiment records=1318 orig=518 median_rel=0.0018 IG_ok(rel<0.05)=0.95 IG-vs-occlusion_spearman=0.33 time=4.6min
+09:02:45 DONE mbert hinglish_hate      records=1133 orig=333 median_rel=0.0005 IG_ok(rel<0.05)=0.99 IG-vs-occlusion_spearman=0.35 time=3.6min
+09:05:54 DONE muril hinglish_hate      records=1118 orig=318 median_rel=0.2891 IG_ok(rel<0.05)=0.28 IG-vs-occlusion_spearman=0.17 time=3.1min
+09:09:04 DONE xlmr  hinglish_hate      records=1134 orig=334 median_rel=0.0026 IG_ok(rel<0.05)=0.97 IG-vs-occlusion_spearman=0.28 time=3.2min
+09:11:34 DONE mbert tamil_sentiment    records=1315 orig=515 median_rel=0.0007 IG_ok(rel<0.05)=0.99 IG-vs-occlusion_spearman=0.41 time=2.5min
+09:13:56 DONE muril tamil_sentiment    records=1297 orig=497 median_rel=0.0217 IG_ok(rel<0.05)=0.69 IG-vs-occlusion_spearman=0.54 time=2.4min
+09:16:12 DONE xlmr  tamil_sentiment    records=1295 orig=495 median_rel=0.0275 IG_ok(rel<0.05)=0.61 IG-vs-occlusion_spearman=0.44 time=2.3min
+09:18:48 DONE mbert tamil_offensive    records=1351 orig=551 median_rel=0.0003 IG_ok(rel<0.05)=0.99 IG-vs-occlusion_spearman=0.60 time=2.6min
+09:21:26 DONE muril tamil_offensive    records=1367 orig=567 median_rel=0.1654 IG_ok(rel<0.05)=0.29 IG-vs-occlusion_spearman=0.49 time=2.6min
+09:23:55 DONE xlmr  tamil_offensive    records=1349 orig=549 median_rel=0.0072 IG_ok(rel<0.05)=0.83 IG-vs-occlusion_spearman=0.57 time=2.5min
+09:23:55 ALL DONE in 38.4 min

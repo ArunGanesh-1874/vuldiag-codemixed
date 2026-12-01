@@ -1,0 +1,14 @@
+nohup: ignoring input
+06:17:32 DONE mbert hinglish_sentiment orig=662 layers=13 dim=768 time=0.1min
+06:17:38 DONE muril hinglish_sentiment orig=691 layers=13 dim=768 time=0.1min
+06:17:45 DONE xlmr  hinglish_sentiment orig=708 layers=13 dim=768 time=0.1min
+06:17:49 DONE mbert hinglish_hate      orig=337 layers=13 dim=768 time=0.1min
+06:17:52 DONE muril hinglish_hate      orig=325 layers=13 dim=768 time=0.1min
+06:17:56 DONE xlmr  hinglish_hate      orig=339 layers=13 dim=768 time=0.1min
+06:18:02 DONE mbert tamil_sentiment    orig=688 layers=13 dim=768 time=0.1min
+06:18:08 DONE muril tamil_sentiment    orig=658 layers=13 dim=768 time=0.1min
+06:18:14 DONE xlmr  tamil_sentiment    orig=634 layers=13 dim=768 time=0.1min
+06:18:22 DONE mbert tamil_offensive    orig=831 layers=13 dim=768 time=0.1min
+06:18:29 DONE muril tamil_offensive    orig=832 layers=13 dim=768 time=0.1min
+06:18:37 DONE xlmr  tamil_offensive    orig=830 layers=13 dim=768 time=0.1min
+06:18:37 ALL DONE in 1.2 min

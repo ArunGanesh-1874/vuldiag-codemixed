@@ -1,0 +1,13 @@
+model,task,f1_full,acc_full,f1_sample,n_sample,n_correct_sample
+mbert,hinglish_sentiment,0.6749,0.6713,0.6671,1000,662
+muril,hinglish_sentiment,0.6926,0.6893,0.6938,1000,691
+xlmr,hinglish_sentiment,0.7052,0.7013,0.7113,1000,708
+mbert,hinglish_hate,0.6751,0.6767,0.6751,498,337
+muril,hinglish_hate,0.6492,0.6526,0.6492,498,325
+xlmr,hinglish_hate,0.6807,0.6807,0.6807,498,339
+mbert,tamil_sentiment,0.5522,0.6968,0.5261,1000,688
+muril,tamil_sentiment,0.5222,0.6492,0.5284,1000,658
+xlmr,tamil_sentiment,0.5344,0.6301,0.5292,1000,634
+mbert,tamil_offensive,0.7563,0.8265,0.7754,1000,832
+muril,tamil_offensive,0.7663,0.8343,0.7708,1000,833
+xlmr,tamil_offensive,0.781,0.8303,0.7849,1000,831

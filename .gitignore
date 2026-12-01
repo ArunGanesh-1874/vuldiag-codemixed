@@ -1,0 +1,8 @@
+.hf_cache/
+models/
+results/hidden/
+embeddings/counter-fitted-vectors.txt
+embeddings/counter-fitted-vectors.txt.zip
+embeddings/embeddings.npy
+__pycache__/
+*.pyc

@@ -1,0 +1,1001 @@
+row_id,y,orig_text,n_words,n_eligible,n_changed,changes,adv_text,labse,queries,status,adv_pred,p_true_adv
+6,0,"""Nan arasiyalukku varuvathu urudhi"""""""""""" ithu 96 .... semma""",8.0,6.0,2.0,"[[7, ""semma\"""", ""smma\""""], [1, ""arasiyalukku"", ""araseeyalukku""]]","""Nan araseeyalukku varuvathu urudhi"""""""""""" ithu 96 .... smma""",0.9906482696533203,22.0,success,2.0,0.3354308605194092
+11,2,Entha movie ku award kodutha nalla irukum. Ellarume avaga avaga character valthu nadichu irukaga. Valthukal ellarukum.,,,,,,,,skipped_incorrect,,
+18,0,0:50 marriage tha pannitaye Arya. nalla iru.,,,,,,,,skipped_incorrect,,
+19,1,dae. anil kutti ellam uravituu ootungada,6.0,6.0,1.0,"[[5, ""ootungada"", ""otngda""]]",dae. anil kutti ellam uravituu otngda,0.9768933057785034,14.0,failed,1.0,0.8641592264175415
+21,1,"Trailer enna ,trending layae varala ?🤔 Ennachu !!",,,,,,,,skipped_incorrect,,
+33,2,"Indha Kadhai la Hero yaaru Villain yaaru... Orae kolapamaa iruke !?!? But mass movie 4 combo (ArunVj , STR , VJs , AravindSwamy)",,,,,,,,skipped_incorrect,,
+37,0,Vayasana kalathula unaku ethukuda intha vedatha vela,,,,,,,,skipped_incorrect,,
+50,0,"1st #NKP movie ponum Marana Waiting (#ThalaAjith movie ) nxt #comali movie ku ponum, nice trailer ya nallarkum nu ninaikuran",,,,,,,,skipped_incorrect,,
+52,2,Namba Achi Varum la ?....Varum Paru,6.0,5.0,1.0,"[[4, ""?....Varum"", ""?....Varuuum""]]",Namba Achi Varum la ?....Varuuum Paru,0.9942232370376587,12.0,failed,2.0,0.4380880296230316
+62,2,Ha ha ha ending... Rajinikanth total damage. Commentla vanthu katharungada..,,,,,,,,skipped_incorrect,,
+64,0,Vera level yaa Marana waiting for asuran,7.0,7.0,1.0,"[[2, ""yaa"", ""ya""]]",Vera level ya Marana waiting for asuran,0.9755377173423767,11.0,failed,0.0,0.8043036460876465
+66,0,vere level... katta waiting for THALAIVAR166,6.0,6.0,1.0,"[[3, ""waiting"", ""vaiting""]]",vere level... katta vaiting for THALAIVAR166,0.8380204439163208,14.0,failed,0.0,0.7653295397758484
+70,0,Padipa matum eduthuka mudiyathu Vera level deliver....,7.0,7.0,1.0,"[[6, ""deliver...."", ""deleever....""]]",Padipa matum eduthuka mudiyathu Vera level deleever....,0.9416441917419434,13.0,failed,0.0,0.5183840990066528
+88,1,Ommala... Ambuttu payalayum.. oda oda ... Adika porom... F**k politician,10.0,8.0,2.0,"[[2, ""payalayum.."", ""payalayuuum..""], [6, ""Adika"", ""Adka""]]",Ommala... Ambuttu payalayuuum.. oda oda ... Adka porom... F**k politician,0.9960927963256836,26.0,failed,1.0,0.876351535320282
+91,1,kena koothi....kullan surya....... kevalamana dialogues and bgm.....sure shit flop....... Sivakarthikeyan paathu kathuka.......,12.0,10.0,2.0,"[[8, ""flop......."", ""flp.......""], [11, ""kathuka......."", ""katthuka.......""]]",kena koothi....kullan surya....... kevalamana dialogues and bgm.....sure shit flp....... Sivakarthikeyan paathu katthuka.......,0.9782702922821045,22.0,failed,1.0,0.779224157333374
+93,2,Dhanush fans like here,,,,,,,,skipped_incorrect,,
+96,0,thirunelveli thala fans oru like podunga,6.0,6.0,1.0,"[[1, ""thala"", ""thhala""]]",thirunelveli thhala fans oru like podunga,0.98616623878479,13.0,failed,0.0,0.5805303454399109
+97,0,Vijay sethupathi fans hit like here,6.0,6.0,1.0,"[[5, ""here"", ""herre""]]",Vijay sethupathi fans hit like herre,0.9101443886756897,11.0,success,2.0,0.2338746190071106
+98,0,IPA namba enna panna porom.... Intha padatha FDFSla paaka porom.....,,,,,,,,skipped_incorrect,,
+104,0,Ilayaraja: Innoruthan pota music ah eduthu poduravan aanmaiyatravan... Beethoven: Ennaadhu??,,,,,,,,skipped_incorrect,,
+106,1,Dei yentha kabothi da dislike pannathu.....,6.0,6.0,1.0,"[[0, ""Dei"", ""Deee""]]",Deee yentha kabothi da dislike pannathu.....,0.9827336668968201,15.0,failed,1.0,0.8409444689750671
+107,1,Nadodigal 1 madiri ithu nala irukum pakalam nu irunthen. But trailer pathutu antha thought poiduchu. Aiya sami aala vidunga da.,20.0,18.0,4.0,"[[0, ""Nadodigal"", ""Nddgl""], [17, ""aala"", ""ala""], [15, ""Aiya"", ""Aiyaaa""], [2, ""madiri"", ""madir""]]",Nddgl 1 madir ithu nala irukum pakalam nu irunthen. But trailer pathutu antha thought poiduchu. Aiyaaa sami ala vidunga da.,0.944241464138031,43.0,success,2.0,0.46910563111305237
+108,0,Vidiya vidiya THALA ya paaka poravan mattum oru like ah podu,11.0,9.0,1.0,"[[8, ""like"", ""lik""]]",Vidiya vidiya THALA ya paaka poravan mattum oru lik ah podu,0.9592684507369995,15.0,success,2.0,0.22083692252635956
+111,1,Rajniku jalra pottu nadikka vandhavanlaam rajniya kalaaikuuraan. Ellaam neram dhaan.(nee Enna dhaan sonnaalum thalaikkanatha konjam kaatteeruppaara rajni ivlo periya statusukku ponadhukku appuram?),,,,,,,,skipped_incorrect,,
+118,0,Make it 800k fast... Speed up folks,7.0,4.0,1.0,"[[6, ""folks"", ""pholks""]]",Make it 800k fast... Speed up pholks,0.9284647107124329,9.0,success,2.0,0.22046086192131042
+121,0,Rangaraj Pandey rockzzzz🤗 Welcome to Tamil cinema,7.0,6.0,1.0,"[[3, ""Welcome"", ""Wlcme""]]",Rangaraj Pandey rockzzzz🤗 Wlcme to Tamil cinema,0.917341411113739,12.0,failed,0.0,0.7907792925834656
+122,0,You will see our RAGE in theaters. Thalaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa!!!!!!!!!!!,8.0,7.0,2.0,"[[6, ""theaters."", ""theaaters.""], [1, ""will"", ""weell""]]",You weell see our RAGE in theaaters. Thalaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa!!!!!!!!!!!,0.8780168294906616,21.0,failed,0.0,0.7723711729049683
+128,0,"#Thala nanum #Lawyer,thaan sema #mass sa iruku. #Goosebumps",8.0,6.0,2.0,"[[4, ""#mass"", ""#mss""], [3, ""sema"", ""semaa""]]","#Thala nanum #Lawyer,thaan semaa #mss sa iruku. #Goosebumps",0.9360155463218689,15.0,success,2.0,0.2993033826351166
+132,0,Waiting for Judgement day nerkonda paarvai Trailer Marana Mass THALAAAAAAAA.....‍,10.0,10.0,2.0,"[[8, ""Mass"", ""Mss""], [9, ""THALAAAAAAAA.....‍"", ""Thla.....‍""]]",Waiting for Judgement day nerkonda paarvai Trailer Marana Mss Thla.....‍,0.9172317981719971,20.0,success,2.0,0.17907272279262543
+136,0,summa solla kudathu summa theriiika vitttara da thalapathi,8.0,8.0,1.0,"[[7, ""thalapathi"", ""thaalapathi""]]",summa solla kudathu summa theriiika vitttara da thaalapathi,0.9933872818946838,16.0,success,1.0,0.11077380180358887
+138,0,Harishjayaraj music semma. I like it. Surya is back!!!,9.0,6.0,2.0,"[[2, ""semma."", ""smma.""], [0, ""Harishjayaraj"", ""Harrishjayaraj""]]",Harrishjayaraj music smma. I like it. Surya is back!!!,0.9795105457305908,19.0,failed,0.0,0.8359917402267456
+140,0,Iiiiiiiiiii Vijay sethupathi annna love you baby,7.0,7.0,1.0,"[[4, ""love"", ""lowe""]]",Iiiiiiiiiii Vijay sethupathi annna lowe you baby,0.9364192485809326,13.0,success,1.0,0.22930178046226501
+141,0,Vijaysethupathi anna fans like here,5.0,5.0,1.0,"[[4, ""here"", ""herre""]]",Vijaysethupathi anna fans like herre,0.8805058002471924,10.0,success,2.0,0.2347935438156128
+142,0,Gv is back .... Morayana theme ... Pesama. Ni again musicku vandhu gv,13.0,7.0,1.0,"[[9, ""again"", ""agn""]]",Gv is back .... Morayana theme ... Pesama. Ni agn musicku vandhu gv,0.9867502450942993,14.0,success,2.0,0.4231969714164734
+143,2,Ennada innum trend aagala SunPicture.... Published on 27th nnu varuthu ennada panni vachurukeengaa....,,,,,,,,skipped_incorrect,,
+145,0,Thala fan but karthi sema actor last kavalan siruthai nabagam varuthu brother nariya par maranthu erupanga,,,,,,,,skipped_incorrect,,
+151,0,Kaidhi won in DIWALI RACE BIGIL AH ADICHI ODAVITTACHU PA,,,,,,,,skipped_incorrect,,
+154,0,Vera level dialogues thala Vera level,6.0,6.0,1.0,"[[3, ""thala"", ""tala""]]",Vera level dialogues tala Vera level,0.9547509551048279,13.0,failed,0.0,0.8405722975730896
+157,0,Vera level but arya ku jodi saysha,,,,,,,,skipped_incorrect,,
+161,0,My Ajith anna love u na,6.0,3.0,1.0,"[[3, ""love"", ""lov""]]",My Ajith anna lov u na,0.9688160419464111,9.0,failed,0.0,0.7860739231109619
+163,0,Sema mass thala neenga eppavum nalla irukanum god bless you thala,11.0,11.0,2.0,"[[8, ""bless"", ""blless""], [0, ""Sema"", ""Semaa""]]",Semaa mass thala neenga eppavum nalla irukanum god blless you thala,0.9234075546264648,20.0,failed,0.0,0.7196446657180786
+178,0,well i like 24 better sorry vijay,,,,,,,,skipped_incorrect,,
+179,0,Yogi innamum 18 flim upcoming project,6.0,5.0,1.0,"[[4, ""upcoming"", ""oopcoming""]]",Yogi innamum 18 flim oopcoming project,0.9599320888519287,11.0,success,1.0,0.22440896928310394
+180,1,Padatha takkunu release panni udunga pa... Wait panna mudila...,9.0,8.0,1.0,"[[3, ""panni"", ""pann""]]",Padatha takkunu release pann udunga pa... Wait panna mudila...,0.9930531978607178,15.0,success,2.0,0.3969445526599884
+181,0,From pk fans never ever give up kekaaaaaaaa,8.0,6.0,1.0,"[[3, ""never"", ""nevver""]]",From pk fans nevver ever give up kekaaaaaaaa,0.9574069976806641,11.0,success,1.0,0.25906902551651
+191,0,Ehh... Ithu 96 yaaru yematha paakura 🤣🤣🤣🤣 loved that dialogue Thalaivar paatharanu therlaye,,,,,,,,skipped_incorrect,,
+193,0,yappa varumnu solla numa vara vandi ya narattula sari ya varum bairava,12.0,10.0,1.0,"[[10, ""varum"", ""warum""]]",yappa varumnu solla numa vara vandi ya narattula sari ya warum bairava,0.9743237495422363,17.0,success,2.0,0.26732876896858215
+195,0,Naan kuda “silai thiruttu” padam nu nenachitan!,,,,,,,,skipped_incorrect,,
+200,1,Intha bgm mobile la piano app use panna athula varum,10.0,9.0,2.0,"[[4, ""piano"", ""pian""], [1, ""bgm"", ""bggm""]]",Intha bggm mobile la pian app use panna athula varum,0.9049599766731262,17.0,success,2.0,0.43395012617111206
+201,0,Super maass movie.. love you thalaivar,6.0,6.0,1.0,"[[4, ""you"", ""yooo""]]",Super maass movie.. love yooo thalaivar,0.9680182933807373,11.0,failed,0.0,0.8976135849952698
+206,0,Yarlam ipo vara pakkura hit,5.0,5.0,1.0,"[[4, ""hit"", ""heet""]]",Yarlam ipo vara pakkura heet,0.8051465749740601,9.0,success,1.0,0.09329346567392349
+207,1,56k dislike vairu pathi yeriyuthu vj fans ku ...savunga da...,10.0,7.0,2.0,"[[1, ""dislike"", ""dslke""], [9, ""da..."", ""daa...""]]",56k dslke vairu pathi yeriyuthu vj fans ku ...savunga daa...,0.909838080406189,14.0,failed,1.0,0.5165317058563232
+208,2,Ellam nalla irunthuchu athuenna mersalpadatha paathu unaku sirippu punda,,,,,,,,skipped_incorrect,,
+211,0,Dislike panna eppadi dhN manasu varudho🤕🤕,,,,,,,,skipped_incorrect,,
+214,0,Padam vetri pera ... Valthukkal from ... Chidambaram,8.0,6.0,2.0,"[[4, ""Valthukkal"", ""Valthookkal""], [1, ""vetri"", ""vetriii""]]",Padam vetriii pera ... Valthookkal from ... Chidambaram,0.9618934988975525,20.0,success,1.0,0.2238672822713852
+217,0,ha ha ha ha I'm waiting!!!!,6.0,1.0,1.0,"[[5, ""waiting!!!!"", ""waeeting!!!!""]]",ha ha ha ha I'm waeeting!!!!,0.9344972968101501,9.0,success,1.0,0.19496554136276245
+224,0,Olunga mariyathiya oodiipoidu therinje nadakura thappaa puthusaa solluraru,,,,,,,,skipped_incorrect,,
+232,2,5.4 million just 4 days Singam da,7.0,5.0,1.0,"[[4, ""days"", ""daaays""]]",5.4 million just 4 daaays Singam da,0.9655274748802185,11.0,success,1.0,0.41954249143600464
+237,0,Adengappa 🤔🤔🤔 Verithanama illa irukku,,,,,,,,skipped_incorrect,,
+246,0,bhairava kola maaasss fans made video...vijay fans must watch,9.0,8.0,1.0,"[[7, ""must"", ""moost""]]",bhairava kola maaasss fans made video...vijay fans moost watch,0.9049684405326843,13.0,success,2.0,0.2392462193965912
+257,1,Mannum engaldhu ponnum engaldhu evanacham Kai vatchiga chettiyarga unga Thalaya eduthuruvo,11.0,11.0,1.0,"[[10, ""eduthuruvo"", ""edthrvo""]]",Mannum engaldhu ponnum engaldhu evanacham Kai vatchiga chettiyarga unga Thalaya edthrvo,0.9881893396377563,19.0,success,2.0,0.3436743915081024
+258,1,loose pasangala heroin set ye agala da ava paithiya kari mari reaction kudukara kelvalama iruku as like animated movie...don't you have Brain to think,24.0,20.0,5.0,"[[21, ""Brain"", ""Brrain""], [3, ""set"", ""seeet""], [0, ""loose"", ""lse""], [20, ""have"", ""hawe""], [6, ""da"", ""daa""]]",lse pasangala heroin seeet ye agala daa ava paithiya kari mari reaction kudukara kelvalama iruku as like animated movie...don't you hawe Brrain to think,0.8930694460868835,41.0,failed,1.0,0.5058704614639282
+259,1,Ajit u are not made for remake,7.0,6.0,1.0,"[[3, ""not"", ""nooot""]]",Ajit u are nooot made for remake,0.8916147351264954,9.0,failed,1.0,0.5314105153083801
+260,0,End la vachan paaru thalaivaruke aapu.... ROFl max,8.0,7.0,2.0,"[[6, ""ROFl"", ""Rfl""], [4, ""thalaivaruke"", ""thalaivarooke""]]",End la vachan paaru thalaivarooke aapu.... Rfl max,0.946538507938385,22.0,success,2.0,0.3453521132469177
+273,1,"Parota soori ya mattum potraadheenga, nalla irukura padathayum naasamaakiduvaan",9.0,8.0,1.0,"[[1, ""soori"", ""sooree""]]","Parota sooree ya mattum potraadheenga, nalla irukura padathayum naasamaakiduvaan",0.9897507429122925,15.0,success,2.0,0.2244836539030075
+280,0,Padam vetri pera valthukal Brahmins samuthayathin valthukal,7.0,7.0,1.0,"[[6, ""valthukal"", ""valthukaaal""]]",Padam vetri pera valthukal Brahmins samuthayathin valthukaaal,0.9966931343078613,15.0,failed,0.0,0.8790319561958313
+281,0,NGK teasar ku equal ah iruku,,,,,,,,skipped_incorrect,,
+286,0,Athulya and anjali look like sisters,,,,,,,,skipped_incorrect,,
+287,1,Emppa Ajith fans vonga kadama unarchikku oru alve illaya?... Naanga likes podrathukku mulikkiromo illayo.. neenga Unlike panrathukku mulichirukeengalae...,,,,,,,,skipped_incorrect,,
+291,0,Surya anna nenga vera level my god,7.0,6.0,1.0,"[[1, ""anna"", ""ana""]]",Surya ana nenga vera level my god,0.9623773097991943,11.0,failed,0.0,0.899478554725647
+295,2,viswasam ula manithan ku viswasam katuvom,6.0,5.0,1.0,"[[0, ""viswasam"", ""viswasaaam""]]",viswasaaam ula manithan ku viswasam katuvom,0.9909462928771973,13.0,success,0.0,0.36136385798454285
+298,2,Next super star suriya annan after rajini Sir,,,,,,,,skipped_incorrect,,
+305,0,lite a batman bike sound ketta maari irukke....🤔🤔🤔,,,,,,,,skipped_incorrect,,
+308,0,1m likes hit pannnnum bro 5hr kullla,7.0,5.0,1.0,"[[2, ""hit"", ""hiiit""]]",1m likes hiiit pannnnum bro 5hr kullla,0.9666363000869751,9.0,success,2.0,0.37521326541900635
+312,0,"Thalaivar oda verithanamana Fan da nanu, Enake antha scene ah pakum bothu siripa adaka mudiyala da",,,,,,,,skipped_incorrect,,
+315,1,"ALWAYS KINGGG OF YOU TUBE,evanum mothanumnu nenachalum avanukku Manda bathirammm",,,,,,,,skipped_incorrect,,
+320,0,Yenga anna yeppov super hero dhan,6.0,6.0,1.0,"[[5, ""dhan"", ""dhaaan""]]",Yenga anna yeppov super hero dhaaan,0.9848008155822754,12.0,failed,0.0,0.524587094783783
+322,0,rangaraj pandey fans like,4.0,4.0,1.0,"[[0, ""rangaraj"", ""rngrj""]]",rngrj pandey fans like,0.9058566689491272,10.0,failed,0.0,0.7312259078025818
+323,0,Semma mass trailer for rajni fans,6.0,6.0,1.0,"[[4, ""rajni"", ""rajnee""]]",Semma mass trailer for rajnee fans,0.9845420718193054,14.0,failed,0.0,0.8215562105178833
+326,0,Sk veriyans like podunga... Trending #1 power of SK,9.0,5.0,2.0,"[[3, ""podunga..."", ""podoonga...""], [4, ""Trending"", ""Trrending""]]",Sk veriyans like podoonga... Trrending #1 power of SK,0.9306879043579102,16.0,failed,0.0,0.43966326117515564
+330,0,Kadhal ennum mundru solli munru yugagal irupadhai kaanbithadhu azhagu,,,,,,,,skipped_incorrect,,
+332,0,Kaala na mass aah irukkanum Kaali na massum classsum irukkanum,,,,,,,,skipped_incorrect,,
+335,1,semma comedy ya irukan ajith kelavan,,,,,,,,skipped_incorrect,,
+336,0,semaaaaaaaaaaaaaaaaaaaa !!!!!!!!!! thalaiva iam waiting,5.0,4.0,1.0,"[[0, ""semaaaaaaaaaaaaaaaaaaaa"", ""semaaaaaaaaaaaaaaaaaaaaaa""]]",semaaaaaaaaaaaaaaaaaaaaaa !!!!!!!!!! thalaiva iam waiting,0.9992216229438782,10.0,failed,0.0,0.8218349814414978
+339,0,Thalaivaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa....... thirikkkkkkkkkavitttttttttta...........Kickoff haters.....marana masssssssssssssssssss thalaivaaaa...Ummmmmmmmmmmmmmmmmmmmmmmmmaaaaaa loveeeeeee u lotttttttttt thalaivaa...can't wait anymore......,11.0,6.0,2.0,"[[9, ""wait"", ""wet""], [3, ""masssssssssssssssssss"", ""msssssssssssssssssss""]]",Thalaivaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa....... thirikkkkkkkkkavitttttttttta...........Kickoff haters.....marana msssssssssssssssssss thalaivaaaa...Ummmmmmmmmmmmmmmmmmmmmmmmmaaaaaa loveeeeeee u lotttttttttt thalaivaa...can't wet anymore......,0.9596465826034546,16.0,failed,0.0,0.749466598033905
+340,0,pangaaligala intha vegam paththaathu innum vegama likes ah therika vidunka,10.0,9.0,1.0,"[[0, ""pangaaligala"", ""panngaaligala""]]",panngaaligala intha vegam paththaathu innum vegama likes ah therika vidunka,0.9775737524032593,17.0,success,2.0,0.3730200529098511
+343,1,BGM engeyo ketta mathiri irukk.. veeram,6.0,6.0,1.0,"[[2, ""ketta"", ""kett""]]",BGM engeyo kett mathiri irukk.. veeram,0.9962629079818726,12.0,success,2.0,0.36473798751831055
+347,2,Tamil acters kerala star value 1 vijay 2 surya 3 rajani 4 vikram 5 dhanush 6 vijay sethupathi Then only ajith,21.0,15.0,4.0,"[[12, ""vikram"", ""veekram""], [8, ""surya"", ""soorya""], [14, ""dhanush"", ""dhanoosh""], [2, ""kerala"", ""kerrala""]]",Tamil acters kerrala star value 1 vijay 2 soorya 3 rajani 4 veekram 5 dhanoosh 6 vijay sethupathi Then only ajith,0.9739258289337158,40.0,failed,2.0,0.6467154622077942
+350,2,00:50 nejamave saayeesha athe expression kaati iruntha nalla irukkum,9.0,8.0,1.0,"[[6, ""iruntha"", ""irunth""]]",00:50 nejamave saayeesha athe expression kaati irunth nalla irukkum,0.9921248555183411,17.0,success,0.0,0.4122902452945709
+352,0,Vera Level Sirappana Sambavam Erukku Pongaluku!!!!,6.0,6.0,1.0,"[[1, ""Level"", ""Leveeel""]]",Vera Leveeel Sirappana Sambavam Erukku Pongaluku!!!!,0.9138223528862,11.0,success,2.0,0.3056047260761261
+354,1,"Dai thavudiya pasangala Rajini pesama padathuku vilamparam kuda thada mudiyala,96 la unka kita sonnara thavudiya",15.0,14.0,3.0,"[[0, ""Dai"", ""De""], [7, ""kuda"", ""kda""], [8, ""thada"", ""thda""]]","De thavudiya pasangala Rajini pesama padathuku vilamparam kda thda mudiyala,96 la unka kita sonnara thavudiya",0.9793654680252075,32.0,failed,1.0,0.5641428232192993
+363,0,Thala irukum pothu ethuvum nadakathu. Thala kaakum pothu erumbum thudikathu. Thala Tucker doi,,,,,,,,skipped_incorrect,,
+366,0,Wow Surya Annan Kappan Teaser Mass,6.0,6.0,1.0,"[[5, ""Mass"", ""Mss""]]",Wow Surya Annan Kappan Teaser Mss,0.9011625051498413,10.0,success,1.0,0.2151336967945099
+367,0,God of bgm Yuvan mass Yuvan gethu Yuvan bhaktargal hit like,11.0,10.0,2.0,"[[4, ""mass"", ""maaass""], [5, ""Yuvan"", ""Yuwan""]]",God of bgm Yuvan maaass Yuwan gethu Yuvan bhaktargal hit like,0.9616361856460571,20.0,failed,0.0,0.5667619705200195
+370,0,"Semma , serupadi to Seeman and crooks",,,,,,,,skipped_incorrect,,
+376,0,Graphics sari illa nu solrathukune oru gang suthum parunga,,,,,,,,skipped_incorrect,,
+377,2,vj ku only love and love ah kapathura mv mattum tan set aagum thuuuuuuuuu,,,,,,,,skipped_incorrect,,
+379,1,Ne thalabathita mokka vanga readya iru d,7.0,5.0,1.0,"[[2, ""mokka"", ""mokkaa""]]",Ne thalabathita mokkaa vanga readya iru d,0.9894478917121887,10.0,success,2.0,0.2740669548511505
+381,0,Nee vaa Thalaiva Inna adichukka aalu illa I am rajinified u r back Thalaiva,14.0,10.0,2.0,"[[13, ""Thalaiva"", ""Thaleva""], [9, ""rajinified"", ""razinified""]]",Nee vaa Thalaiva Inna adichukka aalu illa I am razinified u r back Thaleva,0.9692680239677429,27.0,success,2.0,0.2993987202644348
+393,0,Mairu Mathiri irukunu solravan hit like Wasted Pink,,,,,,,,skipped_incorrect,,
+406,0,When 2:30 comes.. I felt like sivakarthikeyan.. (mass ka bap rajani sir),,,,,,,,skipped_incorrect,,
+409,1,engada bigil illama neenga mattum adringa,6.0,6.0,1.0,"[[1, ""bigil"", ""beegil""]]",engada beegil illama neenga mattum adringa,0.9586541652679443,11.0,failed,1.0,0.7595958113670349
+411,0,Therikke fans hit like arjun sir,6.0,6.0,1.0,"[[5, ""sir"", ""seer""]]",Therikke fans hit like arjun seer,0.9559546709060669,10.0,failed,0.0,0.45305633544921875
+418,0,action comedy padam nu expect panivardhingada .. aprom Nalla padathoda name kettu poidum .. Idhu AZHAGANA KAAVIYAM amathi porumai rasanai mukkiyam cinema lovers ku nala virundhu,,,,,,,,skipped_incorrect,,
+420,0,views getting blocked hahaha thalaiva...trending ava podhu...,,,,,,,,skipped_incorrect,,
+422,0,Semma trailer ...last dialogue superb,5.0,5.0,1.0,"[[4, ""superb"", ""supeeerb""]]",Semma trailer ...last dialogue supeeerb,0.9341907501220703,10.0,failed,0.0,0.6623077988624573
+423,0,N k p Thala mass da,6.0,3.0,1.0,"[[4, ""mass"", ""maass""]]",N k p Thala maass da,0.8715530037879944,7.0,success,1.0,0.3264734148979187
+425,2,"""Brammanuku moonu thala, muruganuku aaru thala, Ravananuku pathu thala, Indha oolagathukae orae thala, namma """"Ultimate Star"""".. Vivegam vaera level, evanum touch panna mudiyadhu.......""",,,,,,,,skipped_incorrect,,
+429,0,Vayase aagala pa.. ena effort chanceless.. 🤙,7.0,5.0,1.0,"[[4, ""effort"", ""effrt""]]",Vayase aagala pa.. ena effrt chanceless.. 🤙,0.9110317230224609,10.0,success,1.0,0.30116480588912964
+436,0,Gv prakash Anna bgm vera level,6.0,5.0,1.0,"[[2, ""Anna"", ""Ana""]]",Gv prakash Ana bgm vera level,0.9778578281402588,14.0,failed,0.0,0.8410778641700745
+443,0,Telugu pawan kalyan Fan wish to,6.0,5.0,1.0,"[[3, ""Fan"", ""Faaan""]]",Telugu pawan kalyan Faaan wish to,0.9259840250015259,10.0,failed,0.0,0.46945279836654663
+444,0,Varalam vaa Bairavaa🤘#Superstar... theri Mass.....#Bairavaa #Vijay,6.0,4.0,1.0,"[[0, ""Varalam"", ""Waralam""]]",Waralam vaa Bairavaa🤘#Superstar... theri Mass.....#Bairavaa #Vijay,0.9973472952842712,10.0,failed,0.0,0.8750954270362854
+449,0,kabali record ah break pannum bairava record. Eppa break pannumnu sollanuma....,,,,,,,,skipped_incorrect,,
+453,2,1996 la Rajini arasiyal ku varen sollala Amma Jayalalitha ku against a voice koduthaar. Aana innum 16 varusham ponna kuda stalin kollu peran ku kundi kazhuvittu oru tamil koottam thiriyum,,,,,,,,skipped_incorrect,,
+454,0,Mani ratnam sir u are a legend,7.0,5.0,1.0,"[[4, ""are"", ""aare""]]",Mani ratnam sir u aare a legend,0.9232720136642456,10.0,failed,0.0,0.7305108308792114
+458,0,Padam verithanam nu solranvanga like pannunga,6.0,5.0,1.0,"[[4, ""like"", ""lik""]]",Padam verithanam nu solranvanga lik pannunga,0.951970636844635,11.0,success,1.0,0.18346481025218964
+460,0,movie vatri bara Thala racigar zarbaga vazzthugal,7.0,7.0,1.0,"[[6, ""vazzthugal"", ""vazzthugaaal""]]",movie vatri bara Thala racigar zarbaga vazzthugaaal,0.9921326041221619,16.0,failed,0.0,0.7096097469329834
+464,2,Ennada picha karathanam ithu beethoven music and plant vs zombies music ah apdiye suttu vachirukan palayarajaaaa🤣🤣🤣🤣🤣,,,,,,,,skipped_incorrect,,
+469,0,Hit a like for Rajni Sir,6.0,5.0,1.0,"[[5, ""Sir"", ""Sr""]]",Hit a like for Rajni Sr,0.945040762424469,9.0,failed,0.0,0.4187021851539612
+471,0,tharumaru ia m waiting vera level marana mangam mayam super,10.0,8.0,2.0,"[[9, ""super"", ""supeeer""], [4, ""vera"", ""vra""]]",tharumaru ia m waiting vra level marana mangam mayam supeeer,0.9647717475891113,19.0,failed,0.0,0.573111891746521
+479,0,"Oruthara mela nenga viswasam katrathukaga,inoruthara yen asinga paduthuringa....... Sema",9.0,8.0,2.0,"[[7, ""paduthuringa......."", ""paduthuring.......""], [8, ""Sema"", ""Semaa""]]","Oruthara mela nenga viswasam katrathukaga,inoruthara yen asinga paduthuring....... Semaa",0.9894165992736816,22.0,success,2.0,0.23521576821804047
+480,1,96 movie kku ilayaraja music potta song use pannitten ennu solli Govind vasantha aanmai thanam illadhavan endru sonna ivar... ippo yaarode music eduthu pottu avar peru vachirukken endru theriyitha,,,,,,,,skipped_incorrect,,
+481,0,E A C T I O N,7.0,0.0,0.0,[],E A C T I O N,1.0,0.0,no_eligible,0.0,
+482,0,Rajini dialogue semma kalaai sirippu,5.0,5.0,1.0,"[[2, ""semma"", ""smma""]]",Rajini dialogue smma kalaai sirippu,0.9716389179229736,11.0,failed,0.0,0.489250123500824
+483,1,Man of steel bgm feel varudhu,,,,,,,,skipped_incorrect,,
+484,0,Vijay Sethupathi makkal Selvan super movie rajnikant,7.0,7.0,1.0,"[[4, ""super"", ""supeeer""]]",Vijay Sethupathi makkal Selvan supeeer movie rajnikant,0.9669333696365356,12.0,failed,0.0,0.48778870701789856
+485,0,Marana masss kaappaan teaser surya vara level ayan movie matheri kaaappaan balckbuster,12.0,12.0,2.0,"[[11, ""balckbuster"", ""blckbstr""], [1, ""masss"", ""msss""]]",Marana msss kaappaan teaser surya vara level ayan movie matheri kaaappaan blckbstr,0.898687481880188,22.0,success,2.0,0.293125718832016
+487,0,Super trailer k.s.ravi kumar get up sema,7.0,5.0,1.0,"[[0, ""Super"", ""Supeeer""]]",Supeeer trailer k.s.ravi kumar get up sema,0.9421786069869995,10.0,failed,0.0,0.6941923499107361
+490,0,Video va koranjathu 50mb kku mela pakkanum. Supera. Irukku,9.0,7.0,1.0,"[[7, ""Supera."", ""Soopera.""]]",Video va koranjathu 50mb kku mela pakkanum. Soopera. Irukku,0.9918120503425598,14.0,success,1.0,0.17069756984710693
+496,0,Dhanush Kadavul Kaaga paathavanga like podunga,6.0,6.0,1.0,"[[3, ""paathavanga"", ""paaathavanga""]]",Dhanush Kadavul Kaaga paaathavanga like podunga,0.9988604187965393,15.0,failed,0.0,0.4783298969268799
+505,0,thala thaa super epoovum super yagaan sir,7.0,7.0,1.0,"[[6, ""sir"", ""seer""]]",thala thaa super epoovum super yagaan seer,0.9630749225616455,11.0,failed,0.0,0.84659343957901
+507,0,ALL THE BEST Best wishes From KGF KING ROCKING STAR/ NATIONAL STAR YASH BOSS FANS FROM KARNATAKA,17.0,17.0,2.0,"[[16, ""KARNATAKA"", ""Kaarnataka""], [15, ""FROM"", ""Frooom""]]",ALL THE BEST Best wishes From KGF KING ROCKING STAR/ NATIONAL STAR YASH BOSS FANS Frooom Kaarnataka,0.9687706232070923,27.0,success,2.0,0.3910300135612488
+509,0,Bro palaya vannarapetta movie mass athepola irukkum pola,8.0,8.0,1.0,"[[4, ""mass"", ""mss""]]",Bro palaya vannarapetta movie mss athepola irukkum pola,0.9062731266021729,12.0,success,2.0,0.32599762082099915
+512,0,hero triller verithanama eruku pa sk veriyan,,,,,,,,skipped_incorrect,,
+518,0,Yow mass yah. Kandipa theater la 3d odatha paapa,9.0,7.0,1.0,"[[1, ""mass"", ""maaass""]]",Yow maaass yah. Kandipa theater la 3d odatha paapa,0.9046001434326172,11.0,success,1.0,0.1382940411567688
+521,2,ippa theriutha enna yen Masss nu kupuduranganum,7.0,6.0,1.0,"[[4, ""Masss"", ""Maasss""]]",ippa theriutha enna yen Maasss nu kupuduranganum,0.8482035398483276,10.0,success,1.0,0.3296898305416107
+524,1,Makkale enga channel ah Konjam Subscribe Pannunga plzz friends (Aai Pasanga),,,,,,,,skipped_incorrect,,
+525,0,Adai thalaivara ena Da panni vachurukinga,,,,,,,,skipped_incorrect,,
+528,1,Oonkala ennaku pittikoum but romba thabana time la movie vittuthinka,10.0,9.0,2.0,"[[8, ""movie"", ""moveee""], [9, ""vittuthinka"", ""vittuthinkaaa""]]",Oonkala ennaku pittikoum but romba thabana time la moveee vittuthinkaaa,0.8119754195213318,26.0,success,2.0,0.314526230096817
+529,0,400 k Waiting for 1 m likes,7.0,3.0,1.0,"[[2, ""Waiting"", ""Vaiting""]]",400 k Vaiting for 1 m likes,0.9214091897010803,11.0,success,2.0,0.23643289506435394
+535,0,Sivakarthikeyan nee actora Mattum illa Producera atha vida bayangarama Kalakarada...Really proud of u...Well done...,14.0,11.0,2.0,"[[10, ""proud"", ""prouuud""], [13, ""done..."", ""doneee...""]]",Sivakarthikeyan nee actora Mattum illa Producera atha vida bayangarama Kalakarada...Really prouuud of u...Well doneee...,0.9658348560333252,20.0,success,2.0,0.3729405403137207
+537,0,AKSHAY IS KING OF BOLLYWOOD,,,,,,,,skipped_incorrect,,
+538,0,Look like a arjun suravaram and krish,,,,,,,,skipped_incorrect,,
+539,0,Arjun sir looking very smart and handsome....,7.0,7.0,1.0,"[[1, ""sir"", ""seer""]]",Arjun seer looking very smart and handsome....,0.9689215421676636,11.0,failed,0.0,0.7963473796844482
+541,2,Thalapathy vijay fans ...here ..hit like ...nanba nanbigal,,,,,,,,skipped_incorrect,,
+545,0,Daii ellam likes me comment pannunga da,,,,,,,,skipped_incorrect,,
+551,0,"92k views but 142k likes, how is it possible 🤯",,,,,,,,skipped_incorrect,,
+555,0,"96 ahh , appo namma ram, jaanu va meet pannirupaaro",,,,,,,,skipped_incorrect,,
+563,0,28k dislike ku karanam vj fans ah than irupanuga,,,,,,,,skipped_incorrect,,
+568,2,Bass trailer pakkum pothu kanithan padam Mari irukku,8.0,8.0,1.0,"[[7, ""irukku"", ""irrukku""]]",Bass trailer pakkum pothu kanithan padam Mari irrukku,0.9860203266143799,16.0,success,0.0,0.35278698801994324
+570,1,awesome ya no. Words mass mass paka mass,,,,,,,,skipped_incorrect,,
+574,0,Paddipa onnu mattum namba kitta avanuga pudunga mudyathu da chidambaram,,,,,,,,skipped_incorrect,,
+577,0,Manju chechi and danush combo katta waiting,7.0,7.0,1.0,"[[6, ""waiting"", ""waeeting""]]",Manju chechi and danush combo katta waeeting,0.8898300528526306,15.0,success,1.0,0.24295738339424133
+578,2,Enda dei thalaivar ennada pavam pannaru ungaluku chae pongada padathuku kaga maranam waiting la irunthen but ippa as a thalaivar fan a yosikum pothu konjam doubt than,27.0,23.0,1.0,"[[12, ""waiting"", ""waaiting""]]",Enda dei thalaivar ennada pavam pannaru ungaluku chae pongada padathuku kaga maranam waaiting la irunthen but ippa as a thalaivar fan a yosikum pothu konjam doubt than,0.9546008706092834,31.0,success,1.0,0.45695292949676514
+581,2,Petta uthikum visvasam hit agum,,,,,,,,skipped_incorrect,,
+583,0,Pagaiya valarka kudathu Chidambaram jadanthu poganum .... Sema dialogue,9.0,8.0,2.0,"[[7, ""Sema"", ""Semaa""], [8, ""dialogue"", ""dialogu""]]",Pagaiya valarka kudathu Chidambaram jadanthu poganum .... Semaa dialogu,0.9760034084320068,21.0,success,2.0,0.27810409665107727
+589,0,Padam Periya block buster ah Iruka poguthu...,,,,,,,,skipped_incorrect,,
+590,2,Waiting la veriyathu da..Vjs anna simbu arunvijay aravindsamy.....weightuh,,,,,,,,skipped_incorrect,,
+592,0,"SUPER STAR RAJINI MASS ...SHANKAR & TEAM , GOOD WORK..",10.0,8.0,1.0,"[[9, ""WORK.."", ""Worrk..""]]","SUPER STAR RAJINI MASS ...SHANKAR & TEAM , GOOD Worrk..",0.9724677801132202,13.0,success,2.0,0.23613017797470093
+593,0,Thala.......... Thala...... Oruthavanga mela viswasam kaatrakku eadhukku aduthavangala asinga paduthuringa....,10.0,10.0,1.0,"[[9, ""paduthuringa...."", ""paduthureenga....""]]",Thala.......... Thala...... Oruthavanga mela viswasam kaatrakku eadhukku aduthavangala asinga paduthureenga....,0.9995245933532715,19.0,success,2.0,0.41372478008270264
+595,0,"Petta trailer mass, VISWASAM TRAILER MARANA MASS",7.0,7.0,1.0,"[[0, ""Petta"", ""Pettaa""]]","Pettaa trailer mass, VISWASAM TRAILER MARANA MASS",0.9925867319107056,13.0,failed,0.0,0.8300648331642151
+603,0,Thala Takaru doiiii.... Luv you thalaaaaa,6.0,6.0,1.0,"[[0, ""Thala"", ""Thaala""]]",Thaala Takaru doiiii.... Luv you thalaaaaa,0.9979775547981262,13.0,failed,0.0,0.4554777145385742
+607,0,Pakka arasiyal padam Especially in 0.44 sec,,,,,,,,skipped_incorrect,,
+609,0,Pudusa irukku ovvoru thadava paakum bodhum.... Vera level,8.0,8.0,2.0,"[[6, ""Vera"", ""Wera""], [7, ""level"", ""lvl""]]",Pudusa irukku ovvoru thadava paakum bodhum.... Wera lvl,0.9080632925033569,19.0,success,2.0,0.2585738003253937
+615,1,Dei bhairava copied photo echa pasangala,6.0,6.0,1.0,"[[4, ""echa"", ""ech""]]",Dei bhairava copied photo ech pasangala,0.9670634865760803,12.0,failed,1.0,0.8223856091499329
+616,0,vijayann I love you ann,5.0,4.0,1.0,"[[4, ""ann"", ""aaann""]]",vijayann I love you aaann,0.9633155465126038,8.0,failed,0.0,0.8788285255432129
+617,0,Simple : Amazing cinematography .,5.0,3.0,1.0,"[[2, ""Amazing"", ""Amaziiing""]]",Simple : Amaziiing cinematography .,0.9259775280952454,10.0,success,1.0,0.1302783340215683
+618,0,Thalaya ipdi classa kaati romba naal achi thanks to h.vinoth,10.0,8.0,1.0,"[[0, ""Thalaya"", ""Thhalaya""]]",Thhalaya ipdi classa kaati romba naal achi thanks to h.vinoth,0.9884093999862671,15.0,success,2.0,0.3258771002292633
+621,0,Sir Telugu lo eppudu vastundi movie,,,,,,,,skipped_incorrect,,
+622,0,Pakka pakka mass class thala vere level,7.0,7.0,1.0,"[[4, ""thala"", ""tala""]]",Pakka pakka mass class tala vere level,0.9616978764533997,14.0,failed,0.0,0.8536366820335388
+631,0,Movie Vera level mega monster movie,6.0,6.0,1.0,"[[2, ""level"", ""levvel""]]",Movie Vera levvel mega monster movie,0.886212944984436,11.0,failed,0.0,0.3834007978439331
+634,0,Gv pesama nee music mattum podu pa itha maari bgm ketu romba naal achi,,,,,,,,skipped_incorrect,,
+636,0,mug endhichadhum trailer paaka vandha suriya anna,7.0,7.0,1.0,"[[6, ""anna"", ""ana""]]",mug endhichadhum trailer paaka vandha suriya ana,0.9829694032669067,12.0,success,1.0,0.08711791038513184
+638,0,Mana thalvair epaime gethuda sema inda pongal,7.0,7.0,1.0,"[[4, ""sema"", ""semaa""]]",Mana thalvair epaime gethuda semaa inda pongal,0.9899203777313232,13.0,success,1.0,0.04252953454852104
+640,0,Surya anna oda ella styleum pakkava iruku,7.0,7.0,1.0,"[[1, ""anna"", ""ana""]]",Surya ana oda ella styleum pakkava iruku,0.9820977449417114,12.0,success,2.0,0.3007774353027344
+641,0,Marana mass intha ajith vijay eppo ipadi nadipanga?,,,,,,,,skipped_incorrect,,
+642,0,Ethula ethuku unlike Surya sir also masssssss,7.0,7.0,1.0,"[[6, ""masssssss"", ""maaasssssss""]]",Ethula ethuku unlike Surya sir also maaasssssss,0.9552605152130127,11.0,success,2.0,0.3479505181312561
+646,0,Petta pongal Edhu marana mass...,5.0,5.0,1.0,"[[4, ""mass..."", ""mss...""]]",Petta pongal Edhu marana mss...,0.8939246535301208,9.0,failed,0.0,0.5254759788513184
+650,0,"Rajini comedy super , still laughing",6.0,5.0,1.0,"[[2, ""super"", ""sooper""]]","Rajini comedy sooper , still laughing",0.9346131086349487,10.0,failed,0.0,0.45854857563972473
+653,0,Suriya Anna is great Now Bron children will say suriya Anna name he is vere level Anna,17.0,14.0,3.0,"[[14, ""vere"", ""were""], [15, ""level"", ""lewel""], [6, ""children"", ""chhildren""]]",Suriya Anna is great Now Bron chhildren will say suriya Anna name he is were lewel Anna,0.9334724545478821,28.0,failed,0.0,0.674120306968689
+657,0,Superuuuuu... Waitinn for veri thana film,6.0,6.0,1.0,"[[0, ""Superuuuuu..."", ""Supperuuuuu...""]]",Supperuuuuu... Waitinn for veri thana film,0.9198213815689087,12.0,failed,0.0,0.7790685892105103
+658,0,V V join pana semya erukum Vetri maran and vijay,10.0,8.0,2.0,"[[9, ""vijay"", ""vijjay""], [8, ""and"", ""aaand""]]",V V join pana semya erukum Vetri maran aaand vijjay,0.9637688398361206,19.0,failed,0.0,0.8058419823646545
+659,0,"Rajini, simbu oruthara vidalaiyae pa, semma semma",7.0,6.0,1.0,"[[5, ""semma"", ""smma""]]","Rajini, simbu oruthara vidalaiyae pa, smma semma",0.9919151067733765,12.0,failed,0.0,0.6071624755859375
+660,2,Ponnum mannum onnunu soldra moodevi apo Ava ena property a ?? Nalla price vandha vithutey erupaya?? Ponnugala asinga paduthuramari dialogue vatchurkan adhu puriyama adhuku support pannitu karumam andha dialogue a tictok Vera pannitu organsm adanjutu erukanuga,36.0,33.0,7.0,"[[24, ""support"", ""soopport""], [14, ""vithutey"", ""vitutey""], [11, ""Nalla"", ""Nall""], [22, ""puriyama"", ""pooriyama""], [35, ""erukanuga"", ""erukanugaaa""], [20, ""vatchurkan"", ""vatchoorkan""], [16, ""Ponnugala"", ""Ponugala""]]",Ponnum mannum onnunu soldra moodevi apo Ava ena property a ?? Nall price vandha vitutey erupaya?? Ponugala asinga paduthuramari dialogue vatchoorkan adhu pooriyama adhuku soopport pannitu karumam andha dialogue a tictok Vera pannitu organsm adanjutu erukanugaaa,0.992334246635437,91.0,failed,2.0,0.5248225927352905
+661,0,Marutthuva samudhayathinar saarbaaga vetri pera vaazhthukkal,6.0,6.0,1.0,"[[5, ""vaazhthukkal"", ""vzhthkkl""]]",Marutthuva samudhayathinar saarbaaga vetri pera vzhthkkl,0.97123783826828,18.0,failed,0.0,0.9026548266410828
+662,2,Romba over ah kathuranunga. Aambala vishal madhiri. Nothing like nadodigal 1,,,,,,,,skipped_incorrect,,
+668,1,Suriyaaaaaaaaa anna mad mad mad mad mad mad mad mad mad mad mad fan,,,,,,,,skipped_incorrect,,
+679,0,Pandey va cinema kulla kondu vandhuteengala! Mass dha,8.0,7.0,1.0,"[[6, ""Mass"", ""Maass""]]",Pandey va cinema kulla kondu vandhuteengala! Maass dha,0.9745445251464844,11.0,success,1.0,0.34975898265838623
+681,0,Rajinikanth sir semma looking ah,5.0,4.0,1.0,"[[2, ""semma"", ""semmaa""]]",Rajinikanth sir semmaa looking ah,0.9967336058616638,10.0,failed,0.0,0.7638012766838074
+684,1,vfx ha irunthalum oru niyayam vendama,6.0,5.0,1.0,"[[0, ""vfx"", ""vphx""]]",vphx ha irunthalum oru niyayam vendama,0.8744944334030151,10.0,failed,1.0,0.4551341235637665
+686,0,Yaralaa 1.5 gb video pakuruku pathame pogudhu,,,,,,,,skipped_incorrect,,
+688,2,Vera level. Surya'kku Jodi illayaa apa,6.0,5.0,1.0,"[[5, ""apa"", ""apaaa""]]",Vera level. Surya'kku Jodi illayaa apaaa,0.9617576003074646,9.0,success,0.0,0.34403860569000244
+689,1,1.30 ragul preethi kooda sanda poduraru surya Annan,,,,,,,,skipped_incorrect,,
+692,2,Oruthar mela neega #Viswasam kaaturathukaaga innoruthara yen neega asinga paduthuriga.. from Srilanka Thala Fan,,,,,,,,skipped_incorrect,,
+702,1,Endha angle la paathalum amma mariye ilaye,7.0,6.0,1.0,"[[0, ""Endha"", ""Endhaaa""]]",Endhaaa angle la paathalum amma mariye ilaye,0.9856641292572021,12.0,failed,1.0,0.6867101192474365
+703,0,Kangana Ranuat And Ranu Mondal maybe have same make up artist....,,,,,,,,skipped_incorrect,,
+705,2,1999 :padappa-vali now 2019 petta -viswasam,6.0,3.0,1.0,"[[5, ""-viswasam"", ""-vswsm""]]",1999 :padappa-vali now 2019 petta -vswsm,0.9847806096076965,11.0,failed,2.0,0.5833662748336792
+709,1,konjam fast ah play panuna kaththi theme music mathiri irukuthu indha bgm. enaku matum than apdi thonudha ?,18.0,16.0,3.0,"[[11, ""bgm."", ""bggm.""], [6, ""theme"", ""thme""], [4, ""panuna"", ""paanuna""]]",konjam fast ah play paanuna kaththi thme music mathiri irukuthu indha bggm. enaku matum than apdi thonudha ?,0.9435158371925354,29.0,success,2.0,0.45927900075912476
+710,0,"J K also police,",,,,,,,,skipped_incorrect,,
+715,0,Yen sarbil 10 pasanglala padathuku kuttitu varuva,,,,,,,,skipped_incorrect,,
+720,0,Intha padam kantippa win pannum but rajinikaga illa Shankar kaga avaroda talent kaga ...,,,,,,,,skipped_incorrect,,
+721,0,Mass mass masss na .... Final touch la dha nikkuringa,10.0,7.0,2.0,"[[5, ""Final"", ""Finnal""], [6, ""touch"", ""toucch""]]",Mass mass masss na .... Finnal toucch la dha nikkuringa,0.872353196144104,19.0,success,2.0,0.38815930485725403
+722,2,Wher is hindi debut link plz give me,8.0,6.0,1.0,"[[4, ""link"", ""linnk""]]",Wher is hindi debut linnk plz give me,0.8909515142440796,11.0,success,0.0,0.29071739315986633
+723,0,Ippa dhan movie paathuttu varen... Nyt thookamey varadhu Kanna moodnaley THALA dhan nyabagam varraru Love u THALA,17.0,16.0,3.0,"[[14, ""Love"", ""Lowe""], [1, ""dhan"", ""dhaan""], [16, ""THALA"", ""Tala""]]",Ippa dhaan movie paathuttu varen... Nyt thookamey varadhu Kanna moodnaley THALA dhan nyabagam varraru Lowe u Tala,0.9309305548667908,33.0,success,2.0,0.3672429621219635
+724,2,enna da pomba padam mari iruku,,,,,,,,skipped_incorrect,,
+725,0,0:18 sail pallavi solradhu ennamo unmai thaan,,,,,,,,skipped_incorrect,,
+731,0,Nithya menen would have been looked better...,,,,,,,,skipped_incorrect,,
+734,0,Always thala mass than!! trailer massnu nenaikiravaga like it!!,9.0,8.0,2.0,"[[7, ""like"", ""leeke""], [0, ""Always"", ""Alvays""]]",Alvays thala mass than!! trailer massnu nenaikiravaga leeke it!!,0.8067641258239746,19.0,success,2.0,0.16774407029151917
+738,0,en thalaivan..engal thalaivan .nija vaalvilum avarai paarthavudan en kastangal panjai parandhu poividukiradhu..,,,,,,,,skipped_incorrect,,
+739,0,Pangaalingala1.3k like 40m view varamum Innum neriyah neriyah neraiyah neraiyah venum Therika vidanum Thattunga quick ah..,,,,,,,,skipped_incorrect,,
+740,0,Thala U1 once again sama sama sama,7.0,6.0,1.0,"[[3, ""again"", ""agaiiin""]]",Thala U1 once agaiiin sama sama sama,0.9514802694320679,13.0,failed,0.0,0.6883123517036438
+742,1,What a man chiyan 53 age Partha apdiye iruku any way waiting,12.0,10.0,1.0,"[[0, ""What"", ""Vhat""]]",Vhat a man chiyan 53 age Partha apdiye iruku any way waiting,0.9443554878234863,16.0,success,2.0,0.4294605851173401
+743,0,Climax dance ultimate thaivar kaaga waiting vaa thailaivaa pongalukku ponga vachiruvam,11.0,11.0,2.0,"[[2, ""ultimate"", ""ulteemate""], [10, ""vachiruvam"", ""vachiroovam""]]",Climax dance ulteemate thaivar kaaga waiting vaa thailaivaa pongalukku ponga vachiroovam,0.9174681901931763,27.0,failed,0.0,0.46802419424057007
+747,0,Super thala u r king maker,6.0,4.0,1.0,"[[1, ""thala"", ""thaala""]]",Super thaala u r king maker,0.9929080009460449,11.0,failed,0.0,0.8949111700057983
+748,0,1:48 enna da rope la katti vilayaduringa,,,,,,,,skipped_incorrect,,
+752,2,hit like if scene Ku kooda siripae varalana,,,,,,,,skipped_incorrect,,
+753,0,Love jeyam ravi nenga epaiyum mass than,7.0,7.0,1.0,"[[0, ""Love"", ""Lowe""]]",Lowe jeyam ravi nenga epaiyum mass than,0.8349376320838928,13.0,failed,0.0,0.6170580387115479
+755,2,Adangaa vaipom da thevidiya payalunga kuruma boys🤣🤣🤣🤣 tharamana movie aaga amaiya pogudhu kuruma boyss,,,,,,,,skipped_incorrect,,
+756,0,Neraya... Neraya.... Neraya.... Pothum THALA... MAASSKAARAN..... ENGA THALA....,8.0,8.0,2.0,"[[1, ""Neraya...."", ""Nerayaaa....""], [2, ""Neraya...."", ""Nerraya....""]]",Neraya... Nerayaaa.... Nerraya.... Pothum THALA... MAASSKAARAN..... ENGA THALA....,0.9916027188301086,19.0,failed,0.0,0.5064314603805542
+758,0,Rangaraj Pandey: kelviki Enna badil .... Ajith : therikavidalamaaaaa!,,,,,,,,skipped_incorrect,,
+763,0,I want rajni like this one. Not a kaala. Sema mass,11.0,9.0,1.0,"[[10, ""mass"", ""maass""]]",I want rajni like this one. Not a kaala. Sema maass,0.9742047190666199,13.0,success,1.0,0.1849515438079834
+774,0,My Real life ah movie ah eduthu vechirukkingala da,,,,,,,,skipped_incorrect,,
+776,0,I'm kannadiga... big fan of surya & ilaya thalapathi Vijay sir... Waiting for NGK,14.0,11.0,3.0,"[[10, ""sir..."", ""seer...""], [3, ""fan"", ""phan""], [8, ""thalapathi"", ""thalapathee""]]",I'm kannadiga... big phan of surya & ilaya thalapathee Vijay seer... Waiting for NGK,0.9665958285331726,27.0,success,2.0,0.4196573793888092
+780,0,Vjs... Dialog eh illame mass kaata poraaro...... Waiting.. M. Selvan,10.0,8.0,2.0,"[[7, ""Waiting.."", ""Waeeting..""], [4, ""mass"", ""maass""]]",Vjs... Dialog eh illame maass kaata poraaro...... Waeeting.. M. Selvan,0.9263670444488525,19.0,success,1.0,0.19043543934822083
+785,0,Intha vayasu namalam irupoma ila iruntha enthirchu nadapoma Vera level stamina korayave ila,,,,,,,,skipped_incorrect,,
+786,2,Intha padathodeh trailer ku onnu senthan mathiri namma epovum onnu pola iruntha avanga intha mathirilam panna mattanga,,,,,,,,skipped_incorrect,,
+789,1,Dislike podanum nu oru paradise kottam suthuthu,7.0,6.0,1.0,"[[0, ""Dislike"", ""Dslke""]]",Dslke podanum nu oru paradise kottam suthuthu,0.8446654081344604,12.0,failed,1.0,0.4493604004383087
+792,0,Selvaraghavan + yuvan vera level sollava venum & surya also Vera level,12.0,10.0,2.0,"[[0, ""Selvaraghavan"", ""Sellvaraghavan""], [2, ""yuvan"", ""yuwan""]]",Sellvaraghavan + yuwan vera level sollava venum & surya also Vera level,0.9832887649536133,22.0,failed,0.0,0.7542431354522705
+796,1,"Trailer pee punda madhiri irukku. Dei kelattu ajith naaye, nee lam edhukku da innu nadichu engala kolra. 100 k dislikes ku kola waiting",23.0,20.0,1.0,"[[19, ""dislikes"", ""dslks""]]","Trailer pee punda madhiri irukku. Dei kelattu ajith naaye, nee lam edhukku da innu nadichu engala kolra. 100 k dslks ku kola waiting",0.9494214057922363,25.0,success,2.0,0.3261302411556244
+798,1,Kuruttu mundammmm veenapona dhandammmm uday oru like podunga,,,,,,,,skipped_incorrect,,
+800,0,200k likes varalam varalam va bairavaa,6.0,4.0,1.0,"[[2, ""varalam"", ""vrlm""]]",200k likes vrlm varalam va bairavaa,0.9591925740242004,10.0,failed,0.0,0.7363702654838562
+802,1,Indha padattha patthukkuttu irukkum podhu un ootu ponna thookkikittu poira porano patthu siringada...,13.0,12.0,3.0,"[[8, ""thookkikittu"", ""thkkkttu""], [0, ""Indha"", ""Indh""], [7, ""ponna"", ""pona""]]",Indh padattha patthukkuttu irukkum podhu un ootu pona thkkkttu poira porano patthu siringada...,0.9864385724067688,33.0,failed,1.0,0.6252762675285339
+803,0,Thala thala la la la la song is awesome,9.0,4.0,2.0,"[[1, ""thala"", ""thal""], [0, ""Thala"", ""Thalaaa""]]",Thalaaa thal la la la la song is awesome,0.9892553091049194,26.0,failed,0.0,0.8397173285484314
+809,0,nice nice very nice ..,5.0,4.0,1.0,"[[3, ""nice"", ""nic""]]",nice nice very nic ..,0.942936897277832,10.0,failed,0.0,0.8294696807861328
+811,2,Trailer marana mass FdFs poravanga therikkavidunga Saadha sk padam naale comedy yaathaan irukkum. Anna ithu different script. Next level Sk,20.0,18.0,1.0,"[[16, ""script."", ""screept.""]]",Trailer marana mass FdFs poravanga therikkavidunga Saadha sk padam naale comedy yaathaan irukkum. Anna ithu different screept. Next level Sk,0.9760462045669556,23.0,success,0.0,0.4392026364803314
+818,0,Ena da morratu cringe panrenga,,,,,,,,skipped_incorrect,,
+819,0,Thendamaiku intha padam oru sauku. Adi,,,,,,,,skipped_incorrect,,
+820,0,Masssss Na massss dha pakkkkaaaaa masssssss ummmmmmhhaaaa,7.0,6.0,1.0,"[[5, ""masssssss"", ""msssssss""]]",Masssss Na massss dha pakkkkaaaaa msssssss ummmmmmhhaaaa,0.9913871884346008,10.0,failed,0.0,0.6979390978813171
+822,0,En yathirla nikiravan than mutivu pannanum naan nanbana illa kadavananu Thala marana mass semma trailer Waiting laya veriahuthu Thala da,,,,,,,,skipped_incorrect,,
+823,0,Tha varalevel Selvaragavan sir u deserve,6.0,5.0,1.0,"[[3, ""sir"", ""seer""]]",Tha varalevel Selvaragavan seer u deserve,0.9502166509628296,9.0,failed,0.0,0.9273019433021545
+824,0,Indha padathukku mak ah Sokka yoscheenga director sir. Nalla vela.,,,,,,,,skipped_incorrect,,
+826,2,Atlee inneram adutha padathuku script ready pannirupapale,7.0,7.0,1.0,"[[6, ""pannirupapale"", ""pannirupapaleee""]]",Atlee inneram adutha padathuku script ready pannirupapaleee,0.9963171482086182,16.0,success,0.0,0.35092610120773315
+830,0,Akshara Hassan and Vikram Sir Super,6.0,6.0,1.0,"[[5, ""Super"", ""Supeeer""]]",Akshara Hassan and Vikram Sir Supeeer,0.959141731262207,11.0,failed,0.0,0.6003116965293884
+831,0,Nalaiki mrg 7.45 maniku single track release Pangaaligala adichu thookkalama......,,,,,,,,skipped_incorrect,,
+835,0,After 10 apparom trailer ha pathu Ngk best nu permapadura idots ku epave Ngk-2 edu unnoda genius ha katu thalaiva uncut waiting in Ngk-2,,,,,,,,skipped_incorrect,,
+842,0,Dear Thala veriyarzhal.... Vivegam movie super nu solluravanga...... Like post pannuga.....,11.0,10.0,2.0,"[[5, ""super"", ""supeeer""], [2, ""veriyarzhal...."", ""vryrzhl....""]]",Dear Thala vryrzhl.... Vivegam movie supeeer nu solluravanga...... Like post pannuga.....,0.9411373734474182,24.0,failed,0.0,0.6362109780311584
+845,0,trailer mokke but padam ennada ippadi irukku verithanam,,,,,,,,skipped_incorrect,,
+847,0,vere level ma Wait pannaduku super,6.0,5.0,1.0,"[[5, ""super"", ""supeeer""]]",vere level ma Wait pannaduku supeeer,0.8836050033569336,10.0,failed,0.0,0.8546086549758911
+852,0,Katthi teaser maathiri. iruku. Semme thalaivaa,6.0,6.0,1.0,"[[5, ""thalaivaa"", ""thaalaivaa""]]",Katthi teaser maathiri. iruku. Semme thaalaivaa,0.990187406539917,16.0,success,1.0,0.1080472469329834
+853,1,"Yen views, likes lam ivolo slow ah irukku",,,,,,,,skipped_incorrect,,
+866,0,ippo intha trailer ah parkuravana oru like podunga,8.0,7.0,1.0,"[[6, ""like"", ""lik""]]",ippo intha trailer ah parkuravana oru lik podunga,0.9456685781478882,13.0,success,2.0,0.2364157736301422
+868,0,Suriya na returns NGK Mixed reviews kae 110c plus now kaapaan Sureshot suriyas 200C movie,,,,,,,,skipped_incorrect,,
+872,0,arr music vijay satupathi acting vara leval,7.0,7.0,1.0,"[[6, ""leval"", ""lewal""]]",arr music vijay satupathi acting vara lewal,0.9897634983062744,13.0,success,2.0,0.38533517718315125
+878,1,THALA POLA VARUMA DAA KOOTHIPATHY VIJAY FANS,,,,,,,,skipped_incorrect,,
+892,1,Ethuku dislike pannave Ellam Retha vandi yethu Savan.. By true Vijay fan,,,,,,,,skipped_incorrect,,
+894,0,Bgm Vera level..... waiting to see in big screens,9.0,7.0,2.0,"[[2, ""level....."", ""lvl.....""], [5, ""see"", ""si""]]",Bgm Vera lvl..... waiting to si in big screens,0.945069432258606,15.0,failed,0.0,0.7868149280548096
+895,2,RAJARANI + 96 = WAITING FOR CLIMAX,,,,,,,,skipped_incorrect,,
+896,0,Galata channel la aadvik interview ku apram pakravanga hit like,10.0,8.0,2.0,"[[6, ""apram"", ""appram""], [0, ""Galata"", ""Gallata""]]",Gallata channel la aadvik interview ku appram pakravanga hit like,0.9724593162536621,18.0,failed,0.0,0.4864666163921356
+898,1,Yaaruda andha music directaru...lip to lip kissuda unakku..,8.0,6.0,2.0,"[[7, ""unakku.."", ""unkku..""], [5, ""lip"", ""lp""]]",Yaaruda andha music directaru...lip to lp kissuda unkku..,0.9366582632064819,16.0,success,2.0,0.40754929184913635
+902,0,Jayam ravi super acting and yogi babu super comedy,9.0,9.0,2.0,"[[7, ""super"", ""supeeer""], [4, ""and"", ""aaand""]]",Jayam ravi super acting aaand yogi babu supeeer comedy,0.9470858573913574,21.0,failed,0.0,0.5461329817771912
+903,0,Brahmana samudhayam sarbaha padam vettei pera vazhthukal,7.0,7.0,1.0,"[[6, ""vazhthukal"", ""vazhthukaaal""]]",Brahmana samudhayam sarbaha padam vettei pera vazhthukaaal,0.9971733689308167,18.0,failed,0.0,0.45565709471702576
+910,0,Mass da maniratham Sir vera level,6.0,6.0,1.0,"[[0, ""Mass"", ""Mss""]]",Mss da maniratham Sir vera level,0.8932177424430847,10.0,failed,0.0,0.5409234166145325
+914,1,Enaku enamo ella kadhaiyum kalandha madhiri oru feeling,,,,,,,,skipped_incorrect,,
+917,2,Bgm score avlo serappa illa sam dei yeppa pathalum bgm gura perla kathitae iruka,,,,,,,,skipped_incorrect,,
+920,0,11.6 Million views soon ...,5.0,3.0,1.0,"[[1, ""Million"", ""Meellion""]]",11.6 Meellion views soon ...,0.9271408319473267,8.0,failed,0.0,0.5666540265083313
+921,0,Bahubali record baddalu ..... SANKAR FAN LIKE .... Here,,,,,,,,skipped_incorrect,,
+923,2,Ok type. Not a Rajani mark trailer,,,,,,,,skipped_incorrect,,
+924,0,Padam Partha piragu Niraya Per like Poduvanga Pola .,,,,,,,,skipped_incorrect,,
+926,0,1st like Vijay Fanss Hit Likes,,,,,,,,skipped_incorrect,,
+930,0,Aena style Aena presence Aena mass Aena dialogue delivery Aena gethu Only one super,14.0,14.0,3.0,"[[13, ""super"", ""spr""], [5, ""mass"", ""mss""], [12, ""one"", ""onne""]]",Aena style Aena presence Aena mss Aena dialogue delivery Aena gethu Only onne spr,0.9123870134353638,24.0,failed,0.0,0.5561735033988953
+932,0,Zee tamil puthu nadakam ma Ithu aj lam irukkanu,,,,,,,,skipped_incorrect,,
+933,0,Thala Vera level u1ana bgm bangam da,7.0,6.0,1.0,"[[2, ""level"", ""lewel""]]",Thala Vera lewel u1ana bgm bangam da,0.8576714992523193,11.0,success,1.0,0.33604854345321655
+936,0,2.5k dislikes.... O .....a yaruda neegala,,,,,,,,skipped_incorrect,,
+943,0,wowwwwwwww thala awesome pairing with kajal .I lv u kajal,10.0,7.0,2.0,"[[2, ""awesome"", ""avesome""], [3, ""pairing"", ""pering""]]",wowwwwwwww thala avesome pering with kajal .I lv u kajal,0.8683129549026489,20.0,failed,0.0,0.6345816254615784
+944,0,Thalaiva you are great🤗🤗marana mass thalaivar,6.0,5.0,1.0,"[[1, ""you"", ""yooo""]]",Thalaiva yooo are great🤗🤗marana mass thalaivar,0.9216725826263428,10.0,failed,0.0,0.8512031435966492
+955,0,ippadi oru mass trailer aa irrukumendre athirpakkalea,7.0,6.0,1.0,"[[2, ""mass"", ""maass""]]",ippadi oru maass trailer aa irrukumendre athirpakkalea,0.8780889511108398,10.0,success,2.0,0.3264619708061218
+960,0,Oruthar mela viswasam irukaradhukaaga innoruthara yen asinga paduthanum. Great slap to all fan abuse,,,,,,,,skipped_incorrect,,
+962,2,Diwali annante aniyan ullaltha Step back bigil,,,,,,,,skipped_incorrect,,
+963,0,Vara vara gibran bgm la kalakkuran,6.0,5.0,1.0,"[[1, ""vara"", ""vaara""]]",Vara vaara gibran bgm la kalakkuran,0.8940913677215576,12.0,success,1.0,0.1960081160068512
+966,1,kola gaandla irukka mavane kollama vidamaatten.. Thalaivar swag..,,,,,,,,skipped_incorrect,,
+967,1,Enna da viswasam bgma slow motionla potrukaan,7.0,7.0,1.0,"[[3, ""bgma"", ""bggma""]]",Enna da viswasam bggma slow motionla potrukaan,0.9940122961997986,17.0,failed,1.0,0.592739462852478
+968,0,super indha padatha.......therthaluku munnadi release pannni irundha super ah irukun,10.0,8.0,2.0,"[[7, ""super"", ""supeeer""], [0, ""super"", ""supeeer""]]",supeeer indha padatha.......therthaluku munnadi release pannni irundha supeeer ah irukun,0.872376561164856,17.0,success,2.0,0.06889858841896057
+969,0,Love you vijay.... From MAHESH AND VIJAY FANS,8.0,8.0,1.0,"[[0, ""Love"", ""Lowe""]]",Lowe you vijay.... From MAHESH AND VIJAY FANS,0.9059644937515259,14.0,success,2.0,0.33914291858673096
+972,0,"Like potutu dhan trailer start pannanum bro,idhu namma thala film",10.0,9.0,1.0,"[[8, ""thala"", ""thal""]]","Like potutu dhan trailer start pannanum bro,idhu namma thal film",0.9965121746063232,16.0,success,2.0,0.280807226896286
+977,0,Marana waiting in malasiya. Thala fans,6.0,5.0,1.0,"[[4, ""Thala"", ""Thla""]]",Marana waiting in malasiya. Thla fans,0.9896219968795776,12.0,failed,0.0,0.5277907252311707
+980,2,Neenga innum ithu maariye padam eduthutu irunga! Anga (Malayalam Industry) ipolam vera level ah padam edukuranga!,16.0,15.0,1.0,"[[10, ""ipolam"", ""ippolam""]]",Neenga innum ithu maariye padam eduthutu irunga! Anga (Malayalam Industry) ippolam vera level ah padam edukuranga!,0.9978219270706177,21.0,success,0.0,0.4078505337238312
+994,0,Thank you vijay sethupathi....for acted at syraaaaaaaaaa......,7.0,5.0,1.0,"[[0, ""Thank"", ""Tank""]]",Tank you vijay sethupathi....for acted at syraaaaaaaaaa......,0.8387136459350586,11.0,success,2.0,0.33295851945877075
+997,0,Pink Trailer 69K likes Ner Konda parvai Trailer 560K likes,,,,,,,,skipped_incorrect,,
+999,2,That final dialoge.. Oruthar meala Visvasam katurathukaga ennorthara yen Asinga paduthuringa,11.0,11.0,1.0,"[[2, ""dialoge.."", ""dialloge..""]]",That final dialloge.. Oruthar meala Visvasam katurathukaga ennorthara yen Asinga paduthuringa,0.9683952331542969,18.0,success,1.0,0.42826372385025024
+1002,1,Adei......ithu Enna da .....maarikitte irukinga ....appo....,6.0,5.0,1.0,"[[1, ""Enna"", ""Yenna""]]",Adei......ithu Yenna da .....maarikitte irukinga ....appo....,0.9460279941558838,12.0,failed,1.0,0.5843245983123779
+1003,0,Dhanush Anna what a Screen presence! Paaaaaaaaaaaaah! Sure Blockbuster #Asuran,10.0,9.0,2.0,"[[9, ""#Asuran"", ""#Asooran""], [6, ""Paaaaaaaaaaaaah!"", ""Ph!""]]",Dhanush Anna what a Screen presence! Ph! Sure Blockbuster #Asooran,0.9726224541664124,19.0,failed,0.0,0.8286951780319214
+1012,0,Suriya's Golden Days are Back #NGK #Kaappaan #SooraraiPottru #Suriya39 Anbaana Fans ku Kondattam,13.0,11.0,1.0,"[[2, ""Days"", ""Dys""]]",Suriya's Golden Dys are Back #NGK #Kaappaan #SooraraiPottru #Suriya39 Anbaana Fans ku Kondattam,0.949104905128479,16.0,success,2.0,0.23530471324920654
+1013,0,Marana waiting Thalaivaaaaa Asuran entry soon,6.0,6.0,1.0,"[[3, ""Asuran"", ""Asooran""]]",Marana waiting Thalaivaaaaa Asooran entry soon,0.9733966588973999,14.0,failed,0.0,0.6942114233970642
+1017,1,ajith oditara bayathula ........ bairava da pangu,7.0,6.0,1.0,"[[0, ""ajith"", ""azith""]]",azith oditara bayathula ........ bairava da pangu,0.9591532945632935,15.0,failed,1.0,0.8328999876976013
+1018,0,Yuvan da..... He is back da..... da.....,7.0,5.0,1.0,"[[4, ""back"", ""bak""]]",Yuvan da..... He is bak da..... da.....,0.9096494913101196,11.0,success,1.0,0.12295574694871902
+1020,0,Nee yaaravenalum iru evanavennaalum iru ** THALA kitta thaiyae iru,,,,,,,,skipped_incorrect,,
+1021,0,Dei school pasangala yeppavomae Rajini dhan superstar,,,,,,,,skipped_incorrect,,
+1022,1,It looks lik Hindi movie ek villan!,7.0,5.0,1.0,"[[2, ""lik"", ""leek""]]",It looks leek Hindi movie ek villan!,0.9918501973152161,9.0,failed,1.0,0.46263352036476135
+1026,0,Award ready pannugada vararu dhanush anna,6.0,6.0,1.0,"[[0, ""Award"", ""Aaward""]]",Aaward ready pannugada vararu dhanush anna,0.8607892990112305,12.0,failed,0.0,0.6548736691474915
+1027,0,KK na yaaru? Kamal and Kenny,,,,,,,,skipped_incorrect,,
+1028,0,real vj fans kandippa intha trailer nalla illenu sollamatanga frnds,10.0,9.0,2.0,"[[0, ""real"", ""reaaal""], [3, ""kandippa"", ""kaandippa""]]",reaaal vj fans kaandippa intha trailer nalla illenu sollamatanga frnds,0.8956102728843689,26.0,success,2.0,0.3110884130001068
+1035,2,Adei... youtube ethuku Hang ana 483k laya 30 min ah iruku,,,,,,,,skipped_incorrect,,
+1039,0,Dhanush's Swag Just Awseome .. Nammaku thevaiyanathu naamatha aaduchu vaanganum ..,,,,,,,,skipped_incorrect,,
+1041,0,Nerkonda paarvai semma movie Thala pinnitaaru Ini Thala60 High budget Action movie Therika poguthu,14.0,14.0,2.0,"[[8, ""High"", ""Hiiigh""], [2, ""semma"", ""smma""]]",Nerkonda paarvai smma movie Thala pinnitaaru Ini Thala60 Hiiigh budget Action movie Therika poguthu,0.9415689706802368,24.0,success,2.0,0.33733975887298584
+1043,0,Super super super super super super super Vikram variyan da,10.0,10.0,2.0,"[[8, ""variyan"", ""vareeyan""], [7, ""Vikram"", ""Vkrm""]]",Super super super super super super super Vkrm vareeyan da,0.8503068089485168,23.0,failed,0.0,0.833553671836853
+1046,0,Vera level is also not enough its unbelievable,8.0,7.0,1.0,"[[0, ""Vera"", ""Wera""]]",Wera level is also not enough its unbelievable,0.9851200580596924,14.0,success,1.0,0.1791316717863083
+1051,0,Netru - super star Indru - super star Nalai -super star Endrum SUPER STAR,14.0,12.0,2.0,"[[10, ""star"", ""sttar""], [6, ""super"", ""supeeer""]]",Netru - super star Indru - supeeer star Nalai -super sttar Endrum SUPER STAR,0.9860897064208984,29.0,success,2.0,0.3974303901195526
+1053,0,Ending ultimate... Don't delete on screen...,,,,,,,,skipped_incorrect,,
+1054,0,"Semma , vera leval thala",5.0,4.0,1.0,"[[4, ""thala"", ""tala""]]","Semma , vera leval tala",0.9160543084144592,11.0,failed,0.0,0.8802112936973572
+1063,0,Omg dnt hv wrd ArunVijayBgm mass,6.0,5.0,1.0,"[[4, ""ArunVijayBgm"", ""Aroonvijaybgm""]]",Omg dnt hv wrd Aroonvijaybgm mass,0.9232836961746216,14.0,failed,0.0,0.5784810185432434
+1070,0,Like - SURIYA (Kaappan) CMD - Dhanush (Asuran),,,,,,,,skipped_incorrect,,
+1072,0,Maesal vs Viswasam comedy scene vera level,7.0,6.0,1.0,"[[5, ""vera"", ""wera""]]",Maesal vs Viswasam comedy scene wera level,0.9736304879188538,13.0,failed,0.0,0.4293276369571686
+1073,0,Mani siraaa yarum chase panna mudiyathu never ever,8.0,8.0,1.0,"[[7, ""ever"", ""ewer""]]",Mani siraaa yarum chase panna mudiyathu never ewer,0.9773123860359192,13.0,success,2.0,0.3899613320827484
+1075,0,Thalaiva Makkal selvan Annan,4.0,4.0,1.0,"[[1, ""Makkal"", ""Makkaaal""]]",Thalaiva Makkaaal selvan Annan,0.9892319440841675,8.0,failed,0.0,0.6297260522842407
+1083,0,Ippo enna panna porom : sweet saaputa porom,8.0,7.0,1.0,"[[5, ""sweet"", ""swweet""]]",Ippo enna panna porom : swweet saaputa porom,0.8622577786445618,13.0,success,2.0,0.2463706135749817
+1084,0,what a style maaaa ..... Rajinified,6.0,4.0,1.0,"[[2, ""style"", ""sttyle""]]",what a sttyle maaaa ..... Rajinified,0.9180017709732056,8.0,failed,0.0,0.6734436750411987
+1090,0,super star nataviswaropam and shankars vision takes blockbuster,8.0,8.0,2.0,"[[0, ""super"", ""sooper""], [3, ""and"", ""aand""]]",sooper star nataviswaropam aand shankars vision takes blockbuster,0.9012911319732666,16.0,success,2.0,0.39013227820396423
+1091,0,Real hero pon manikavel ayya ku samarpanam the real cop,,,,,,,,skipped_incorrect,,
+1092,0,Enga native la dhaan shooting DRAUPADI 🤟🤟🤟,7.0,5.0,1.0,"[[1, ""native"", ""nativ""]]",Enga nativ la dhaan shooting DRAUPADI 🤟🤟🤟,0.8843812346458435,13.0,failed,0.0,0.6909734606742859
+1093,0,Anyone here after NERKONDA PARVAI TRAILER,6.0,6.0,1.0,"[[1, ""here"", ""herre""]]",Anyone herre after NERKONDA PARVAI TRAILER,0.9383721947669983,11.0,failed,0.0,0.4178190529346466
+1094,2,Ithu pei padama illa sports padama onnum purilada🤔,,,,,,,,skipped_incorrect,,
+1106,1,Super star ku semma nose cut..,,,,,,,,skipped_incorrect,,
+1108,1,dislike pottavan mirugam avan mobile vedikkum da,7.0,7.0,1.0,"[[1, ""pottavan"", ""pttvn""]]",dislike pttvn mirugam avan mobile vedikkum da,0.9041023850440979,14.0,failed,1.0,0.8509429097175598
+1115,0,Thala machan richid entha padam hit aakanum,7.0,7.0,1.0,"[[5, ""hit"", ""ht""]]",Thala machan richid entha padam ht aakanum,0.9751010537147522,11.0,success,2.0,0.3322334885597229
+1119,0,kangana is look like deepa not amma,,,,,,,,skipped_incorrect,,
+1120,0,pakathana porra pongaluku engaloda aatatha 10th JANUARY 2K19,8.0,6.0,1.0,"[[6, ""JANUARY"", ""Januaaary""]]",pakathana porra pongaluku engaloda aatatha 10th Januaaary 2K19,0.9410461783409119,13.0,success,2.0,0.34141144156455994
+1122,1,itna ghatiya hai trailar lag raha hai ko tv serial dekh rahe hai thu hai aise trailar par,18.0,16.0,2.0,"[[1, ""ghatiya"", ""ghtya""], [13, ""thu"", ""thoo""]]",itna ghtya hai trailar lag raha hai ko tv serial dekh rahe hai thoo hai aise trailar par,0.9916661977767944,27.0,success,2.0,0.44505995512008667
+1131,0,"""Semma message @ 2:05.. """"ithu 96su.. Yaara emathuringa"""".. Apa irunthu antha manithar rasigargalai ComaLi aakitu irukkar..""",,,,,,,,skipped_incorrect,,
+1154,2,Intha udayanithi naaya why d potinga thu.. ellam ok but ithan minue,,,,,,,,skipped_incorrect,,
+1156,0,Kadaisila rajini ya kalaichinga paaru Vera level,7.0,6.0,1.0,"[[5, ""Vera"", ""Wera""]]",Kadaisila rajini ya kalaichinga paaru Wera level,0.9315321445465088,17.0,failed,0.0,0.5272359848022461
+1157,0,Vijay sethupathi fans like ah podunga,,,,,,,,skipped_incorrect,,
+1161,2,fire engine aa kupdunga anga yeriyudhu mavu thala fansukku,,,,,,,,skipped_incorrect,,
+1164,2,Singam 2 va fast forward ellama hari eduthirunthaarna 6 mani neram odum.. Idhu ethana mani neram odumo..,17.0,14.0,3.0,"[[10, ""neram"", ""neraam""], [15, ""neram"", ""nerram""], [3, ""fast"", ""faast""]]",Singam 2 va faast forward ellama hari eduthirunthaarna 6 mani neraam odum.. Idhu ethana mani nerram odumo..,0.9357038736343384,28.0,success,1.0,0.48866915702819824
+1165,0,56k dislike . neegalam irukkavaraikkum thala eppovum @ending pro,,,,,,,,skipped_incorrect,,
+1174,2,Youtubin enth patti enn chothicha annante aniyanmaar kayarikalichathaa ennn paranja mathi,11.0,11.0,1.0,"[[7, ""kayarikalichathaa"", ""kayarikalichhathaa""]]",Youtubin enth patti enn chothicha annante aniyanmaar kayarikalichhathaa ennn paranja mathi,0.998089075088501,20.0,success,1.0,0.4264042377471924
+1177,1,1st day pakaala nenacha feb 14 release apa veliya pona v2la santhaego vabthuro,13.0,10.0,2.0,"[[2, ""pakaala"", ""pakkaala""], [8, ""veliya"", ""weliya""]]",1st day pakkaala nenacha feb 14 release apa weliya pona v2la santhaego vabthuro,0.995995283126831,24.0,success,2.0,0.4243622124195099
+1188,1,Ethu ellam oruu trailar ah thu naiya,7.0,6.0,1.0,"[[5, ""thu"", ""tu""]]",Ethu ellam oruu trailar ah tu naiya,0.9814929962158203,11.0,failed,1.0,0.5511688590049744
+1189,0,Different genre la thala.... Thala kaana mass - trailer climax la....YSR ... idhu mela enna venum...,16.0,12.0,2.0,"[[0, ""Different"", ""Differrent""], [3, ""thala...."", ""thal....""]]",Differrent genre la thal.... Thala kaana mass - trailer climax la....YSR ... idhu mela enna venum...,0.9835779070854187,24.0,success,2.0,0.4063868522644043
+1195,0,"Gun vilayadudhu...,, yethanai rajini padam pathrukom",,,,,,,,skipped_incorrect,,
+1202,0,Yaru ellam thalaivar padhathuku marana waiting.........,6.0,6.0,1.0,"[[5, ""waiting........."", ""wtng.........""]]",Yaru ellam thalaivar padhathuku marana wtng.........,0.851730465888977,14.0,success,2.0,0.347279816865921
+1203,0,Mugamoodi part 2 maari erukkum pola,,,,,,,,skipped_incorrect,,
+1205,0,Dislike people are str bloods 🤣,,,,,,,,skipped_incorrect,,
+1208,1,Mokka da deiii ithelam Oru padama,6.0,6.0,1.0,"[[0, ""Mokka"", ""Mkka""]]",Mkka da deiii ithelam Oru padama,0.9287830591201782,11.0,failed,1.0,0.721530556678772
+1211,2,Inum mulichu pathutu irukiravan like ah podu..,,,,,,,,skipped_incorrect,,
+1221,0,Thala vaa thala evalo thaa adichale thirumba thirumba varuvanda thala,10.0,10.0,2.0,"[[9, ""thala"", ""thaala""], [1, ""vaa"", ""va""]]",Thala va thala evalo thaa adichale thirumba thirumba varuvanda thaala,0.9899976253509521,21.0,failed,0.0,0.552992045879364
+1222,0,Katta Support by Kerala Suriya Fans,6.0,5.0,1.0,"[[5, ""Fans"", ""Faans""]]",Katta Support by Kerala Suriya Faans,0.8908821940422058,11.0,success,1.0,0.14396385848522186
+1223,1,Rajini eppa da 1996 la Arasiyalukku varaen nu sonnaan?? DMK alliance ku support thaana pannaan?? Kirukku payalungalaa... Padam nakki kittu thaan poga pogudhu paarunga...,,,,,,,,skipped_incorrect,,
+1225,0,Chiyan sir ur look like Young guy....,,,,,,,,skipped_incorrect,,
+1234,0,"Arun Vijay looks dapper,, taru maru",,,,,,,,skipped_incorrect,,
+1237,0,Tha bangam dawww for 2ks n 90s...bangam,,,,,,,,skipped_incorrect,,
+1238,0,Trailer iku munadi yaru Ellam Treaser paikka vanthinka,8.0,8.0,1.0,"[[5, ""Treaser"", ""Trsr""]]",Trailer iku munadi yaru Ellam Trsr paikka vanthinka,0.943893313407898,13.0,success,2.0,0.3208535611629486
+1239,0,Absolutely stunning Selva sir Yuvan's therii BGM,7.0,6.0,1.0,"[[3, ""sir"", ""siiir""]]",Absolutely stunning Selva siiir Yuvan's therii BGM,0.962883472442627,10.0,failed,0.0,0.8932145833969116
+1241,0,Dai ni la oru aaalu Ajith vijay troll panra adhum masss scene ah,,,,,,,,skipped_incorrect,,
+1248,0,Arumuganeri Thevar community saarbagaa vazlthukalll,5.0,5.0,1.0,"[[4, ""vazlthukalll"", ""vzlthklll""]]",Arumuganeri Thevar community saarbagaa vzlthklll,0.9567378759384155,15.0,failed,0.0,0.8796058297157288
+1251,0,"Bgm semma maas , love u suriya , vera level",10.0,7.0,2.0,"[[1, ""semma"", ""semmaa""], [4, ""love"", ""lov""]]","Bgm semmaa maas , lov u suriya , vera level",0.8893556594848633,18.0,failed,0.0,0.8621152639389038
+1254,2,One like for Akshay Kumar fan's,6.0,5.0,1.0,"[[1, ""like"", ""leeke""]]",One leeke for Akshay Kumar fan's,0.9256808757781982,11.0,failed,2.0,0.40132537484169006
+1258,0,She is looking like RASHMI DESAI,6.0,5.0,1.0,"[[4, ""RASHMI"", ""Raashmi""]]",She is looking like Raashmi DESAI,0.9745651483535767,13.0,success,1.0,0.27725768089294434
+1268,0,Padam bayankara kodurama irunthalum.. Udhaya nidhi patha sirupu tha varuthu..,,,,,,,,skipped_incorrect,,
+1271,0,Thoongi Enthiracha vudane evlo million views nu paka vanthavanga like podunga....,11.0,10.0,1.0,"[[9, ""like"", ""likeee""]]",Thoongi Enthiracha vudane evlo million views nu paka vanthavanga likeee podunga....,0.9904054403305054,16.0,success,2.0,0.4093732535839081
+1282,0,Thalaivaaaaaaaa.. pakka mass. Invincible style samrat,6.0,6.0,1.0,"[[2, ""mass."", ""mss.""]]",Thalaivaaaaaaaa.. pakka mss. Invincible style samrat,0.8914245367050171,10.0,failed,0.0,0.7757465839385986
+1286,0,I am waiting waiting waiting nerkondaparavai thala movie ultimate trailor,10.0,8.0,2.0,"[[8, ""ultimate"", ""ooltimate""], [6, ""thala"", ""thhala""]]",I am waiting waiting waiting nerkondaparavai thhala movie ooltimate trailor,0.9179191589355469,22.0,failed,0.0,0.5614181756973267
+1289,0,Anyone here telugu sai pallavi fans,6.0,6.0,1.0,"[[4, ""pallavi"", ""palavi""]]",Anyone here telugu sai palavi fans,0.9877359867095947,15.0,success,1.0,0.09679695218801498
+1294,0,Yow ...indha alaluku vaisu agave illa ya da apudiye irukaru....,,,,,,,,skipped_incorrect,,
+1302,0,Pongal ku kandipa 2u vidhamaana sweet saapda porom,8.0,6.0,1.0,"[[5, ""sweet"", ""swweet""]]",Pongal ku kandipa 2u vidhamaana swweet saapda porom,0.9193651080131531,12.0,success,1.0,0.0376022644340992
+1305,0,Comali part 2 dha pola...sirichu saava porom,,,,,,,,skipped_incorrect,,
+1309,0,Ivaruku vayasu aagala man of masses for a reason,9.0,7.0,1.0,"[[5, ""masses"", ""maasses""]]",Ivaruku vayasu aagala man of maasses for a reason,0.9068892002105713,11.0,success,1.0,0.14225225150585175
+1310,2,Heh!! Vedalam teasar ahh break pannitom,,,,,,,,skipped_incorrect,,
+1314,1,ada pundegale unnu mada intha peee pundai padathle yadkerenga. ada tuuuu,11.0,11.0,2.0,"[[6, ""pundai"", ""pndi""], [1, ""pundegale"", ""pndgle""]]",ada pndgle unnu mada intha peee pndi padathle yadkerenga. ada tuuuu,0.8737831115722656,26.0,failed,1.0,0.625732958316803
+1317,2,Ithu selvaragavan movie ah ila ARM da ivlo karuthu oosi podringa nala iruntha seri,,,,,,,,skipped_incorrect,,
+1325,0,Marana mass i love u thalaivaaaa,6.0,4.0,1.0,"[[5, ""thalaivaaaa"", ""thhalaivaaaa""]]",Marana mass i love u thhalaivaaaa,0.9463058710098267,14.0,failed,0.0,0.9032624363899231
+1329,0,ENPT... Vena... ASURAN... Venum... Which... One... Like...?,7.0,7.0,1.0,"[[5, ""One..."", ""Oneee...""]]",ENPT... Vena... ASURAN... Venum... Which... Oneee... Like...?,0.9920654892921448,10.0,success,2.0,0.45240485668182373
+1330,2,padam semma mass ah eruka pokuthu Oru punithamana kadhala nadagama nadathiya naigaluku eni appu Tha,15.0,14.0,1.0,"[[2, ""mass"", ""mss""]]",padam semma mss ah eruka pokuthu Oru punithamana kadhala nadagama nadathiya naigaluku eni appu Tha,0.9048210978507996,18.0,success,1.0,0.4076271057128906
+1331,0,Pink movie puthusu irukkuma .iam w,6.0,5.0,1.0,"[[4, "".iam"", "".eeam""]]",Pink movie puthusu irukkuma .eeam w,0.9663593769073486,10.0,failed,0.0,0.43801039457321167
+1332,0,Style a irukena ...... Naturally ... Pongaluku sweat sapda porom.............,10.0,7.0,1.0,"[[4, ""Naturally"", ""Naaturally""]]",Style a irukena ...... Naaturally ... Pongaluku sweat sapda porom.............,0.941686749458313,14.0,success,1.0,0.34791603684425354
+1335,0,Unmaiya thala fana irrutha like poduga,6.0,6.0,1.0,"[[1, ""thala"", ""thaala""]]",Unmaiya thaala fana irrutha like poduga,0.9929944276809692,13.0,success,2.0,0.310568243265152
+1345,0,"Super o super thalaiva...... Ella scene num Mass thailaiva,Neenga eppavume style King thalaivaaaa.Super star Rajini na Massss....",17.0,13.0,3.0,"[[10, ""style"", ""styl""], [3, ""thalaiva......"", ""thalaiwa......""], [0, ""Super"", ""Supeeer""]]","Supeeer o super thalaiwa...... Ella scene num Mass thailaiva,Neenga eppavume styl King thalaivaaaa.Super star Rajini na Massss....",0.9654243588447571,30.0,failed,0.0,0.7298986911773682
+1346,0,Trailer climax kageve padatha parkalaam🤣🤣🤣🤣rajini senjitanunga...,,,,,,,,skipped_incorrect,,
+1347,2,Ellam k...but music mokka...hip hop aadhi ah potruklam...,,,,,,,,skipped_incorrect,,
+1352,0,Sooper Pettai Trailer S Bajrangi Baaijaan film la Nawasuddin Siddiqi comedy police pettai la villain aa?,,,,,,,,skipped_incorrect,,
+1361,0,Super Shankar sir what a talent,6.0,5.0,1.0,"[[2, ""sir"", ""seer""]]",Super Shankar seer what a talent,0.9615543484687805,9.0,failed,0.0,0.8194729685783386
+1363,0,Last line yaaraiyooo solldra mathiri irukku..... Thala,7.0,7.0,1.0,"[[6, ""Thala"", ""Thaala""]]",Last line yaaraiyooo solldra mathiri irukku..... Thaala,0.9962968826293945,14.0,success,2.0,0.34980231523513794
+1367,0,appadilam solla kudathu......paaaah chance ah illa sema cute...yaarukulam antha scene pathu goosebumps aninga,,,,,,,,skipped_incorrect,,
+1379,1,Kola gaadula iruka... Thalaivaaaaaaaa waiting layea veri aaguthey,,,,,,,,skipped_incorrect,,
+1380,2,Nice funny video I like it,,,,,,,,skipped_incorrect,,
+1381,0,Nambe aatchi varumle thambi ... Varum paar kaathiripom,,,,,,,,skipped_incorrect,,
+1382,0,"Rajini from 1996 still same announcement semmaaaaaa,kalaai",7.0,5.0,1.0,"[[1, ""from"", ""frooom""]]","Rajini frooom 1996 still same announcement semmaaaaaa,kalaai",0.9114291667938232,10.0,failed,0.0,0.5646460652351379
+1385,0,Deai trailer ah repeat mode poitu iruku waiting for aug 15,,,,,,,,skipped_incorrect,,
+1388,0,thala thala than mass marana mass,6.0,6.0,1.0,"[[0, ""thala"", ""tala""]]",tala thala than mass marana mass,0.9761995673179626,13.0,failed,0.0,0.8670042157173157
+1389,0,Omg vjs ARR BGM,,,,,,,,skipped_incorrect,,
+1395,0,Marana mass thala I am waiting🦁🦁🦁🦁🦁🦁🦁,6.0,4.0,1.0,"[[2, ""thala"", ""thhala""]]",Marana mass thhala I am waiting🦁🦁🦁🦁🦁🦁🦁,0.9890255928039551,11.0,failed,0.0,0.8046526908874512
+1405,0,Yow Yuvan pottu pirichi vachirukayah,,,,,,,,skipped_incorrect,,
+1412,0,Vera Leval Thala Na Chiyaan Vikram Fan I love you Thala,11.0,9.0,2.0,"[[8, ""love"", ""lov""], [9, ""you"", ""yu""]]",Vera Leval Thala Na Chiyaan Vikram Fan I lov yu Thala,0.9586853384971619,19.0,failed,0.0,0.584938108921051
+1418,2,Trailer vera level!!!Kandippa Viswasam vida Petta BLOCKBUSTER hit agum...,,,,,,,,skipped_incorrect,,
+1428,0,Oru oru frame um therikkudhu,,,,,,,,skipped_incorrect,,
+1431,2,Padam nalla odum....bigil oothikum...athukku unga trailer sooper,,,,,,,,skipped_incorrect,,
+1432,0,Trending no1 thala YOUTUBE KING THALA,6.0,5.0,1.0,"[[4, ""KING"", ""Kiiing""]]",Trending no1 thala YOUTUBE Kiiing THALA,0.9321079850196838,10.0,failed,0.0,0.8659627437591553
+1433,2,yoww. oru manushen yettana gettup la ya nadikkiredhu.,,,,,,,,skipped_incorrect,,
+1438,0,Next Aadukalam Is Loading. Ha..?? 🤩,6.0,3.0,1.0,"[[1, ""Aadukalam"", ""Aadookalam""]]",Next Aadookalam Is Loading. Ha..?? 🤩,0.9915348291397095,10.0,failed,0.0,0.5133253931999207
+1439,0,Just 200k likes venum 1 million cross aagum,,,,,,,,skipped_incorrect,,
+1440,0,I'm Vijay fan but trailer vera level,,,,,,,,skipped_incorrect,,
+1448,0,Thalaivar mass vijay anna gethu Sasi sir waiting,8.0,8.0,2.0,"[[6, ""sir"", ""siiir""], [1, ""mass"", ""mss""]]",Thalaivar mss vijay anna gethu Sasi siiir waiting,0.903938353061676,15.0,failed,0.0,0.6695627570152283
+1469,0,Thala and Yuvan => Mega Mass !,7.0,5.0,1.0,"[[5, ""Mass"", ""Maass""]]",Thala and Yuvan => Mega Maass !,0.9689604043960571,9.0,failed,0.0,0.7407330870628357
+1472,0,Acting king 🤩🤩🤩🤩 waiting thalaivaaaaaaa,5.0,4.0,1.0,"[[1, ""king"", ""kng""]]",Acting kng 🤩🤩🤩🤩 waiting thalaivaaaaaaa,0.8744303584098816,9.0,failed,0.0,0.8271880745887756
+1475,0,Jayam Ravi Anna osm na trailer sema fun.....,8.0,7.0,2.0,"[[2, ""Anna"", ""Aanna""], [7, ""fun....."", ""foon.....""]]",Jayam Ravi Aanna osm na trailer sema foon.....,0.9239606261253357,16.0,failed,0.0,0.7613384127616882
+1484,0,ARJUN TRUE FAN HIIT LIKE HERE,6.0,6.0,1.0,"[[5, ""HERE"", ""Herre""]]",ARJUN TRUE FAN HIIT LIKE Herre,0.854300856590271,11.0,failed,0.0,0.5831668376922607
+1486,1,Mairu maari padam eduka tha laaiku #aaathoo,7.0,7.0,1.0,"[[3, ""eduka"", ""edooka""]]",Mairu maari padam edooka tha laaiku #aaathoo,0.9759658575057983,14.0,failed,1.0,0.539445161819458
+1488,0,end comedy semma ya arasiyaluku varuvathu uruthi,,,,,,,,skipped_incorrect,,
+1496,0,coin rotate semma massssss anna,5.0,5.0,1.0,"[[3, ""massssss"", ""maaassssss""]]",coin rotate semma maaassssss anna,0.9514285326004028,9.0,failed,0.0,0.8857365250587463
+1502,1,Idhu oru short-film ah movie ya eduthurkanga,7.0,4.0,1.0,"[[0, ""Idhu"", ""Idhuuu""]]",Idhuuu oru short-film ah movie ya eduthurkanga,0.9909691214561462,11.0,failed,1.0,0.5783758759498596
+1508,1,Teaser purinjavanga kojam sollunaga sathyama yanaku purila.,7.0,7.0,1.0,"[[2, ""kojam"", ""kojaaam""]]",Teaser purinjavanga kojaaam sollunaga sathyama yanaku purila.,0.9908508062362671,13.0,failed,1.0,0.505095362663269
+1513,0,Padam Vera level vetri pera vaazhthukkal,6.0,6.0,1.0,"[[5, ""vaazhthukkal"", ""vzhthkkl""]]",Padam Vera level vetri pera vzhthkkl,0.9079415798187256,18.0,failed,0.0,0.8567429780960083
+1522,0,Vekkaiyin verithanam vera mathiri irukum pola... Vetrimaran sir.. u r legent... Adutha award readynu nenaikiren.,15.0,13.0,2.0,"[[7, ""sir.."", ""seer..""], [12, ""award"", ""aaward""]]",Vekkaiyin verithanam vera mathiri irukum pola... Vetrimaran seer.. u r legent... Adutha aaward readynu nenaikiren.,0.9142053127288818,22.0,success,2.0,0.24665550887584686
+1523,0,Pls let it not be surya....,,,,,,,,skipped_incorrect,,
+1532,0,11M...Suriya Anna voda first 13M views teaser kaappaan teaser than irukkum,11.0,9.0,1.0,"[[1, ""Anna"", ""Annaaa""]]",11M...Suriya Annaaa voda first 13M views teaser kaappaan teaser than irukkum,0.9972288012504578,14.0,success,2.0,0.443935751914978
+1537,1,Ethu aellam numbura mathriya eruku. Pommai paddam pola. Sakthiman 2,10.0,9.0,2.0,"[[5, ""Pommai"", ""Pmmi""], [4, ""eruku."", ""erukuuu.""]]",Ethu aellam numbura mathriya erukuuu. Pmmi paddam pola. Sakthiman 2,0.9881948828697205,21.0,failed,1.0,0.5300954580307007
+1539,0,Ithula vara vendandi penne song engayyya enga thedunalum kidaikamatiku,,,,,,,,skipped_incorrect,,
+1540,0,Thalaivar Mass Speech Mavana Kola Kandu la Eruka Kolama Vitamata .......,,,,,,,,skipped_incorrect,,
+1546,0,Terrific STR #Vantha_Raja_Vah_Dha_Varuven Ni Vah Thalaivah Nanga Irukom ARR Music Vera Level,12.0,10.0,1.0,"[[11, ""Level"", ""Leveeel""]]",Terrific STR #Vantha_Raja_Vah_Dha_Varuven Ni Vah Thalaivah Nanga Irukom ARR Music Vera Leveeel,0.9475929141044617,15.0,success,2.0,0.2985003590583801
+1550,0,Ada dei nama sambatha da dei,,,,,,,,skipped_incorrect,,
+1557,0,5 HRS 4.1M views. Thalaivaa Semma mass,7.0,5.0,1.0,"[[5, ""Semma"", ""Sema""]]",5 HRS 4.1M views. Thalaivaa Sema mass,0.9912071228027344,11.0,failed,0.0,0.5895286798477173
+1558,0,BGM Vera level ..iruku ...u1 ..love u,7.0,5.0,1.0,"[[1, ""Vera"", ""Wera""]]",BGM Wera level ..iruku ...u1 ..love u,0.9808022975921631,12.0,failed,0.0,0.8237641453742981
+1559,0,Jai thalaiva 68 la superb style,6.0,4.0,1.0,"[[4, ""superb"", ""supeeerb""]]",Jai thalaiva 68 la supeeerb style,0.9440419673919678,9.0,failed,0.0,0.6165478229522705
+1560,0,Haha rajini vachi bangam paninga parungada anga irkkingada...🤣🤣🤣🤣,,,,,,,,skipped_incorrect,,
+1566,1,Tamil Nadu naasama povathu uruthi.... Thuuu,6.0,6.0,1.0,"[[3, ""povathu"", ""pvthu""]]",Tamil Nadu naasama pvthu uruthi.... Thuuu,0.9892690777778625,15.0,failed,1.0,0.42002642154693604
+1575,2,Beethoven music never gets old,5.0,5.0,1.0,"[[2, ""never"", ""newer""]]",Beethoven music newer gets old,0.8733718395233154,10.0,success,1.0,0.2103845179080963
+1579,0,veri veri Vera leval,4.0,4.0,1.0,"[[2, ""Vera"", ""Ver""]]",veri veri Ver leval,0.946290135383606,16.0,success,2.0,0.40181484818458557
+1586,0,STR & VIJAY SETHUPATHI MASS,5.0,4.0,1.0,"[[2, ""VIJAY"", ""Vizay""]]",STR & Vizay SETHUPATHI MASS,0.9545078873634338,12.0,failed,0.0,0.8691688776016235
+1587,0,Yow verithanama iruku ma vera level,6.0,5.0,1.0,"[[5, ""level"", ""levvel""]]",Yow verithanama iruku ma vera levvel,0.8272672295570374,10.0,failed,0.0,0.48385098576545715
+1588,1,Enna Da likes mukkitu iruku ? Aamai kunjukala where 🤣🤣🤣🤣🤣,10.0,8.0,2.0,"[[3, ""mukkitu"", ""mkktu""], [1, ""Da"", ""Daa""]]",Enna Daa likes mkktu iruku ? Aamai kunjukala where 🤣🤣🤣🤣🤣,0.9790222644805908,16.0,failed,1.0,0.5370120406150818
+1592,1,Ithu yellam oru padam... Yenda padathuku poonam aschu,8.0,8.0,2.0,"[[1, ""yellam"", ""yllm""], [7, ""aschu"", ""aschuuu""]]",Ithu yllm oru padam... Yenda padathuku poonam aschuuu,0.972280740737915,19.0,success,0.0,0.20262834429740906
+1599,0,All the best from Arnold Schwarzenegger fans,7.0,7.0,1.0,"[[0, ""All"", ""Al""]]",Al the best from Arnold Schwarzenegger fans,0.9851828813552856,11.0,failed,0.0,0.601552426815033
+1600,0,Sirapana tharamana sambavangala enidhan pakka pora,6.0,6.0,1.0,"[[4, ""pakka"", ""pakk""]]",Sirapana tharamana sambavangala enidhan pakk pora,0.9680235385894775,11.0,success,1.0,0.1273077428340912
+1602,0,Best wishes nerkonda paarvai by THALAPATHY fans,7.0,6.0,1.0,"[[5, ""THALAPATHY"", ""Thalapaaathy""]]",Best wishes nerkonda paarvai by Thalapaaathy fans,0.9637742042541504,12.0,failed,0.0,0.601887583732605
+1606,0,13 Million views soon...,4.0,3.0,1.0,"[[1, ""Million"", ""Meellion""]]",13 Meellion views soon...,0.9170032739639282,8.0,failed,0.0,0.7075963020324707
+1613,0,Thalaivar oda style mass yella ithu la tha muzhusa pakka porom romba naal appro,14.0,13.0,2.0,"[[11, ""romba"", ""rommba""], [5, ""ithu"", ""ithoo""]]",Thalaivar oda style mass yella ithoo la tha muzhusa pakka porom rommba naal appro,0.9952194690704346,26.0,success,2.0,0.32699716091156006
+1614,0,Surya va thalaiva va thalaiva. Thalaiva masss.....,7.0,5.0,1.0,"[[0, ""Surya"", ""Surrya""]]",Surrya va thalaiva va thalaiva. Thalaiva masss.....,0.9260062575340271,12.0,failed,0.0,0.8466764688491821
+1621,1,Editing feel like old one Surya gd,7.0,6.0,1.0,"[[0, ""Editing"", ""Edeeting""]]",Edeeting feel like old one Surya gd,0.9205982685089111,11.0,success,2.0,0.3680088520050049
+1623,0,semma mass va Thala your great,6.0,5.0,1.0,"[[4, ""your"", ""yooor""]]",semma mass va Thala yooor great,0.8785235285758972,9.0,failed,0.0,0.9146671295166016
+1627,0,Thungum bothu oruvati trailer paathutu povom nu vantha vanga like podunga,11.0,10.0,1.0,"[[9, ""like"", ""likeee""]]",Thungum bothu oruvati trailer paathutu povom nu vantha vanga likeee podunga,0.9924939870834351,16.0,success,2.0,0.3907020092010498
+1628,1,Nee enna captain America va ?,6.0,4.0,1.0,"[[0, ""Nee"", ""Ne""]]",Ne enna captain America va ?,0.8987249732017517,8.0,success,2.0,0.31580597162246704
+1629,0,Seeman annan'in mind voice Yaarya nee? Enakke unna paakanum pola irukke.. :),,,,,,,,skipped_incorrect,,
+1636,0,Kujay Kunjikal...already 3 Days Still Trending in Malaysia,8.0,5.0,1.0,"[[3, ""Days"", ""Dys""]]",Kujay Kunjikal...already 3 Dys Still Trending in Malaysia,0.9384629726409912,10.0,success,1.0,0.23488563299179077
+1637,0,Jiii a Ku oru hittu parcel,6.0,4.0,1.0,"[[4, ""hittu"", ""httu""]]",Jiii a Ku oru httu parcel,0.8989212512969971,11.0,success,1.0,0.17322584986686707
+1644,0,Suriya sir 🤗🤗 Mohan laal ji🤗🤗,6.0,4.0,1.0,"[[0, ""Suriya"", ""Sureeya""]]",Sureeya sir 🤗🤗 Mohan laal ji🤗🤗,0.8698238730430603,12.0,failed,0.0,0.8624197840690613
+1646,0,Kadasiya Vara dialogue dislikes pottavangaluku correct ta irukku ...,,,,,,,,skipped_incorrect,,
+1649,0,He is back U haters ...Actor surya is backkkkkkMAY 31 Rattham therika therika sambavam iruku,,,,,,,,skipped_incorrect,,
+1652,0,trailer mass aa irrukum nenacha kola mass aa irrukku Ajith sir vera level,13.0,11.0,3.0,"[[12, ""level"", ""levvel""], [6, ""mass"", ""maass""], [10, ""sir"", ""siiir""]]",trailer mass aa irrukum nenacha kola maass aa irrukku Ajith siiir vera levvel,0.8996686935424805,22.0,failed,0.0,0.43249374628067017
+1653,0,aalaporaan thamizhan song 62 million views summa sonnan yaarum sandaiku varathinga,11.0,10.0,1.0,"[[4, ""million"", ""milion""]]",aalaporaan thamizhan song 62 milion views summa sonnan yaarum sandaiku varathinga,0.9976768493652344,15.0,success,2.0,0.39272168278694153
+1654,0,Andha bike adhu IMPULSE ah?🤔 Illa modified Fz ?,,,,,,,,skipped_incorrect,,
+1655,0,Semma bgm harries jayarajand different getup suriya anna semma,9.0,9.0,2.0,"[[7, ""anna"", ""aanna""], [1, ""bgm"", ""bggm""]]",Semma bggm harries jayarajand different getup suriya aanna semma,0.9768490791320801,36.0,failed,0.0,0.6820206642150879
+1660,0,Fans association illame ivalo kondadurangale iruntha vera level....,8.0,8.0,1.0,"[[7, ""level...."", ""levvel....""]]",Fans association illame ivalo kondadurangale iruntha vera levvel....,0.9306315183639526,13.0,success,2.0,0.35368281602859497
+1662,0,wait and watch ennu neraya neraya neraya Erika Thala mass activity's,11.0,10.0,2.0,"[[0, ""wait"", ""wet""], [1, ""and"", ""aaand""]]",wet aaand watch ennu neraya neraya neraya Erika Thala mass activity's,0.879485011100769,20.0,failed,0.0,0.5661644339561462
+1665,0,Ajith sir Yuvan combo ku wait panravakala like here,9.0,8.0,1.0,"[[8, ""here"", ""herre""]]",Ajith sir Yuvan combo ku wait panravakala like herre,0.9132043719291687,13.0,success,2.0,0.35917219519615173
+1668,0,Thala rasigan endru solleda...thalai nimirndhu nilladha...,6.0,5.0,1.0,"[[0, ""Thala"", ""Thaala""]]",Thaala rasigan endru solleda...thalai nimirndhu nilladha...,0.9974246621131897,12.0,success,2.0,0.4241371750831604
+1669,2,Super but apdiye antha pollachi matterah oru movieah etutha nalla irruku yana apatha ethu nataga kathal apdinu theriyu,,,,,,,,skipped_incorrect,,
+1672,2,Thalaiverukku likes kammiya irukku. haters athigama irukkanga.ana enga Thalaiver vetriya thaadukka mudiyathu,12.0,11.0,1.0,"[[1, ""likes"", ""leekes""]]",Thalaiverukku leekes kammiya irukku. haters athigama irukkanga.ana enga Thalaiver vetriya thaadukka mudiyathu,0.8970472812652588,16.0,success,1.0,0.3767692446708679
+1673,1,Waste padam tharu maru flop aamai nakkis,7.0,7.0,1.0,"[[4, ""flop"", ""flp""]]",Waste padam tharu maru flp aamai nakkis,0.9458804130554199,12.0,failed,1.0,0.861574113368988
+1693,0,WAITING FOR NADIPPIN NAYAKAN SURYA KAAPPAAN,,,,,,,,skipped_incorrect,,
+1694,1,Ithu enna pei padathavida mosama iruku......ithallam peinga partha marupadiyum payathula sucide pannikum polaye....,13.0,12.0,3.0,"[[10, ""sucide"", ""sucideee""], [11, ""pannikum"", ""pnnkm""], [2, ""pei"", ""peee""]]",Ithu enna peee padathavida mosama iruku......ithallam peinga partha marupadiyum payathula sucideee pnnkm polaye....,0.9825103878974915,29.0,success,2.0,0.4483834207057953
+1695,0,great men ajith sir..............i love ajith.........,6.0,5.0,1.0,"[[0, ""great"", ""grt""]]",grt men ajith sir..............i love ajith.........,0.8830724954605103,10.0,failed,0.0,0.8197094202041626
+1696,0,Pongal ku sirappaana tharamaana sweet saapada porom pola,8.0,7.0,1.0,"[[4, ""sweet"", ""swweet""]]",Pongal ku sirappaana tharamaana swweet saapada porom pola,0.9200834035873413,13.0,success,1.0,0.29463326930999756
+1697,0,CHiyaan Vikram fans hit like semmaya irukku,7.0,7.0,1.0,"[[1, ""Vikram"", ""Veekram""]]",CHiyaan Veekram fans hit like semmaya irukku,0.9697040319442749,14.0,failed,0.0,0.5770294070243835
+1698,0,Sk anna fans like podunga,5.0,4.0,1.0,"[[1, ""anna"", ""ana""]]",Sk ana fans like podunga,0.9465460777282715,9.0,failed,0.0,0.435090035200119
+1709,0,Ethuvarai ulagil vera entha trailarum en thalaivar movie 2.o trailer pola illa,,,,,,,,skipped_incorrect,,
+1710,0,Aiyooooooo theivameeeeeeeeeeeee tnqqqq karthiik suburaj sir,6.0,6.0,1.0,"[[1, ""theivameeeeeeeeeeeee"", ""thvme""]]",Aiyooooooo thvme tnqqqq karthiik suburaj sir,0.9493534564971924,16.0,success,2.0,0.2896580994129181
+1712,0,Jeyam and yogi vera level perfomence......,6.0,6.0,1.0,"[[3, ""vera"", ""wera""]]",Jeyam and yogi wera level perfomence......,0.9697262048721313,13.0,failed,0.0,0.6976133584976196
+1718,2,"Aanmaiyai patri velakkenne maathiri pesiya ilayaraja avargale,,, Ippe engge ponnuce ungge sontha music??? VM kitte sollevaa??? Ippadikku Un magan yuvanode theevera rasigan",22.0,20.0,1.0,"[[12, ""music???"", ""musiiic???""]]","Aanmaiyai patri velakkenne maathiri pesiya ilayaraja avargale,,, Ippe engge ponnuce ungge sontha musiiic??? VM kitte sollevaa??? Ippadikku Un magan yuvanode theevera rasigan",0.9436519145965576,26.0,success,1.0,0.4370518624782562
+1721,0,The first scene was jayalalitha amma's first tamil movie vennira aadai....,,,,,,,,skipped_incorrect,,
+1730,1,Kangana Ranawat is making Jayalalithas insult,6.0,5.0,1.0,"[[5, ""insult"", ""insuuult""]]",Kangana Ranawat is making Jayalalithas insuuult,0.9438923597335815,11.0,success,0.0,0.1930536925792694
+1731,0,Yuvan Music Vera level,4.0,4.0,1.0,"[[1, ""Music"", ""Moosic""]]",Yuvan Moosic Vera level,0.8180400133132935,10.0,failed,0.0,0.8550182580947876
+1732,0,Thalaiva super .vazhdukkal sangkar sir .& 2.o team,8.0,6.0,2.0,"[[4, ""sir"", ""seer""], [1, ""super"", ""supeeer""]]",Thalaiva supeeer .vazhdukkal sangkar seer .& 2.o team,0.9106405973434448,14.0,failed,0.0,0.44797825813293457
+1733,0,Indha maadhri padam paathu yevlo varusham aagudhu,,,,,,,,skipped_incorrect,,
+1735,0,Vadachennai ku aprom oru come back pa,7.0,5.0,1.0,"[[4, ""come"", ""comme""]]",Vadachennai ku aprom oru comme back pa,0.8964285254478455,10.0,success,1.0,0.28155770897865295
+1737,2,Ellam ok entha harrish ah nenacha payama eruku,,,,,,,,skipped_incorrect,,
+1742,0,paaka thana pora indha kaali yoda aatatha!,,,,,,,,skipped_incorrect,,
+1745,2,2019 June 2 indha trailer ah pathavanga yarum irukkingala,9.0,6.0,2.0,"[[3, ""indha"", ""indh""], [8, ""irukkingala"", ""irukkingal""]]",2019 June 2 indh trailer ah pathavanga yarum irukkingal,0.9896361231803894,20.0,success,0.0,0.38750478625297546
+1750,1,Heat like for Akshay and Rajnikant,,,,,,,,skipped_incorrect,,
+1756,0,Vera level trailer tq editor Ruben,6.0,5.0,1.0,"[[0, ""Vera"", ""Wera""]]",Wera level trailer tq editor Ruben,0.9787110090255737,12.0,failed,0.0,0.6625709533691406
+1764,0,trailer super seemmmaaaaaaaaaaaa maaaassssssssssssss..............,4.0,4.0,1.0,"[[1, ""super"", ""supeeer""]]",trailer supeeer seemmmaaaaaaaaaaaa maaaassssssssssssss..............,0.8950732946395874,9.0,failed,0.0,0.7812699675559998
+1766,0,R u a virgin? Vera level dialogue thala,8.0,5.0,1.0,"[[7, ""thala"", ""tala""]]",R u a virgin? Vera level dialogue tala,0.9852350354194641,12.0,success,2.0,0.40646135807037354
+1767,0,Thala pola varuma.... Never ever give up,7.0,6.0,1.0,"[[3, ""Never"", ""Nvr""]]",Thala pola varuma.... Nvr ever give up,0.9396559000015259,11.0,failed,0.0,0.7265869975090027
+1768,0,Siva anna super BEST OF LUCK,6.0,5.0,1.0,"[[1, ""anna"", ""aanna""]]",Siva aanna super BEST OF LUCK,0.9616609811782837,10.0,failed,0.0,0.8658772706985474
+1771,0,Kya smail hai ajith bhai ki super,7.0,6.0,1.0,"[[6, ""super"", ""supeeer""]]",Kya smail hai ajith bhai ki supeeer,0.9241833686828613,11.0,success,1.0,0.09384474903345108
+1773,2,Ennada kaila laddu'a kuduthutu trailer'la jilebi'a pichi potrukingaa.... Oruvelai pink movie kooda ippadi dhaa irukumoo🤪🤪🤪🤪,,,,,,,,skipped_incorrect,,
+1776,1,Pandee pesum pothu.. Thala ukkarra sangi pundannu solliruntha weight ah irunthurukkum,11.0,10.0,2.0,"[[6, ""pundannu"", ""pndnnu""], [1, ""pesum"", ""pesuuum""]]",Pandee pesuuum pothu.. Thala ukkarra sangi pndnnu solliruntha weight ah irunthurukkum,0.9890795350074768,22.0,failed,1.0,0.4301263391971588
+1777,1,Visvasam Remix music vera level bro Gv 🤘Visvasam 2.0 musics alluthu,,,,,,,,skipped_incorrect,,
+1778,0,Wathaa deii wowww semmaya yoow,,,,,,,,skipped_incorrect,,
+1782,2,Poradama ava pogavu matan sagavu matan phoenix parava madhiri erika erika ezhundhu vara u will see my rage thala da,,,,,,,,skipped_incorrect,,
+1786,0,thalaivaaaaa suma alluthu evlo nal aachu ipdi ungala screen la parthu karthik subburaj thx broooooooo,15.0,14.0,2.0,"[[13, ""thx"", ""thhx""], [10, ""parthu"", ""parthoo""]]",thalaivaaaaa suma alluthu evlo nal aachu ipdi ungala screen la parthoo karthik subburaj thhx broooooooo,0.9303363561630249,25.0,success,2.0,0.4061747193336487
+1790,0,Paanda review pathu vanthavanga like podunga,6.0,6.0,1.0,"[[4, ""like"", ""lke""]]",Paanda review pathu vanthavanga lke podunga,0.8977804780006409,12.0,success,2.0,0.3362177610397339
+1792,0,Like podunga enga ajith Annan ku,6.0,5.0,1.0,"[[4, ""Annan"", ""Annaaan""]]",Like podunga enga ajith Annaaan ku,0.9639440178871155,10.0,failed,0.0,0.38596323132514954
+1797,0,afternoon trailer paaka vandha suriya anna fans,7.0,7.0,1.0,"[[5, ""anna"", ""ana""]]",afternoon trailer paaka vandha suriya ana fans,0.9698619246482849,12.0,failed,0.0,0.7333199977874756
+1799,0,Illuminati pathi pesuna muthal thamil padam,,,,,,,,skipped_incorrect,,
+1806,0,Trailer pala thadava parthavanga mattum our like,,,,,,,,skipped_incorrect,,
+1807,0,Bgm vera level Gv done his best,7.0,6.0,1.0,"[[1, ""vera"", ""wera""]]",Bgm wera level Gv done his best,0.9679761528968811,13.0,failed,0.0,0.7549595832824707
+1815,0,Trailer Nlam Nalla Dhan Iruku Padam Oduna Pothum Chiyaan My FaV,11.0,10.0,1.0,"[[10, ""FaV"", ""Phav""]]",Trailer Nlam Nalla Dhan Iruku Padam Oduna Pothum Chiyaan My Phav,0.9732930660247803,16.0,success,2.0,0.34691306948661804
+1824,0,"ln 9 minutes 88k likes , Ajith sir fans like here ..",12.0,7.0,1.0,"[[10, ""here"", ""herre""]]","ln 9 minutes 88k likes , Ajith sir fans like herre ..",0.9551545977592468,12.0,success,2.0,0.27482977509498596
+1826,0,Thala vera mari irukaru sema argument,6.0,6.0,1.0,"[[4, ""sema"", ""semaa""]]",Thala vera mari irukaru semaa argument,0.9939782619476318,12.0,failed,0.0,0.693823516368866
+1829,1,Unlike pannava ava amma ellam item tha Thevadiyanga pasangala Ungamma koothingala kilichiduvan,12.0,12.0,2.0,"[[1, ""pannava"", ""panava""], [11, ""kilichiduvan"", ""klchdvn""]]",Unlike panava ava amma ellam item tha Thevadiyanga pasangala Ungamma koothingala klchdvn,0.9804638624191284,34.0,failed,1.0,0.8511442542076111
+1833,1,Ponnunga Mela Kai vekarthu prachana illa yaar Kai vekaranu than prachana enga poi irunthinga #pollachi #issue #appo #aanda #parambara's,,,,,,,,skipped_incorrect,,
+1836,2,SK fans ah vida Arjun Fans than adhigama irukainga daw,10.0,8.0,1.0,"[[1, ""fans"", ""faans""]]",SK faans ah vida Arjun Fans than adhigama irukainga daw,0.9606524705886841,14.0,success,1.0,0.3966307044029236
+1839,0,Trailer super atkasam ma irukku... waiting for the movie....,9.0,8.0,2.0,"[[1, ""super"", ""supeeer""], [7, ""the"", ""thhe""]]",Trailer supeeer atkasam ma irukku... waiting for thhe movie....,0.9562470316886902,16.0,failed,0.0,0.4881611466407776
+1843,0,Supera Iruku Nala social Message Padam Vetrie Para Vazlathukal,9.0,9.0,2.0,"[[8, ""Vazlathukal"", ""Vazlathukaaal""], [0, ""Supera"", ""Soopera""]]",Soopera Iruku Nala social Message Padam Vetrie Para Vazlathukaaal,0.958233118057251,24.0,success,2.0,0.15948903560638428
+1845,0,Bigil trailer pathuttu inga vandhavaga like poduga,,,,,,,,skipped_incorrect,,
+1848,0,Sagadikanum ponnugala emathi kootinu pora naigkaa 100 trailer sema,9.0,8.0,1.0,"[[8, ""sema"", ""semaa""]]",Sagadikanum ponnugala emathi kootinu pora naigkaa 100 trailer semaa,0.994096577167511,14.0,success,1.0,0.15738867223262787
+1849,0,Video super mass mass mass mass mass mass mass mass mass mass mass mass,14.0,14.0,1.0,"[[1, ""super"", ""supper""]]",Video supper mass mass mass mass mass mass mass mass mass mass mass mass,0.8618729710578918,61.0,failed,0.0,0.5875006318092346
+1853,0,neraya neraya neraya neraya neraya neraya.,6.0,6.0,1.0,"[[5, ""neraya."", ""nerayaaa.""]]",neraya neraya neraya neraya neraya nerayaaa.,0.9935978651046753,12.0,failed,0.0,0.8914787173271179
+1859,0,same shit again and again and again......,7.0,7.0,1.0,"[[0, ""same"", ""sam""]]",sam shit again and again and again......,0.857780933380127,13.0,success,1.0,0.2688511610031128
+1869,0,Eppudi pathalum Padam mokaya than irukum,,,,,,,,skipped_incorrect,,
+1878,0,Atlee therikka vitrukkaaru nga superb. Extramly super maassss,8.0,8.0,2.0,"[[2, ""vitrukkaaru"", ""vtrkkru""], [6, ""super"", ""supeeer""]]",Atlee therikka vtrkkru nga superb. Extramly supeeer maassss,0.9148015975952148,22.0,failed,0.0,0.7587300539016724
+1881,0,Super star rajani sir is next chief minister tamilnadu,9.0,8.0,1.0,"[[0, ""Super"", ""Spr""]]",Spr star rajani sir is next chief minister tamilnadu,0.9541897177696228,13.0,success,2.0,0.3305627107620239
+1888,1,1:40 Vjs Jithu Laugh Makkal Selvan Forever,,,,,,,,skipped_incorrect,,
+1890,0,Mass marana mass dhanush Anna love you,7.0,7.0,1.0,"[[3, ""dhanush"", ""dhhanush""]]",Mass marana mass dhhanush Anna love you,0.9929560422897339,15.0,failed,0.0,0.9215852618217468
+1897,0,Bgmkagave 1000 dhadava indha trailera pakkalaam,6.0,5.0,1.0,"[[5, ""pakkalaam"", ""paakkalaam""]]",Bgmkagave 1000 dhadava indha trailera paakkalaam,0.9286186695098877,11.0,success,1.0,0.22467300295829773
+1902,1,Thalapathy ya vachi enda epadi panni irukkinga,7.0,6.0,1.0,"[[5, ""panni"", ""pnni""]]",Thalapathy ya vachi enda epadi pnni irukkinga,0.9186133146286011,13.0,failed,1.0,0.5545414686203003
+1908,0,ippo trailer parkura angaali pangaali ellaam oru like podunga,9.0,9.0,1.0,"[[7, ""like"", ""lik""]]",ippo trailer parkura angaali pangaali ellaam oru lik podunga,0.9681521654129028,15.0,success,2.0,0.22384613752365112
+1911,2,First day poaravangalam like poatu poanga,,,,,,,,skipped_incorrect,,
+1912,0,Selvaraghavan is backNalla tharamana Sambavam irukku poolawaiting this U1BGM,9.0,7.0,2.0,"[[7, ""this"", ""thiiis""], [4, ""Sambavam"", ""Sambawam""]]",Selvaraghavan is backNalla tharamana Sambawam irukku poolawaiting thiiis U1BGM,0.9480389356613159,18.0,failed,0.0,0.4726647436618805
+1918,2,makkal selvan ... vijay sethupathi as rascol .... marana waiting,,,,,,,,skipped_incorrect,,
+1921,1,Thala Ajith Kumar Nerkonda paarvai semma mass thala,,,,,,,,skipped_incorrect,,
+1923,0,Thala.. Intha world ku 1 k likes varuma?,,,,,,,,skipped_incorrect,,
+1924,1,Ennanthu !!! 2 point vova . Athu 2 point zero'laa,10.0,5.0,2.0,"[[4, ""vova"", ""vovva""], [0, ""Ennanthu"", ""Ennnthu""]]",Ennnthu !!! 2 point vovva . Athu 2 point zero'laa,0.9796591997146606,20.0,failed,1.0,0.685036301612854
+1931,1,Dai Vijay sethupathi yaru da pottadhu inda paduttula...,8.0,8.0,2.0,"[[0, ""Dai"", ""De""], [6, ""inda"", ""ind""]]",De Vijay sethupathi yaru da pottadhu ind paduttula...,0.9488833546638489,19.0,failed,1.0,0.6929517388343811
+1940,0,Cinematography... At peak.. love nirav sha,6.0,5.0,1.0,"[[3, ""love"", ""lov""]]",Cinematography... At peak.. lov nirav sha,0.9661296606063843,11.0,success,2.0,0.3826795220375061
+1941,0,Dei yaruda nenga amma va yarukudaiyum compare panadhinga da kevalama iruku paka mudila da.. avunga kuda yarum match aaga matanga nalla kevalam pada poringa da parunga,,,,,,,,skipped_incorrect,,
+1944,1,Ithu Telugu film care of kancharapalam mari irukae.....,8.0,7.0,1.0,"[[2, ""film"", ""fiiilm""]]",Ithu Telugu fiiilm care of kancharapalam mari irukae.....,0.91145259141922,13.0,success,2.0,0.36509713530540466
+1945,0,Thalaiva va va va va va,6.0,1.0,1.0,"[[0, ""Thalaiva"", ""Thalaivaaa""]]",Thalaivaaa va va va va va,0.9756727814674377,11.0,failed,0.0,0.7929768562316895
+1946,2,Irumbu kottai morratu singam lite ah alter panna Mathri iruku. If hero plays dual subject na it will be like that only,,,,,,,,skipped_incorrect,,
+1948,0,twist mattum padathula pangama iruka poguthu. yaru villanu theriyala,,,,,,,,skipped_incorrect,,
+1949,0,Bigil 2M likes in 3days...,,,,,,,,skipped_incorrect,,
+1955,2,0:16 ku U Certificate overah illa...,,,,,,,,skipped_incorrect,,
+1956,0,Yov... yennaya panni vachirukkingge... vere level trailer...,7.0,7.0,1.0,"[[5, ""level"", ""levvel""]]",Yov... yennaya panni vachirukkingge... vere levvel trailer...,0.9440493583679199,12.0,failed,0.0,0.4147041141986847
+1960,0,Mohan G sir ipdi oru padathatha nanga ethir parthom.. Intha ranjith edukura padathaa pakum bothu la kovama varum... Draupathi... Sema adiya iruka poguthu elarkum,,,,,,,,skipped_incorrect,,
+1964,0,Yov.. karthik subburaj... Ena ya pani vachiruka... Ovoru scene um vera level ya...,13.0,10.0,1.0,"[[10, ""vera"", ""vra""]]",Yov.. karthik subburaj... Ena ya pani vachiruka... Ovoru scene um vra level ya...,0.9944371581077576,17.0,success,1.0,0.15322162210941315
+1965,2,Adei idhu Godfather Padam Da ennada apdiye eduthu vechirukeenga 🤣,,,,,,,,skipped_incorrect,,
+1966,0,Looks promising....vivek mervin congrats.... promising talenta...And Vijay Sethupathi Anna...Mass aana movie..apa apa ipdi padamum thevai..m,,,,,,,,skipped_incorrect,,
+1970,0,NKP likes 725K Today evening kulla 1M likes varum Saaho likes 110k,,,,,,,,skipped_incorrect,,
+1971,1,Last secene la police station la paridhabangal channel RJ anandhi !!!,,,,,,,,skipped_incorrect,,
+1976,2,kila eruka comments pathalae theriudhu inga oru paya kuda you tube tamil chindanaiyalar Peravai pandiyan iya avarkalin subscriber elanu. 2012 la erundhu epo varaikum vedios poduraru ana orutan kuda oru vedio kuda pakalaenu thaeliva theriudhu.,35.0,33.0,2.0,"[[34, ""theriudhu."", ""therioodhu.""], [30, ""vedio"", ""vdo""]]",kila eruka comments pathalae theriudhu inga oru paya kuda you tube tamil chindanaiyalar Peravai pandiyan iya avarkalin subscriber elanu. 2012 la erundhu epo varaikum vedios poduraru ana orutan kuda oru vdo kuda pakalaenu thaeliva therioodhu.,0.9987089037895203,48.0,success,1.0,0.4850449860095978
+1977,2,ate kulla 250k like...thala na summava,,,,,,,,skipped_incorrect,,
+1978,0,Vazthum annaithu Thalapathi fans kum Nandri Nanba🤗,7.0,7.0,1.0,"[[1, ""annaithu"", ""aannaithu""]]",Vazthum aannaithu Thalapathi fans kum Nandri Nanba🤗,0.9810631275177002,18.0,failed,0.0,0.8338073492050171
+1988,0,Thalaivaaa....ini intha ranjith padathula matum nadikathinga..,,,,,,,,skipped_incorrect,,
+1993,0,Love you thala you are verra level,7.0,7.0,1.0,"[[0, ""Love"", ""Lowe""]]",Lowe you thala you are verra level,0.824795126914978,13.0,failed,0.0,0.8368374705314636
+1997,0,vijaysrthupathy ku padathhula role irukka illayaa da... yenda ipdi pandringa.. but thalaivaa nee vera level.. gun ah suthhi utta paaru .. pori kelambudhu....,,,,,,,,skipped_incorrect,,
+2008,2,U1 kaga paakuradha illa sk kaaga verukuradhane therila but mithran + u1 kaaga kandipa paakanum,15.0,11.0,1.0,"[[8, ""but"", ""boot""]]",U1 kaga paakuradha illa sk kaaga verukuradhane therila boot mithran + u1 kaaga kandipa paakanum,0.8998091816902161,15.0,success,1.0,0.3852958679199219
+2012,1,"Music Ilaiyaraja than, aana avaru Beethoven music a thirudala avaru aanmai ullavar vera",,,,,,,,skipped_incorrect,,
+2013,1,@director Ranjith idha paathutu saavu da nee,7.0,7.0,1.0,"[[4, ""saavu"", ""saaavu""]]",@director Ranjith idha paathutu saaavu da nee,0.998738169670105,16.0,failed,1.0,0.6349979043006897
+2017,0,Pink movie remake but lets see....🤩 ok,,,,,,,,skipped_incorrect,,
+2034,1,enna buy-rava ku music poda sonna ivan Yennai Arindhaal BGM copy adichi vachirukan??,13.0,11.0,3.0,"[[10, ""copy"", ""cpy""], [11, ""adichi"", ""adeechi""], [4, ""poda"", ""pod""]]",enna buy-rava ku music pod sonna ivan Yennai Arindhaal BGM cpy adeechi vachirukan??,0.9482879638671875,27.0,failed,1.0,0.628993570804596
+2036,1,Dislikes podravan anils and omakuchi fans,6.0,6.0,1.0,"[[2, ""anils"", ""annils""]]",Dislikes podravan annils and omakuchi fans,0.9841940402984619,16.0,failed,1.0,0.7651875615119934
+2037,0,Kathir annaa Neenga thillaaa Movies pannunga Ungalukku Naanga irukom...... Wishes Na.......NXT Ilayathalapathy Neenga tha Na 🤝🤝🤝🤝🤝,16.0,13.0,3.0,"[[8, ""irukom......"", ""eerukom......""], [9, ""Wishes"", ""Vishes""], [11, ""Ilayathalapathy"", ""Eelayathalapathy""]]",Kathir annaa Neenga thillaaa Movies pannunga Ungalukku Naanga eerukom...... Vishes Na.......NXT Eelayathalapathy Neenga tha Na 🤝🤝🤝🤝🤝,0.9554429054260254,31.0,failed,0.0,0.6383059024810791
+2042,1,U1 u r not a human being,7.0,3.0,1.0,"[[3, ""not"", ""nooot""]]",U1 u r nooot a human being,0.950839638710022,6.0,success,0.0,0.12110630422830582
+2043,0,Thelivaaa marana mass ah iruku,5.0,4.0,1.0,"[[0, ""Thelivaaa"", ""Theliwaaa""]]",Theliwaaa marana mass ah iruku,0.954685628414154,16.0,success,1.0,0.200883150100708
+2046,1,Dislike potta van pundaya llam arathuduvan,6.0,6.0,1.0,"[[1, ""potta"", ""ptta""]]",Dislike ptta van pundaya llam arathuduvan,0.9660356044769287,17.0,failed,1.0,0.9046647548675537
+2050,0,Vantha rajava tha varuven rajavukku 100 dosthu.... semma str voice masss....,11.0,10.0,2.0,"[[7, ""semma"", ""smma""], [4, ""rajavukku"", ""razavukku""]]",Vantha rajava tha varuven razavukku 100 dosthu.... smma str voice masss....,0.9818991422653198,24.0,failed,0.0,0.8452304005622864
+2053,0,Thanks Thala sir mr siva sai sai supper move,9.0,8.0,2.0,"[[0, ""Thanks"", ""Tanks""], [1, ""Thala"", ""Thaala""]]",Tanks Thaala sir mr siva sai sai supper move,0.824779748916626,22.0,success,2.0,0.20605160295963287
+2054,0,Nerkondaparvaya pinkalla thoda mudiyathu marana mass nerkonda parvai,8.0,8.0,2.0,"[[3, ""mudiyathu"", ""mudiyatu""], [0, ""Nerkondaparvaya"", ""Nrkndprvya""]]",Nrkndprvya pinkalla thoda mudiyatu marana mass nerkonda parvai,0.9508951902389526,23.0,success,1.0,0.19742172956466675
+2060,1,Cinema oda niruthiru pa rajini arasiyal pakam vandhu asinga patradha.,10.0,9.0,2.0,"[[1, ""oda"", ""odaa""], [7, ""vandhu"", ""vandh""]]",Cinema odaa niruthiru pa rajini arasiyal pakam vandh asinga patradha.,0.9927674531936646,21.0,failed,1.0,0.511119544506073
+2062,1,"Padam flop dhan pola, enna vijaya production logo hindi la eruku modhala adha mathungada",14.0,13.0,3.0,"[[1, ""flop"", ""flp""], [11, ""modhala"", ""mdhla""], [8, ""hindi"", ""hinndi""]]","Padam flp dhan pola, enna vijaya production logo hinndi la eruku mdhla adha mathungada",0.8765869140625,29.0,failed,1.0,0.7002583742141724
+2063,1,Arunthadhiyans sakkalians kadhari savunga da. Echa boys,7.0,7.0,1.0,"[[3, ""savunga"", ""saavunga""]]",Arunthadhiyans sakkalians kadhari saavunga da. Echa boys,0.986515998840332,16.0,failed,1.0,0.780001163482666
+2064,0,pakkathan ah pora... intha kaali oda aatatha...... rajini rockssss.....,9.0,8.0,1.0,"[[8, ""rockssss....."", ""rokssss.....""]]",pakkathan ah pora... intha kaali oda aatatha...... rajini rokssss.....,0.9492547512054443,13.0,success,1.0,0.14254435896873474
+2067,1,Naidu ponnai katuvan rediar ponnai katuvan enru sollamattan tamil sathi pengalaithan solvan,12.0,12.0,2.0,"[[8, ""tamil"", ""tameel""], [11, ""solvan"", ""solvaan""]]",Naidu ponnai katuvan rediar ponnai katuvan enru sollamattan tameel sathi pengalaithan solvaan,0.9401268362998962,23.0,success,2.0,0.4401609003543854
+2071,2,82k watch but 115k likes,5.0,3.0,1.0,"[[1, ""watch"", ""waaatch""]]",82k waaatch but 115k likes,0.8875083327293396,10.0,failed,2.0,0.8083429932594299
+2075,0,Asuran trailer no 1 go nice,6.0,3.0,1.0,"[[0, ""Asuran"", ""Assuran""]]",Assuran trailer no 1 go nice,0.9850963354110718,9.0,failed,0.0,0.6279244422912598
+2078,0,Ranga Raj Pandey Sir Fanz Hit Like Poduga..,8.0,8.0,2.0,"[[0, ""Ranga"", ""Raanga""], [3, ""Sir"", ""Sr""]]",Raanga Raj Pandey Sr Fanz Hit Like Poduga..,0.9754684567451477,17.0,success,1.0,0.3447825312614441
+2079,0,Woow super Tharamana serupadi kathuiruku I'm waiting,7.0,6.0,1.0,"[[1, ""super"", ""supeeer""]]",Woow supeeer Tharamana serupadi kathuiruku I'm waiting,0.9364935755729675,11.0,success,1.0,0.33057236671447754
+2082,0,Haters giv a way our king is on d way vaaaa Thalaaaa,12.0,8.0,1.0,"[[11, ""Thalaaaa"", ""Thalaaa""]]",Haters giv a way our king is on d way vaaaa Thalaaa,0.9970351457595825,15.0,success,2.0,0.31270408630371094
+2084,0,Mass eruku... Vijay sethupati Ultimate opening voice,7.0,7.0,1.0,"[[0, ""Mass"", ""Mss""]]",Mss eruku... Vijay sethupati Ultimate opening voice,0.9317368865013123,11.0,success,1.0,0.1496531069278717
+2086,0,Kudhi padam.......nangadha eppaume Veera paraiyanda......enga Anna thirumavalavara paththi pesi irukinga pesita endha padam vandhidichina.......pongadaaa enga Anna pa.ranjith anna wait pannitu irukaru wait pannungaaaaaa,,,,,,,,skipped_incorrect,,
+2088,0,Awesome fdfs Thalaiver vera level STR,6.0,6.0,1.0,"[[0, ""Awesome"", ""Avesome""]]",Avesome fdfs Thalaiver vera level STR,0.8330829739570618,13.0,failed,0.0,0.4782734811306
+2089,2,Kathi karthi fans kuthi mari eruku da punda,,,,,,,,skipped_incorrect,,
+2092,1,Rdj vanthu Sethupathi padathuku dubbing pananum. ENDGAME SABAM..UNGALA SUMAVIDATHU. IRON MAN VOICE,,,,,,,,skipped_incorrect,,
+2093,1,itha vada kevalama na trailer ah vada payan kujay yala mattum thaan nadika mudiyum.............,14.0,12.0,2.0,"[[0, ""itha"", ""ita""], [2, ""kevalama"", ""kvlma""]]",ita vada kvlma na trailer ah vada payan kujay yala mattum thaan nadika mudiyum.............,0.9710197448730469,25.0,success,2.0,0.3095361292362213
+2095,0,Pondichéry la saraku kammiya kidacha ella jadhi karanum vandhu nalla kudichitu povom paappa,,,,,,,,skipped_incorrect,,
+2096,1,Ommala verha level last dialogue,,,,,,,,skipped_incorrect,,
+2098,1,Onnumey puriyala!! Pichi poota maadhiri eruku🤔🤔,6.0,6.0,1.0,"[[3, ""poota"", ""pta""]]",Onnumey puriyala!! Pichi pta maadhiri eruku🤔🤔,0.9943918585777283,13.0,failed,1.0,0.702916145324707
+2099,0,"Entha oru alaparaiyum ilama vanthar pathiya!!! ThalaKanam illatha manithar.,",,,,,,,,skipped_incorrect,,
+2103,1,"Sai Pallavi freedom dialogue, Surya enga appa military dialogue movie LA varalaya ah Ila naa gavanikalaya ah 🤔🤔🤔🤔",,,,,,,,skipped_incorrect,,
+2104,0,Idhu dhan ya unmaiya na verithanam....,6.0,4.0,1.0,"[[1, ""dhan"", ""dhaan""]]",Idhu dhaan ya unmaiya na verithanam....,0.8895554542541504,10.0,success,2.0,0.3002873659133911
+2107,0,Indha Rajni ah pakka dhan kola waiting...,7.0,6.0,1.0,"[[6, ""waiting..."", ""waeeting...""]]",Indha Rajni ah pakka dhan kola waeeting...,0.879306972026825,14.0,success,1.0,0.3094044029712677
+2111,0,Sema mass Pongal kku wait pannunravanga like panunga,8.0,8.0,2.0,"[[3, ""kku"", ""kkuuu""], [1, ""mass"", ""mss""]]",Sema mss Pongal kkuuu wait pannunravanga like panunga,0.8997266292572021,14.0,failed,0.0,0.4417952299118042
+2112,1,Unna adikka oruthan porundhu varanum... adhukku nee thaan porundhu varanum...,,,,,,,,skipped_incorrect,,
+2120,0,Thala pola varuma Thala eppavume mass vera leval,8.0,8.0,2.0,"[[5, ""mass"", ""mss""], [0, ""Thala"", ""Thla""]]",Thla pola varuma Thala eppavume mss vera leval,0.8208805918693542,18.0,failed,0.0,0.6080825924873352
+2125,0,masss anna 2017 la namba tha massss,7.0,5.0,1.0,"[[0, ""masss"", ""msss""]]",msss anna 2017 la namba tha massss,0.9478950500488281,9.0,failed,0.0,0.4636738896369934
+2128,0,Real energyist never ever give up,6.0,5.0,1.0,"[[2, ""never"", ""newer""]]",Real energyist newer ever give up,0.8821521997451782,10.0,success,2.0,0.3936062753200531
+2132,1,Thalaivaaaaaaaaaaaaaaaaaaaaaa....... I love u Thalaivaaaaaaaaaaaaaaaaaaaaaa... Ummmmmmmmaaaaaa....,,,,,,,,skipped_incorrect,,
+2135,2,Intha padam release aguma? Aagatha? Yaravadthu Sollungu da?,8.0,8.0,2.0,"[[2, ""release"", ""releaase""], [4, ""Aagatha?"", ""Aagathaaa?""]]",Intha padam releaase aguma? Aagathaaa? Yaravadthu Sollungu da?,0.8651499152183533,21.0,success,1.0,0.4607393741607666
+2136,2,Dai youtube itha trending panalaya yov petta trailer breakdownlam trending aitu irukuda paavingala,,,,,,,,skipped_incorrect,,
+2146,0,Marana waitting for kaappan movie surya anna masssssddddda,8.0,8.0,2.0,"[[6, ""anna"", ""ana""], [5, ""surya"", ""soorya""]]",Marana waitting for kaappan movie soorya ana masssssddddda,0.9646855592727661,19.0,failed,0.0,0.45802566409111023
+2154,1,Thaliva unagala matum tha ipdi gethu kata mudium World Ka oru mass..,,,,,,,,skipped_incorrect,,
+2159,0,Tamil Mission Impossible Mari eruku super,6.0,6.0,1.0,"[[5, ""super"", ""supeeer""]]",Tamil Mission Impossible Mari eruku supeeer,0.9697862267494202,11.0,success,1.0,0.18540379405021667
+2164,0,"See after viswasam trailer anyone like..,.....,..",6.0,6.0,1.0,"[[3, ""trailer"", ""treler""]]","See after viswasam treler anyone like..,.....,..",0.9417835474014282,13.0,success,2.0,0.28926020860671997
+2165,0,petta trailer keta rajni nadicha ellam padam mashup pani irukinga,,,,,,,,skipped_incorrect,,
+2167,0,Music Hollywood levela erukku headsetla keta therikuthu bgm sound...,,,,,,,,skipped_incorrect,,
+2172,0,Ethulayachum getup mathama erukkuraru athuthan konjam feel la erukku,,,,,,,,skipped_incorrect,,
+2173,0,Enga familye chef tha nanu yen husband yen dad yen anna yen frndz yen mama yelarum,,,,,,,,skipped_incorrect,,
+2176,0,Vera level jiiiii vikraaammm jiii sema sambavomm,7.0,7.0,1.0,"[[5, ""sema"", ""semaa""]]",Vera level jiiiii vikraaammm jiii semaa sambavomm,0.9975091814994812,13.0,failed,0.0,0.7823646664619446
+2178,0,simbu str silabarasan engal god thalaivan str,7.0,7.0,1.0,"[[5, ""thalaivan"", ""talaivan""]]",simbu str silabarasan engal god talaivan str,0.9543899297714233,16.0,failed,0.0,0.44092464447021484
+2179,0,Trailer kalakki... HYY JITHU JILLAD WE R WAITING FOR TERIIIII...,10.0,7.0,2.0,"[[9, ""TERIIIII..."", ""Teriiiiiii...""], [1, ""kalakki..."", ""kaalakki...""]]",Trailer kaalakki... HYY JITHU JILLAD WE R WAITING FOR Teriiiiiii...,0.9644395709037781,19.0,success,2.0,0.3571294844150543
+2181,0,watch kaku sharab mandli. video friends,,,,,,,,skipped_incorrect,,
+2184,0,Mass Vjs... Veere veere level,5.0,5.0,1.0,"[[0, ""Mass"", ""Mss""]]",Mss Vjs... Veere veere level,0.8677341938018799,9.0,success,1.0,0.29619553685188293
+2186,0,Trailer semaya iruku anyway congrats mohan. G,7.0,6.0,1.0,"[[4, ""congrats"", ""conngrats""]]",Trailer semaya iruku anyway conngrats mohan. G,0.9056190252304077,11.0,success,1.0,0.24432919919490814
+2190,0,Acting to nxt level of thala ...U1 maranabangam..,8.0,5.0,2.0,"[[3, ""level"", ""lewel""], [5, ""thala"", ""thla""]]",Acting to nxt lewel of thla ...U1 maranabangam..,0.8617545366287231,16.0,success,1.0,0.2981496751308441
+2191,0,Law students mattum oru like ah potutu ponga,8.0,7.0,1.0,"[[3, ""oru"", ""orru""]]",Law students mattum orru like ah potutu ponga,0.9921740293502808,11.0,success,1.0,0.11313547194004059
+2196,0,Kadipa theatrela than theeyaaa..erukaaaa pooguthuu..morratu 90's kids..,,,,,,,,skipped_incorrect,,
+2200,0,Nadippin nayagan suriya anna NGK Vera level,7.0,7.0,1.0,"[[3, ""anna"", ""ana""]]",Nadippin nayagan suriya ana NGK Vera level,0.9881028532981873,12.0,failed,0.0,0.771051287651062
+2201,0,Tha bangama eruku daiii nxt lvl,,,,,,,,skipped_incorrect,,
+2210,0,NGK movie kandippa blockbuster aagum ... Selvaragavan sir hard work veen poogathu.. 2 years surya kaga wait pannathu tappu eh illa .. Teaser vera level ...,,,,,,,,skipped_incorrect,,
+2215,2,we love actor rajini not politician rajini,7.0,6.0,1.0,"[[6, ""rajini"", ""rjni""]]",we love actor rajini not politician rjni,0.96771639585495,14.0,success,0.0,0.4246993362903595
+2218,1,Dei Naei....yentha paradesi da dislike pannathu.....,6.0,5.0,1.0,"[[4, ""dislike"", ""dslke""]]",Dei Naei....yentha paradesi da dslke pannathu.....,0.9166467785835266,11.0,failed,1.0,0.7858239412307739
+2220,1,Yarupaa antha dislikesuu... Antha tirumavalan p****pulligooo la tha erupanunga,9.0,7.0,2.0,"[[2, ""dislikesuu..."", ""dslksu...""], [4, ""tirumavalan"", ""trmvln""]]",Yarupaa antha dslksu... Antha trmvln p****pulligooo la tha erupanunga,0.8534109592437744,21.0,failed,1.0,0.7721752524375916
+2223,1,Oh Ilayraja mattum tune copy panna thappu illa pola... mathavanga panna avangaluku aanmai thanam korayum,15.0,14.0,3.0,"[[4, ""copy"", ""cpy""], [12, ""aanmai"", ""aanme""], [14, ""korayum"", ""korrayum""]]",Oh Ilayraja mattum tune cpy panna thappu illa pola... mathavanga panna avangaluku aanme thanam korrayum,0.9731570482254028,49.0,success,2.0,0.37481939792633057
+2234,0,varlam varlam vaa.. varlam vaa.. bairavaaa... Mass summa aluthuuu paaa....,10.0,10.0,2.0,"[[6, ""Mass"", ""Mss""], [5, ""bairavaaa..."", ""beravaaa...""]]",varlam varlam vaa.. varlam vaa.. beravaaa... Mss summa aluthuuu paaa....,0.9485483169555664,27.0,success,2.0,0.3178207278251648
+2237,2,Good luck from THALAPATHY fans kerala,,,,,,,,skipped_incorrect,,
+2240,0,Yemma Thala kalakkura Thala nee vera level mass thala,9.0,9.0,2.0,"[[8, ""thala"", ""thla""], [7, ""mass"", ""maass""]]",Yemma Thala kalakkura Thala nee vera level maass thla,0.9523511528968811,19.0,failed,0.0,0.6548700928688049
+2252,0,Rajni oru varthai kooda tamil pesala... arumai...,,,,,,,,skipped_incorrect,,
+2254,0,Ithu Pola la nadika enga thalivar ala matum tha mudiummmm...annna ne vanaaa....vera level waiting,14.0,10.0,3.0,"[[12, ""level"", ""lewel""], [13, ""waiting"", ""vaiting""], [8, ""tha"", ""thha""]]",Ithu Pola la nadika enga thalivar ala matum thha mudiummmm...annna ne vanaaa....vera lewel vaiting,0.8685684204101562,26.0,failed,0.0,0.4324319064617157
+2256,0,happada naan kooda nalla irrukumo-nu ninachen.........paravaa illa kevalama irruku......padam odathu...,,,,,,,,skipped_incorrect,,
+2258,0,Padam fulla batman reference dhan pola,,,,,,,,skipped_incorrect,,
+2259,0,!/\!#*#@....pakka..!!!! Theri Trailer BanGam VEra lEveL..####,,,,,,,,skipped_incorrect,,
+2260,0,this looks like old thatha song for thatha thala fans da...hahahahahahahahahahahahaha..,,,,,,,,skipped_incorrect,,
+2262,1,OMG...!!!!!!!!! M speechless..!! Thalaivaaaaa No one like u..!!,,,,,,,,skipped_incorrect,,
+2267,0,Vijay anna na mass Adha no doubt..... teaser..... la Adha katitaga,11.0,8.0,1.0,"[[6, ""doubt....."", ""douuubt.....""]]",Vijay anna na mass Adha no douuubt..... teaser..... la Adha katitaga,0.9423832297325134,13.0,success,2.0,0.31586718559265137
+2273,0,My Real Hero Thala Mass Never Ever Give Up Thala daaa..aaaaaaaaaaaaaaaaaaaaaaàaaaa,11.0,8.0,2.0,"[[1, ""Real"", ""Reaaal""], [6, ""Ever"", ""Evr""]]",My Reaaal Hero Thala Mass Never Evr Give Up Thala daaa..aaaaaaaaaaaaaaaaaaaaaaàaaaa,0.941638708114624,16.0,failed,0.0,0.5803918242454529
+2274,0,Amma Anna panavanga ungla Ean avungla asinga padu thu ringa,10.0,10.0,1.0,"[[9, ""ringa"", ""rnga""]]",Amma Anna panavanga ungla Ean avungla asinga padu thu rnga,0.9898118376731873,17.0,success,1.0,0.25145208835601807
+2275,1,Dai ranjith .... Ippo pesuda...,5.0,4.0,1.0,"[[4, ""pesuda..."", ""pessuda...""]]",Dai ranjith .... Ippo pessuda...,0.9806994795799255,11.0,failed,1.0,0.7581771016120911
+2276,0,Hey navadeep anna vilan role vesav a,7.0,6.0,1.0,"[[2, ""anna"", ""aanna""]]",Hey navadeep aanna vilan role vesav a,0.9880593419075012,11.0,failed,0.0,0.5486031770706177
+2277,0,Taaru maaru but singam theme iruntha Maas sa irundirukum,,,,,,,,skipped_incorrect,,
+2279,0,Vikram Fans From Andra Pradesh like Vikram,7.0,7.0,1.0,"[[4, ""Pradesh"", ""Pradeeesh""]]",Vikram Fans From Andra Pradeeesh like Vikram,0.9412099123001099,13.0,success,2.0,0.4368761479854584
+2280,0,Best Wishes From Sachin Tendulkar & Rajni FanS!,8.0,7.0,2.0,"[[1, ""Wishes"", ""Wises""], [0, ""Best"", ""Besst""]]",Besst Wises From Sachin Tendulkar & Rajni FanS!,0.9137349724769592,17.0,success,2.0,0.31485220789909363
+2282,0,marninng elunthu undan thala tharishanam thaan,6.0,6.0,1.0,"[[3, ""thala"", ""thaala""]]",marninng elunthu undan thaala tharishanam thaan,0.9980275630950928,13.0,success,2.0,0.29194602370262146
+2283,0,Neenga soldra alavaku illadha mela vera level anna,8.0,8.0,2.0,"[[7, ""anna"", ""ana""], [6, ""level"", ""levvel""]]",Neenga soldra alavaku illadha mela vera levvel ana,0.9058917760848999,17.0,success,2.0,0.18459412455558777
+2294,0,Super aana nadhuvila en Vijay apparam Ajith Mattum en kalaichi irundenga,11.0,9.0,1.0,"[[0, ""Super"", ""Supeeer""]]",Supeeer aana nadhuvila en Vijay apparam Ajith Mattum en kalaichi irundenga,0.9299678802490234,14.0,success,1.0,0.08173827081918716
+2298,0,IAM Vikram fan but Surya vaalthugal,6.0,6.0,1.0,"[[5, ""vaalthugal"", ""vaaalthugal""]]",IAM Vikram fan but Surya vaaalthugal,0.9982629418373108,15.0,success,2.0,0.4471910893917084
+2299,0,thalaa pls sikkeremaa vangaa were cant wait,7.0,7.0,1.0,"[[0, ""thalaa"", ""thla""]]",thla pls sikkeremaa vangaa were cant wait,0.9816678166389465,14.0,success,2.0,0.311273455619812
+2301,1,dai vijay fans podicha like podu illana modikitu po,9.0,8.0,1.0,"[[0, ""dai"", ""de""]]",de vijay fans podicha like podu illana modikitu po,0.9547603726387024,14.0,success,2.0,0.4034329950809479
+2303,2,Vera level bgm Vera level sk anna,,,,,,,,skipped_incorrect,,
+2304,0,Sir trailer realesa epa padam release october 6 ah illa 4 ah,,,,,,,,skipped_incorrect,,
+2309,0,"Pakka mass politics ....., Semmma gethu",6.0,5.0,1.0,"[[1, ""mass"", ""mss""]]","Pakka mss politics ....., Semmma gethu",0.9195867776870728,9.0,success,2.0,0.1691288948059082
+2316,0,Thala love you so much vera level ummmmaaaaa Thala Mass ultimate Thala... king maker...,14.0,13.0,3.0,"[[4, ""much"", ""mooch""], [5, ""vera"", ""ver""], [9, ""Mass"", ""Maass""]]",Thala love you so mooch ver level ummmmaaaaa Thala Maass ultimate Thala... king maker...,0.9590984582901001,28.0,failed,0.0,0.7817797660827637
+2317,0,Trailer sweet main picture ku karumpu taste than thalaiva... Yaarelam thalaivar film wait... Like podunga,15.0,14.0,1.0,"[[1, ""sweet"", ""swweet""]]",Trailer swweet main picture ku karumpu taste than thalaiva... Yaarelam thalaivar film wait... Like podunga,0.9577975869178772,20.0,success,2.0,0.35502955317497253
+2318,0,"Remake oh enamo thala, law ,vinod .. Idhuku mela ena venum",,,,,,,,skipped_incorrect,,
+2319,1,Rajini Indian movie Kaa baaaap. All d best from darling fanzz,,,,,,,,skipped_incorrect,,
+2320,0,Views ah vida likes athikamairukku,,,,,,,,skipped_incorrect,,
+2324,2,Kaithi movie vera level chance eh illa..,,,,,,,,skipped_incorrect,,
+2328,0,VS AS STR AV VERA LEVEL,,,,,,,,skipped_incorrect,,
+2332,1,Veera maas... Thalaiva Die Hard Fan From Andhra,,,,,,,,skipped_incorrect,,
+2333,2,"""Ludwig Van Beethoven """"FUR ELISE"""" piano music Use panni erukangaa 🤔🤔🤔🤔""",11.0,10.0,1.0,"[[2, ""Beethoven"", ""Beethowen""]]","""Ludwig Van Beethowen """"FUR ELISE"""" piano music Use panni erukangaa 🤔🤔🤔🤔""",0.9745039939880371,17.0,success,1.0,0.4119318723678589
+2334,0,Darbar trailer varavaraikum endha trailer pathu veriyethuvoom....,,,,,,,,skipped_incorrect,,
+2336,0,Yeah to PINK ka remake hai,,,,,,,,skipped_incorrect,,
+2338,0,"Taana,tube light and naan sirithal maritha irukum pola",8.0,7.0,1.0,"[[5, ""maritha"", ""maaritha""]]","Taana,tube light and naan sirithal maaritha irukum pola",0.9842331409454346,15.0,success,2.0,0.3501494824886322
+2344,0,Kolai gandula iruken kollama vida maten......wat a mass n stylish man yar....,12.0,9.0,2.0,"[[7, ""mass"", ""maass""], [9, ""stylish"", ""sttylish""]]",Kolai gandula iruken kollama vida maten......wat a maass n sttylish man yar....,0.9122557640075684,18.0,failed,0.0,0.46422308683395386
+2348,0,mass Marana mass thalaivaaaaa I am waiting,7.0,5.0,1.0,"[[3, ""thalaivaaaaa"", ""talaivaaaaa""]]",mass Marana mass talaivaaaaa I am waiting,0.9867196679115295,15.0,failed,0.0,0.8557254076004028
+2349,0,2:8 Batman: I'm i joke to you,,,,,,,,skipped_incorrect,,
+2367,0,Thalaivaaa Sure BB 🤩 Eduthu vainga da national award ah,10.0,7.0,1.0,"[[8, ""award"", ""awward""]]",Thalaivaaa Sure BB 🤩 Eduthu vainga da national awward ah,0.9360889196395874,13.0,success,1.0,0.1263955533504486
+2371,1,Othaaa thalaivar ey kalaikiriya... thaaa dai... thalaivar ku against ah irunthavan la alinji pona varalaru neraya irku.. ni paaru,19.0,14.0,4.0,"[[10, ""irunthavan"", ""irnthvn""], [5, ""dai..."", ""daiii...""], [0, ""Othaaa"", ""Othaaaaa""], [8, ""against"", ""aggainst""]]",Othaaaaa thalaivar ey kalaikiriya... thaaa daiii... thalaivar ku aggainst ah irnthvn la alinji pona varalaru neraya irku.. ni paaru,0.9564199447631836,40.0,success,2.0,0.33463770151138306
+2373,0,Kadaisiya sports la irunthu pei padam maarichi,,,,,,,,skipped_incorrect,,
+2374,0,Nee vaa Thala ungaluku naanga irukom *AK ARMY*,8.0,7.0,1.0,"[[2, ""Thala"", ""Thaala""]]",Nee vaa Thaala ungaluku naanga irukom *AK ARMY*,0.998477578163147,14.0,success,2.0,0.35971763730049133
+2375,0,Suriya anna mass ah iruku... Thank you Selva ragavan sir & yuvan sir,13.0,11.0,3.0,"[[5, ""Thank"", ""Tank""], [11, ""yuvan"", ""yuvvan""], [7, ""Selva"", ""Sellva""]]",Suriya anna mass ah iruku... Tank you Sellva ragavan sir & yuvvan sir,0.8920152187347412,29.0,failed,0.0,0.8837401270866394
+2377,0,Mass mass masss Vera level masss,6.0,6.0,1.0,"[[4, ""level"", ""levvel""]]",Mass mass masss Vera levvel masss,0.878816545009613,14.0,failed,0.0,0.8326438665390015
+2379,1,Ama yaru Ivan act pandrannu comedy pannitu irukkan,8.0,8.0,2.0,"[[0, ""Ama"", ""Amma""], [6, ""pannitu"", ""pnntu""]]",Amma yaru Ivan act pandrannu comedy pnntu irukkan,0.9805186986923218,20.0,failed,1.0,0.4509250819683075
+2385,2,Enna da jentelman Padatha thirumbha eaduthu vachirukkinga........,,,,,,,,skipped_incorrect,,
+2390,0,Thala fans oru million like Pannunga,6.0,6.0,1.0,"[[3, ""million"", ""milliooon""]]",Thala fans oru milliooon like Pannunga,0.9473518133163452,11.0,failed,0.0,0.6173475384712219
+2391,0,Asuran trailer no 1 go nice,6.0,3.0,1.0,"[[0, ""Asuran"", ""Assuran""]]",Assuran trailer no 1 go nice,0.9850963354110718,9.0,failed,0.0,0.6279244422912598
+2394,1,Ammanam ponnungalukku mattum thaan avamaanama,5.0,5.0,1.0,"[[1, ""ponnungalukku"", ""ponnunngalukku""]]",Ammanam ponnunngalukku mattum thaan avamaanama,0.975658655166626,13.0,success,2.0,0.3807387053966522
+2396,0,All ways love u thala....ur my dad.....,7.0,4.0,1.0,"[[2, ""love"", ""lovve""]]",All ways lovve u thala....ur my dad.....,0.9616745710372925,10.0,failed,0.0,0.8565203547477722
+2404,0,Thalaaaaaaaaaaaaa no words #Stunning,4.0,3.0,1.0,"[[0, ""Thalaaaaaaaaaaaaa"", ""Thla""]]",Thla no words #Stunning,0.9075756072998047,10.0,success,1.0,0.15549184381961823
+2410,0,Yow Ranjith.. Karthik subburaj kitta tuition poya,,,,,,,,skipped_incorrect,,
+2411,0,Thalaivaaaaaaaaaaa new roleeeeeee unique one,5.0,5.0,1.0,"[[3, ""unique"", ""oonique""]]",Thalaivaaaaaaaaaaa new roleeeeeee oonique one,0.9280591011047363,13.0,failed,0.0,0.5983628630638123
+2413,0,Thala Trailer super thala nee masssssssssssssssss,6.0,6.0,1.0,"[[3, ""thala"", ""thal""]]",Thala Trailer super thal nee masssssssssssssssss,0.9925774335861206,13.0,failed,0.0,0.8944849967956543
+2417,0,Last dialogue sema sema ( about rajini ),8.0,6.0,2.0,"[[2, ""sema"", ""semaa""], [3, ""sema"", ""semaa""]]",Last dialogue semaa semaa ( about rajini ),0.990044116973877,17.0,failed,0.0,0.47618281841278076
+2440,2,Ivan trailer pakka matta rajini pathi pesana sinnanga athan pathen,,,,,,,,skipped_incorrect,,
+2442,0,Watching again and again ...only for nadippin nayagan Suriya Anna,10.0,10.0,2.0,"[[9, ""Anna"", ""Aanna""], [8, ""Suriya"", ""Sureeya""]]",Watching again and again ...only for nadippin nayagan Sureeya Aanna,0.9629703164100647,22.0,failed,0.0,0.6476314067840576
+2443,2,Kannadiga and tamilians like here trailer lit,7.0,7.0,1.0,"[[6, ""lit"", ""leet""]]",Kannadiga and tamilians like here trailer leet,0.934013843536377,11.0,success,0.0,0.32154062390327454
+2444,0,Trailer bakwas hae pr movie lajawab hogi. Akki Sir & Rajni Sir,12.0,10.0,1.0,"[[11, ""Sir"", ""Seer""]]",Trailer bakwas hae pr movie lajawab hogi. Akki Sir & Rajni Seer,0.9885025024414062,14.0,success,2.0,0.24345387518405914
+2447,0,Nammala naamey rewind pani pakramari iruku trailerey ipdna padam veralevel hiphop music tharam,13.0,13.0,1.0,"[[9, ""veralevel"", ""veraleveeel""]]",Nammala naamey rewind pani pakramari iruku trailerey ipdna padam veraleveeel hiphop music tharam,0.9985553026199341,19.0,success,2.0,0.17957155406475067
+2449,0,Supar suriya sir you are my favourite superstar,8.0,7.0,2.0,"[[3, ""you"", ""yooo""], [2, ""sir"", ""seer""]]",Supar suriya seer yooo are my favourite superstar,0.9311751127243042,15.0,failed,0.0,0.7557475566864014
+2455,0,Vijay sethupathi anna semma mass unga voiceku na adimy bro melum ungaludaya movie vettriyadiya valthukkal,15.0,14.0,1.0,"[[14, ""valthukkal"", ""valthukkaaal""]]",Vijay sethupathi anna semma mass unga voiceku na adimy bro melum ungaludaya movie vettriyadiya valthukkaaal,0.9982484579086304,22.0,success,2.0,0.4140026867389679
+2456,0,Movie patutu vanthu patavanga la like podunga,7.0,6.0,1.0,"[[5, ""like"", ""lik""]]",Movie patutu vanthu patavanga la lik podunga,0.9687749147415161,12.0,success,1.0,0.11826956272125244
+2462,0,Chiyan vikram vaera vaera vaera lvl massss adithoooll therikithu,9.0,9.0,2.0,"[[5, ""lvl"", ""lwl""], [2, ""vaera"", ""vaaera""]]",Chiyan vikram vaaera vaera vaera lwl massss adithoooll therikithu,0.892615556716919,21.0,success,2.0,0.3407312035560608
+2464,0,trailer finishing semma bangam ... hahahahaha,6.0,5.0,1.0,"[[2, ""semma"", ""smma""]]",trailer finishing smma bangam ... hahahahaha,0.9836649894714355,11.0,failed,0.0,0.6511052846908569
+2469,0,Tribute to 2.0 Support us #2.0 #shankar sir #Rajani sir,10.0,6.0,1.0,"[[0, ""Tribute"", ""Trribute""]]",Trribute to 2.0 Support us #2.0 #shankar sir #Rajani sir,0.9421231150627136,13.0,success,2.0,0.3477093577384949
+2477,0,Thalaivaa.... Semma vera level Intha vaati Saravediiiii,7.0,7.0,1.0,"[[3, ""level"", ""lewel""]]",Thalaivaa.... Semma vera lewel Intha vaati Saravediiiii,0.9430722594261169,12.0,failed,0.0,0.42753320932388306
+2484,0,Iam vijay fan kerala and iam waiting super star's petta,10.0,9.0,2.0,"[[7, ""super"", ""supeeer""], [3, ""kerala"", ""kerrala""]]",Iam vijay fan kerrala and iam waiting supeeer star's petta,0.9626320600509644,19.0,failed,0.0,0.6051568388938904
+2489,0,Ipo varaikum dailyum thalaivarida trailer ah pathute iruken.....eagerly waiti ng thalaivaaaaaaaaa🥰,11.0,8.0,2.0,"[[10, ""thalaivaaaaaaaaa🥰"", ""thhalaivaaaaaaaaa🥰""], [4, ""trailer"", ""treler""]]",Ipo varaikum dailyum thalaivarida treler ah pathute iruken.....eagerly waiti ng thhalaivaaaaaaaaa🥰,0.9158372282981873,24.0,failed,0.0,0.5913450717926025
+2494,2,22hours 10million views woww thalaivaaaa...ipa vaanga da china pasangala..,9.0,8.0,2.0,"[[6, ""da"", ""daa""], [8, ""pasangala.."", ""passangala..""]]",22hours 10million views woww thalaivaaaa...ipa vaanga daa china passangala..,0.9960370063781738,23.0,success,0.0,0.3751692473888397
+2497,0,Kamal time is prefer fat like v2,,,,,,,,skipped_incorrect,,
+2498,0,"Ippolam friends Facebook la like podave yosikiranunga jeeva neenga veraa, this film definitely make victory",15.0,14.0,1.0,"[[12, ""definitely"", ""deffinitely""]]","Ippolam friends Facebook la like podave yosikiranunga jeeva neenga veraa, this film deffinitely make victory",0.9749773144721985,20.0,success,2.0,0.3209437131881714
+2505,0,#bgm king yuvan vera level bgm...,6.0,6.0,1.0,"[[3, ""vera"", ""wera""]]",#bgm king yuvan wera level bgm...,0.9932209253311157,13.0,failed,0.0,0.8381582498550415
+2515,2,Ean Anna Unaku ena achi ean engala ipdi savadekura pls nee ine padam nadekatha anna #Sk,16.0,15.0,2.0,"[[9, ""pls"", ""plls""], [10, ""nee"", ""neeee""]]",Ean Anna Unaku ena achi ean engala ipdi savadekura plls neeee ine padam nadekatha anna #Sk,0.9230132102966309,20.0,success,0.0,0.4272478222846985
+2516,2,"VISWASAM word eh ketale, goosebumps aguthu.",,,,,,,,skipped_incorrect,,
+2517,2,Thala nee va thala siladhuga nama varum podhu koovuradhukkune irukkunga,10.0,9.0,1.0,"[[8, ""koovuradhukkune"", ""koovuradhukkun""]]",Thala nee va thala siladhuga nama varum podhu koovuradhukkun irukkunga,0.9974227547645569,19.0,success,0.0,0.40873685479164124
+2519,0,Super engha thalivar vera level,5.0,5.0,1.0,"[[0, ""Super"", ""Supeeer""]]",Supeeer engha thalivar vera level,0.8266664743423462,10.0,failed,0.0,0.8404838442802429
+2521,0,Verah level from Vijay Anna fans,6.0,6.0,1.0,"[[4, ""Anna"", ""Aanna""]]",Verah level from Vijay Aanna fans,0.983075737953186,11.0,failed,0.0,0.7154654264450073
+2522,0,Last pose uh semma mass uh...,6.0,4.0,1.0,"[[3, ""semma"", ""semm""]]",Last pose uh semm mass uh...,0.9894850254058838,10.0,failed,0.0,0.6309007406234741
+2523,0,Padam bayangarama odanumnu Suriya sir+ selvaragavan+U1 THALA FANS side la irrundhu all the very best KAATHIRUPOM,16.0,14.0,2.0,"[[14, ""best"", ""bst""], [11, ""all"", ""al""]]",Padam bayangarama odanumnu Suriya sir+ selvaragavan+U1 THALA FANS side la irrundhu al the very bst KAATHIRUPOM,0.9728940725326538,21.0,success,2.0,0.43052029609680176
+2526,1,"Verum parayngalum mattum Illa, sanar(nadar) payangalyayum kazhutha arukanom.",8.0,7.0,2.0,"[[1, ""parayngalum"", ""parrayngalum""], [5, ""payangalyayum"", ""pynglyym""]]","Verum parrayngalum mattum Illa, sanar(nadar) pynglyym kazhutha arukanom.",0.9370133876800537,18.0,success,2.0,0.3937768042087555
+2527,0,SUPER STAR TH@L@P@THY FANS WISHES SURYA,6.0,5.0,1.0,"[[5, ""SURYA"", ""Soorya""]]",SUPER STAR TH@L@P@THY FANS WISHES Soorya,0.980130136013031,12.0,failed,0.0,0.5129726529121399
+2528,0,Sema padam 4 padam partha mari erukku,,,,,,,,skipped_incorrect,,
+2534,1,Avaru arasiyal varanu sonnathu 2017 la da potta,8.0,6.0,2.0,"[[7, ""potta"", ""pottaa""], [0, ""Avaru"", ""Avru""]]",Avru arasiyal varanu sonnathu 2017 la da pottaa,0.9805923700332642,20.0,failed,1.0,0.5118288993835449
+2536,1,Yean thalaivar aala 1M likes reach aaga mudila,,,,,,,,skipped_incorrect,,
+2537,0,iyoo... therikuthu....enna style ah irukaru ya.. thalaivar uhu..,,,,,,,,skipped_incorrect,,
+2538,0,DIZ TRAILER . TREAT FOR EVERYONE,6.0,5.0,1.0,"[[5, ""EVERYONE"", ""Evveryone""]]",DIZ TRAILER . TREAT FOR Evveryone,0.8975722789764404,11.0,success,2.0,0.27691569924354553
+2539,0,Oruthar mela viswasam kaata innoruthara enn asingapaduthuringa true,8.0,8.0,1.0,"[[6, ""asingapaduthuringa"", ""asingapadoothuringa""]]",Oruthar mela viswasam kaata innoruthara enn asingapadoothuringa true,0.9960759878158569,17.0,success,2.0,0.3787739872932434
+2544,0,Vikram Fan's Anna unga Movie ku Waiting,7.0,5.0,1.0,"[[2, ""Anna"", ""Aanna""]]",Vikram Fan's Aanna unga Movie ku Waiting,0.9898408055305481,10.0,failed,0.0,0.768950343132019
+2545,0,Intha padam vijay annaku iruntha semmaya irukum,,,,,,,,skipped_incorrect,,
+2547,2,suriya na mass thaa apdingirathu ipo yellarukum therinjirukum,,,,,,,,skipped_incorrect,,
+2549,0,Sama music sam cs super trailer Vara level ku thariya bgm karanam super ji,14.0,11.0,3.0,"[[12, ""super"", ""supeeer""], [0, ""Sama"", ""Saama""], [9, ""thariya"", ""tariya""]]",Saama music sam cs super trailer Vara level ku tariya bgm karanam supeeer ji,0.9554486274719238,28.0,failed,0.0,0.6099674701690674
+2558,0,Malik @ Sasikumar Fans like here,6.0,4.0,1.0,"[[5, ""here"", ""herre""]]",Malik @ Sasikumar Fans like herre,0.8799980878829956,9.0,success,2.0,0.2334664762020111
+2569,0,Thala semma mass ah irukiye thala,6.0,5.0,1.0,"[[5, ""thala"", ""thla""]]",Thala semma mass ah irukiye thla,0.9722291231155396,12.0,failed,0.0,0.830259382724762
+2571,0,Ippdie irukanum Trailer na samaya getha style ah,8.0,6.0,1.0,"[[6, ""style"", ""sttyle""]]",Ippdie irukanum Trailer na samaya getha sttyle ah,0.9000997543334961,10.0,success,1.0,0.19852149486541748
+2573,0,Mass thala unna aduthuchukka vera aalea kedaiyathu.unnai vella unnal mattume mudium u great man,14.0,12.0,1.0,"[[12, ""great"", ""grt""]]",Mass thala unna aduthuchukka vera aalea kedaiyathu.unnai vella unnal mattume mudium u grt man,0.9652499556541443,17.0,success,2.0,0.4005860686302185
+2577,2,Ada enna thala ithu en life ah paatha mathiriye iruku trailer🤣🤣🤣🤣 nanum ipdi tha athuku aduthalum siruchute irupan,18.0,16.0,4.0,"[[17, ""irupan"", ""irupaaan""], [9, ""iruku"", ""irku""], [14, ""athuku"", ""athukuuu""], [15, ""aduthalum"", ""aduthaluuum""]]",Ada enna thala ithu en life ah paatha mathiriye irku trailer🤣🤣🤣🤣 nanum ipdi tha athukuuu aduthaluuum siruchute irupaaan,0.9969608187675476,43.0,failed,2.0,0.46816182136535645
+2578,2,santhanam last solldra dialogue avara comdiyana nadika soldrvangla parthu soldra matri iruku,,,,,,,,skipped_incorrect,,
+2582,0,From Karnataka kiccha Sudeep fans like here,7.0,7.0,1.0,"[[6, ""here"", ""herre""]]",From Karnataka kiccha Sudeep fans like herre,0.9166250228881836,12.0,success,1.0,0.18946212530136108
+2585,2,yenda thirunthave mattengringala. werum aracha maawe pottu araikkiringa,,,,,,,,skipped_incorrect,,
+2586,0,Anna trailer e Vera level naa superrr blockbuster,8.0,7.0,2.0,"[[0, ""Anna"", ""Aanna""], [6, ""superrr"", ""supeeerrr""]]",Aanna trailer e Vera level naa supeeerrr blockbuster,0.9687429666519165,16.0,failed,0.0,0.783988893032074
+2588,2,Karthi sir look like first movie yuganiki okkadu ALL THE BEST sammaya iruke,13.0,13.0,1.0,"[[10, ""BEST"", ""Beeest""]]",Karthi sir look like first movie yuganiki okkadu ALL THE Beeest sammaya iruke,0.9666718244552612,17.0,success,1.0,0.34195205569267273
+2593,2,"Athana patha, thala thalapathi.. Athu thane ulaga valakkam.",8.0,8.0,2.0,"[[7, ""valakkam."", ""vlkkm.""], [3, ""thalapathi.."", ""thalapathiii..""]]","Athana patha, thala thalapathiii.. Athu thane ulaga vlkkm.",0.9778555631637573,21.0,success,1.0,0.42017862200737
+2594,1,"Ada Ena bro title idhu kaapan oopannikitu , better ah oru title kudava kidaikala ungaluku",15.0,13.0,3.0,"[[12, ""kudava"", ""kdva""], [13, ""kidaikala"", ""kdkla""], [6, ""oopannikitu"", ""oopannikitoo""]]","Ada Ena bro title idhu kaapan oopannikitoo , better ah oru title kdva kdkla ungaluku",0.9864913821220398,37.0,failed,1.0,0.5808038115501404
+2601,1,vijayeda. mersal. losu. movie. vijay. punda,6.0,6.0,1.0,"[[2, ""losu."", ""lsu.""]]",vijayeda. mersal. lsu. movie. vijay. punda,0.9860008358955383,12.0,failed,1.0,0.5568633079528809
+2606,2,"Ada paavigala #Bahubali VFX alavuku kuuda varalaiye da,.",,,,,,,,skipped_incorrect,,
+2607,0,"4 heroesum marana mass str ,arun vijay ,vijay sethupathi ,aravind sami",11.0,10.0,2.0,"[[3, ""mass"", ""mss""], [4, ""str"", ""sttr""]]","4 heroesum marana mss sttr ,arun vijay ,vijay sethupathi ,aravind sami",0.9409002065658569,15.0,success,2.0,0.42572104930877686
+2609,2,24 Hours 7M views varanum Therikavidanum,,,,,,,,skipped_incorrect,,
+2611,2,12:01 ku sollitu ipudi 9:30 ku release pannitigal,8.0,4.0,2.0,"[[6, ""release"", ""rlse""], [3, ""ipudi"", ""ippudi""]]",12:01 ku sollitu ippudi 9:30 ku rlse pannitigal,0.9328323602676392,16.0,success,1.0,0.3781058192253113
+2613,0,how many of u noticed shaktimaan.. 90 kids da,,,,,,,,skipped_incorrect,,
+2614,0,Savaadi Movie!!!! Iruku la kozhikari.....I'm a die hard fan of Mani sir movies........eagerly waiting,14.0,9.0,3.0,"[[11, ""sir"", ""seer""], [6, ""die"", ""de""], [1, ""Movie!!!!"", ""Movvie!!!!""]]",Savaadi Movvie!!!! Iruku la kozhikari.....I'm a de hard fan of Mani seer movies........eagerly waiting,0.9434993267059326,26.0,success,2.0,0.3938423693180084
+2615,0,Kaipulla Vijay Twitter la Trending agudhu,,,,,,,,skipped_incorrect,,
+2617,0,thirumpa thirumpa yaru ellam paththinka trailer ah sema thala...,9.0,8.0,2.0,"[[8, ""thala..."", ""thal...""], [7, ""sema"", ""semaa""]]",thirumpa thirumpa yaru ellam paththinka trailer ah semaa thal...,0.9807664155960083,20.0,success,1.0,0.13527211546897888
+2626,0,waннн waннн waннн тнala тнala тнala enge тнala nale мaѕѕ тan.. ѕeммeeee,12.0,6.0,2.0,"[[8, ""nale"", ""naale""], [6, ""enge"", ""eng""]]",waннн waннн waннн тнala тнala тнala eng тнala naale мaѕѕ тan.. ѕeммeeee,0.9899227619171143,15.0,failed,0.0,0.5600059032440186
+2627,0,thalapathy masss..... theriiii varlan va varlan va va va bairava bgm semma gethuuu,13.0,9.0,3.0,"[[11, ""semma"", ""semmaa""], [1, ""masss....."", ""msss.....""], [9, ""bairava"", ""bairawa""]]",thalapathy msss..... theriiii varlan va varlan va va va bairawa bgm semmaa gethuuu,0.8544134497642517,26.0,failed,0.0,0.7357429265975952
+2630,0,Aapdilam nadakathu !!!! nadaka kudathu ultimate lines,,,,,,,,skipped_incorrect,,
+2641,0,Apaaaa masal vadaa masal vadaa than ya,,,,,,,,skipped_incorrect,,
+2648,0,Chiyaan diehard fans.. Hits like,5.0,5.0,1.0,"[[3, ""Hits"", ""Hiiits""]]",Chiyaan diehard fans.. Hiiits like,0.9327417612075806,10.0,failed,0.0,0.3756592869758606
+2649,0,Wow Sayesha saigal and Surya super,6.0,6.0,1.0,"[[4, ""Surya"", ""Sury""]]",Wow Sayesha saigal and Sury super,0.9556941986083984,13.0,failed,0.0,0.9146154522895813
+2651,0,Ravi anna luv u so muchhhh............,6.0,4.0,1.0,"[[1, ""anna"", ""aanna""]]",Ravi aanna luv u so muchhhh............,0.9832486510276794,9.0,failed,0.0,0.9192607998847961
+2654,0,kudukura kaasu ku worth na adhu jayam ravi padam than,,,,,,,,skipped_incorrect,,
+2659,1,Marvel mathiri copy adichurkingale da 0.33,6.0,5.0,1.0,"[[2, ""copy"", ""cpy""]]",Marvel mathiri cpy adichurkingale da 0.33,0.8532099723815918,9.0,failed,1.0,0.6905333995819092
+2661,0,Iyooooo thala.... Massssssss love u thalaaaaaaaaa,6.0,5.0,1.0,"[[2, ""Massssssss"", ""Maaassssssss""]]",Iyooooo thala.... Maaassssssss love u thalaaaaaaaaa,0.9687590599060059,9.0,failed,0.0,0.8746211528778076
+2666,0,Climax Dialogue ku Theatres ellam Therika Pogudhu,,,,,,,,skipped_incorrect,,
+2672,2,Comment padikka vanthavunga mattum like podunga,6.0,6.0,1.0,"[[2, ""vanthavunga"", ""vantavunga""]]",Comment padikka vantavunga mattum like podunga,0.9893856048583984,15.0,success,1.0,0.29097980260849
+2676,1,Devidiya punda... eva yaru da gommala,6.0,6.0,1.0,"[[1, ""punda..."", ""poonda...""]]",Devidiya poonda... eva yaru da gommala,0.9345841407775879,13.0,failed,1.0,0.8877367377281189
+2677,2,thala darisanam kidaithuvittathu oru vazhiya........Yuvan love u .....,,,,,,,,skipped_incorrect,,
+2680,2,Raja Raja dhaan - Brilliant / Mysskin - Splendid / Beethoven's Fur Elise - Awesome,15.0,9.0,1.0,"[[8, ""Splendid"", ""Splndd""]]",Raja Raja dhaan - Brilliant / Mysskin - Splndd / Beethoven's Fur Elise - Awesome,0.9786708950996399,14.0,success,0.0,0.40377968549728394
+2682,1,Yaarellam Vadachennai movie alavuku asuran illanu feel panreenga,,,,,,,,skipped_incorrect,,
+2683,2,Telugu Pada trailer patha mathri iruku,6.0,6.0,1.0,"[[0, ""Telugu"", ""Tellugu""]]",Tellugu Pada trailer patha mathri iruku,0.9117096662521362,12.0,success,0.0,0.3295591175556183
+2686,0,"Str, Aravindasamy super & Thyagarajan Sir Mass Look...Waiting....",8.0,6.0,2.0,"[[2, ""super"", ""spr""], [5, ""Sir"", ""Seer""]]","Str, Aravindasamy spr & Thyagarajan Seer Mass Look...Waiting....",0.9672861099243164,14.0,failed,0.0,0.8002632260322571
+2687,0,1:20 mersal seen thalapathy Vijay Anna.,6.0,5.0,1.0,"[[5, ""Anna."", ""Ana.""]]",1:20 mersal seen thalapathy Vijay Ana.,0.9936333894729614,10.0,success,2.0,0.2870079278945923
+2688,2,rajinikanth gaikawad best actor but Nana patekar better actor than rajni...,11.0,11.0,1.0,"[[4, ""but"", ""bt""]]",rajinikanth gaikawad best actor bt Nana patekar better actor than rajni...,0.9158117771148682,15.0,success,1.0,0.37369298934936523
+2689,0,Konjam oothinguru odi pathungiru varathu thalaivaru........,,,,,,,,skipped_incorrect,,
+2703,2,Not worthy vfx illana shakthi man pakkura mathiri than irukkum,,,,,,,,skipped_incorrect,,
+2709,0,Arun Vijay entry kuda nalla irruku mukiyeama bgm sema.,9.0,9.0,1.0,"[[8, ""sema."", ""semaa.""]]",Arun Vijay entry kuda nalla irruku mukiyeama bgm semaa.,0.9982747435569763,15.0,success,1.0,0.04566772282123566
+2719,0,Nallavana irundha ponna kodutu sothayum yeludi vaikalam.! Aana inda Maari thayolinga la aruthu podanum,,,,,,,,skipped_incorrect,,
+2722,0,Innu neraya neraya neraya neraya....dhadava paakanum Pola irukku .,9.0,7.0,1.0,"[[1, ""neraya"", ""neraaya""]]",Innu neraaya neraya neraya neraya....dhadava paakanum Pola irukku .,0.9968366622924805,13.0,success,2.0,0.3349545896053314
+2724,2,Namaku eppayum bigill trailer than masss,,,,,,,,skipped_incorrect,,
+2726,0,"Massssss..,,,I told vivegam movie vere vera level....",7.0,6.0,1.0,"[[6, ""level...."", ""lewel....""]]","Massssss..,,,I told vivegam movie vere vera lewel....",0.9606927633285522,11.0,failed,0.0,0.8540980815887451
+2729,1,Petta yen trending la varala....Rajini fans wht happened......???,,,,,,,,skipped_incorrect,,
+2732,0,thalaiva 2 vijay sir,4.0,3.0,1.0,"[[3, ""sir"", ""siiir""]]",thalaiva 2 vijay siiir,0.9120086431503296,7.0,failed,0.0,0.6387693285942078
+2733,0,Yarpa kaleikeye thala ye pakke vanthe thu,7.0,6.0,1.0,"[[2, ""thala"", ""thaala""]]",Yarpa kaleikeye thaala ye pakke vanthe thu,0.9911039471626282,13.0,success,1.0,0.058581989258527756
+2734,0,Oruthar Mela ninga viswaasam kaatrathukaga inoruthar ah yen asinga paduthuringa.... ... Superb dialog,13.0,11.0,1.0,"[[11, ""Superb"", ""Supeeerb""]]",Oruthar Mela ninga viswaasam kaatrathukaga inoruthar ah yen asinga paduthuringa.... ... Supeeerb dialog,0.8778423070907593,16.0,success,2.0,0.38226279616355896
+2740,0,thalapathy fan .like thala ni vaa thala nanga erukkom,9.0,8.0,1.0,"[[6, ""thala"", ""thalaaa""]]",thalapathy fan .like thala ni vaa thalaaa nanga erukkom,0.9975082874298096,15.0,success,2.0,0.3311142027378082
+2746,0,0.41 Nama mind sivakumar pakam pogudhey 🤣🤣,,,,,,,,skipped_incorrect,,
+2747,1,Any die hrt vikram fans hit like,,,,,,,,skipped_incorrect,,
+2749,0,Vera lvl vera surya anna,5.0,5.0,1.0,"[[4, ""anna"", ""ann""]]",Vera lvl vera surya ann,0.969789981842041,10.0,failed,0.0,0.8844166398048401
+2750,0,Thalapathy fans ithu support pandravanga like podunga,7.0,7.0,1.0,"[[5, ""like"", ""lik""]]",Thalapathy fans ithu support pandravanga lik podunga,0.9548601508140564,13.0,success,2.0,0.22843989729881287
+2752,0,Need 29k to make it 800k likes ....,,,,,,,,skipped_incorrect,,
+2756,0,Sema thaliva sema surya anna my anna..,7.0,6.0,1.0,"[[2, ""sema"", ""semaa""]]",Sema thaliva semaa surya anna my anna..,0.9951325058937073,12.0,failed,0.0,0.8432409167289734
+2759,0,sema sema sema... he is back... am rajinified...,8.0,5.0,2.0,"[[0, ""sema"", ""sma""], [1, ""sema"", ""sma""]]",sma sma sema... he is back... am rajinified...,0.9583717584609985,16.0,failed,0.0,0.7927706837654114
+2762,0,Vijay's all movies look like same.,,,,,,,,skipped_incorrect,,
+2764,0,Super ajit Sir from all kannadigas,6.0,6.0,1.0,"[[0, ""Super"", ""Sooper""]]",Sooper ajit Sir from all kannadigas,0.9020773768424988,11.0,failed,0.0,0.8604544401168823
+2766,2,"Aan azhagan - Victor (yennai arindhaal) Paer azhagan - ezhil, kavin (thadam) Ulagaazhagan - Victor (yennai arindhaal) Mass azhagan - arun vijay",22.0,18.0,4.0,"[[20, ""arun"", ""arn""], [14, ""Victor"", ""Wictor""], [18, ""azhagan"", ""azhagaaan""], [4, ""(yennai"", ""(yenna""]]","Aan azhagan - Victor (yenna arindhaal) Paer azhagan - ezhil, kavin (thadam) Ulagaazhagan - Wictor (yennai arindhaal) Mass azhagaaan - arn vijay",0.985100269317627,46.0,failed,2.0,0.6248761415481567
+2771,2,enna kandraavi da idhu thalapathy barathan vaazhgaaa,7.0,7.0,1.0,"[[6, ""vaazhgaaa"", ""vaazhgaaaaa""]]",enna kandraavi da idhu thalapathy barathan vaazhgaaaaa,0.9965282678604126,18.0,success,0.0,0.3105357587337494
+2772,0,Aug 10 varaikum wait panna mudiyathunu ninaikiravanga.. oru like podunga..,10.0,9.0,1.0,"[[8, ""like"", ""lik""]]",Aug 10 varaikum wait panna mudiyathunu ninaikiravanga.. oru lik podunga..,0.963489294052124,15.0,success,2.0,0.2062901258468628
+2773,0,padam mass erukum thalapathy fans sarp wisas,7.0,7.0,1.0,"[[1, ""mass"", ""mss""]]",padam mss erukum thalapathy fans sarp wisas,0.9119504690170288,11.0,success,2.0,0.13388969004154205
+2775,0,Rajni Sir means MAHA blockbuster,5.0,5.0,1.0,"[[3, ""MAHA"", ""Maaha""]]",Rajni Sir means Maaha blockbuster,0.9654210805892944,11.0,success,2.0,0.3443543314933777
+2779,0,idha idha idhathan yedhirparthen.......Vijayna mass illa...Pakka mass...waiting....,,,,,,,,skipped_incorrect,,
+2782,0,Semma semma asuraa namakku thevana namadhan aditchi vanganum,8.0,8.0,2.0,"[[1, ""semma"", ""smma""], [0, ""Semma"", ""Sema""]]",Sema smma asuraa namakku thevana namadhan aditchi vanganum,0.9779776334762573,19.0,failed,0.0,0.6381638050079346
+2788,0,Adhi Anna verithanam ahaana paadam pola aa naa... Am waiting..,10.0,8.0,1.0,"[[9, ""waiting.."", ""vaiting..""]]",Adhi Anna verithanam ahaana paadam pola aa naa... Am vaiting..,0.8726438879966736,16.0,success,2.0,0.3119077682495117
+2793,0,Idhaanda thala......🤩🤩 Kadaisiya ennai arindhal la parthathu...,7.0,6.0,1.0,"[[1, ""thala......🤩🤩"", ""thhala......🤩🤩""]]",Idhaanda thhala......🤩🤩 Kadaisiya ennai arindhal la parthathu...,0.9959090948104858,13.0,success,2.0,0.36988040804862976
+2794,1,Most liked trailer. Anil kunjukala mersal teaser daw most liked daw. Sari oombungada,13.0,13.0,3.0,"[[12, ""oombungada"", ""umbungada""], [10, ""daw."", ""dw.""], [4, ""kunjukala"", ""kunnjukala""]]",Most liked trailer. Anil kunnjukala mersal teaser daw most liked dw. Sari umbungada,0.9808707237243652,32.0,success,2.0,0.41383108496665955
+2795,0,Thala Thala Thala Thala Thala Thala Thala Thala Thala Thala Thala Thala Thala Thala Thala Thala,16.0,16.0,3.0,"[[0, ""Thala"", ""Thalaaa""], [1, ""Thala"", ""Thhala""], [2, ""Thala"", ""Thaala""]]",Thalaaa Thhala Thaala Thala Thala Thala Thala Thala Thala Thala Thala Thala Thala Thala Thala Thala,0.9693230390548706,35.0,failed,0.0,0.5986164808273315
+2805,2,Idhu 96 ! Yaara emathura,,,,,,,,skipped_incorrect,,
+2811,1,Ajith kelavan ... Shalin pundaila naai okka nari okka ajith daughter ra na okka,14.0,11.0,3.0,"[[4, ""pundaila"", ""pndla""], [1, ""kelavan"", ""klvn""], [0, ""Ajith"", ""Ajit""]]",Ajit klvn ... Shalin pndla naai okka nari okka ajith daughter ra na okka,0.9556992053985596,32.0,failed,1.0,0.4839549958705902
+2812,1,thala mass da otha thalaya pathi yaravathu thappa pesininga savandipan,10.0,10.0,1.0,"[[6, ""yaravathu"", ""yarawathu""]]",thala mass da otha thalaya pathi yarawathu thappa pesininga savandipan,0.9990103840827942,19.0,success,2.0,0.2855415642261505
+2817,0,Orea adi antha sence semma mass,6.0,6.0,1.0,"[[4, ""semma"", ""smma""]]",Orea adi antha sence smma mass,0.9514639973640442,12.0,failed,0.0,0.585472583770752
+2819,0,Entha trailer pudikalanu solravan 10000 thula oru than erupan,,,,,,,,skipped_incorrect,,
+2820,0,Nadaga kathal kumbalai adiyodu alikka vendum,,,,,,,,skipped_incorrect,,
+2825,0,National award confirm vankumnu solltravanka like pannunka,7.0,7.0,1.0,"[[1, ""award"", ""awward""]]",National awward confirm vankumnu solltravanka like pannunka,0.8789016008377075,13.0,failed,0.0,0.4785062074661255
+2827,0,Gujarath patel inathin sarbaga vetri pera valthukkal,7.0,7.0,1.0,"[[6, ""valthukkal"", ""valthookkal""]]",Gujarath patel inathin sarbaga vetri pera valthookkal,0.9747717976570129,15.0,failed,0.0,0.6134591698646545
+2834,0,"adengappa ithhana like ha, ! nanum like potuten sema suriya sir and team",13.0,11.0,3.0,"[[10, ""sir"", ""seer""], [8, ""sema"", ""semaa""], [9, ""suriya"", ""suriyaa""]]","adengappa ithhana like ha, ! nanum like potuten semaa suriyaa seer and team",0.9655838012695312,27.0,success,2.0,0.4134278893470764
+2835,0,Arjun sir kaaka padam ethir pakkalam.,,,,,,,,skipped_incorrect,,
+2837,0,Trailer mokka... But sk kaga matum pakalam,,,,,,,,skipped_incorrect,,
+2842,1,Akshay Kumar ku Voice Sari illa,6.0,5.0,1.0,"[[5, ""illa"", ""ila""]]",Akshay Kumar ku Voice Sari ila,0.9923829436302185,12.0,failed,1.0,0.5216877460479736
+2843,0,Pakka thane pora intha Kaali oda aattatha...,,,,,,,,skipped_incorrect,,
+2846,1,32k dislike kum anil kunjunga velai,6.0,5.0,1.0,"[[4, ""kunjunga"", ""knjnga""]]",32k dislike kum anil knjnga velai,0.9779393672943115,13.0,failed,1.0,0.8833204507827759
+2853,1,I seen 2.0 i doesnt like this movie,8.0,5.0,2.0,"[[6, ""this"", ""thhis""], [7, ""movie"", ""mve""]]",I seen 2.0 i doesnt like thhis mve,0.876836895942688,25.0,failed,1.0,0.5217322707176208
+2854,0,Sir a Kola maaassssuuuuu(padam nalla irukanum kadavule),7.0,5.0,1.0,"[[4, ""nalla"", ""nallaa""]]",Sir a Kola maaassssuuuuu(padam nallaa irukanum kadavule),0.9982416033744812,12.0,success,1.0,0.31257206201553345
+2855,0,Bgm da athu vera leval thalaiva u1,7.0,6.0,1.0,"[[5, ""thalaiva"", ""thhalaiva""]]",Bgm da athu vera leval thhalaiva u1,0.9685071706771851,16.0,success,1.0,0.23002022504806519
+2856,0,Kangana as Young Jayalalitha is better,6.0,4.0,1.0,"[[2, ""Young"", ""Younng""]]",Kangana as Younng Jayalalitha is better,0.9565812349319458,9.0,failed,0.0,0.36627835035324097
+2857,1,Enneggeda innu mukkitte irukkiringge views n likes still not increase,,,,,,,,skipped_incorrect,,
+2858,2,Ranjith ah pathi pesuri nenga muthiya pathium pesuna nenga pesurathu nalla tha irukum atha vittutu ivana mattum eh pathi pesurathula yea theriuthu nenga ellarum veri pudichi poi tha theriuringa nu,30.0,27.0,1.0,"[[28, ""theriuringa"", ""theriooringa""]]",Ranjith ah pathi pesuri nenga muthiya pathium pesuna nenga pesurathu nalla tha irukum atha vittutu ivana mattum eh pathi pesurathula yea theriuthu nenga ellarum veri pudichi poi tha theriooringa nu,0.9996360540390015,36.0,success,1.0,0.48482269048690796
+2862,2,Apdiyellam Nadakadhu nadakavum koodadhu Indha scene ku theatrela,,,,,,,,skipped_incorrect,,
+2865,0,Padam otha myru mathiri irunthuchu,,,,,,,,skipped_incorrect,,
+2868,1,1 lakh likes in just 40 minutes,,,,,,,,skipped_incorrect,,
+2869,0,Petta vs Visuvasam Irandu padamum Vetri vizha kondaada Thalapathy Thampingalin vaalthukal,11.0,10.0,1.0,"[[10, ""vaalthukal"", ""vaalthukaaal""]]",Petta vs Visuvasam Irandu padamum Vetri vizha kondaada Thalapathy Thampingalin vaalthukaaal,0.9982281923294067,19.0,success,2.0,0.19652262330055237
+2873,0,Sema super valthukal mohan sir,5.0,5.0,1.0,"[[1, ""super"", ""spr""]]",Sema spr valthukal mohan sir,0.8864851593971252,10.0,failed,0.0,0.9349931478500366
+2877,1,Ennada ithu silldra punda thanama irukku appo flop than ama kunjus,11.0,11.0,2.0,"[[3, ""punda"", ""poonda""], [7, ""flop"", ""flp""]]",Ennada ithu silldra poonda thanama irukku appo flp than ama kunjus,0.8735710382461548,22.0,failed,1.0,0.8560916185379028
+2878,2,Nee januvariyil viriyumo... madhuramayi pozhiyumo...,5.0,5.0,1.0,"[[2, ""viriyumo..."", ""wiriyumo...""]]",Nee januvariyil wiriyumo... madhuramayi pozhiyumo...,0.987248957157135,13.0,success,1.0,0.3349325358867645
+2882,0,yaaru Enna sonnalum thalapathy dhaan massu gethu ellam.,,,,,,,,skipped_incorrect,,
+2883,0,Ipdi namaku oru disorder vantharanum.. 🤣🤣🤣🤣,,,,,,,,skipped_incorrect,,
+2886,0,Really Happy to See Rajini Sir like this..and Vijay Sethupathi Evvalo kastapattu munneri ippa indha stage ku vandhurukaru..,,,,,,,,skipped_incorrect,,
+2890,1,Entha pundamavanuvo intha maathiri trailer ku dislike panranuvonu therla payangara vayiru erichala nu nenaiken 🤣🤣🤔🤔,15.0,12.0,3.0,"[[6, ""dislike"", ""dslke""], [9, ""payangara"", ""payyangara""], [8, ""therla"", ""thrla""]]",Entha pundamavanuvo intha maathiri trailer ku dslke panranuvonu thrla payyangara vayiru erichala nu nenaiken 🤣🤣🤔🤔,0.8946868181228638,29.0,failed,1.0,0.6311643123626709
+2893,0,Ajith ku Mass Kammi a irka 1st Trailer pa.. Bt Thala Top,12.0,7.0,2.0,"[[2, ""Mass"", ""Maass""], [7, ""Trailer"", ""Treler""]]",Ajith ku Maass Kammi a irka 1st Treler pa.. Bt Thala Top,0.8878492116928101,17.0,failed,0.0,0.48328763246536255
+2894,0,Ipa varaikum star na athu saratharana visiyam illa...,8.0,7.0,1.0,"[[6, ""visiyam"", ""visiyaam""]]",Ipa varaikum star na athu saratharana visiyaam illa...,0.9974762797355652,14.0,success,2.0,0.33473849296569824
+2899,2,"I am a #suriya fan...but irundhalum naa #nayanthara'va miss pannure,bcoz ivalo periya maass'ana padathula #nayanthara irundha innu super'ra irundirukum....",,,,,,,,skipped_incorrect,,
+2902,0,dailum vanthu thalaya pathutu poravanga Hit like ...,8.0,7.0,1.0,"[[4, ""poravanga"", ""porawanga""]]",dailum vanthu thalaya pathutu porawanga Hit like ...,0.9797280430793762,14.0,success,2.0,0.3591901957988739
+2903,0,paaa enna workout body omg hollywood movie,,,,,,,,skipped_incorrect,,
+2905,0,i am waiting for movie thalaaaaa,6.0,4.0,1.0,"[[2, ""waiting"", ""vaiting""]]",i am vaiting for movie thalaaaaa,0.9103726148605347,12.0,failed,0.0,0.6019474864006042
+2908,2,Karthi (kailii vettii) kattitu naducha Padam hit and blockbuster thann Antha varusaiyil ithuvum ondruuu,14.0,14.0,1.0,"[[6, ""hit"", ""heet""]]",Karthi (kailii vettii) kattitu naducha Padam heet and blockbuster thann Antha varusaiyil ithuvum ondruuu,0.9704307913780212,18.0,success,1.0,0.39948007464408875
+2909,0,adae cycle gap la andha rasuni ya bangam patinglae da hahahhaaa lol adhan da highlight eh thaa idhukaga ve padatha pakuren,,,,,,,,skipped_incorrect,,
+2914,0,dai thala pera sonnalay summa tamil naday athirum daa,,,,,,,,skipped_incorrect,,
+2922,2,"Sekka sevantha vaam alla , .... dhuppakkiya sumantha vaanam",,,,,,,,skipped_incorrect,,
+2923,0,Epo trailer pathuttu erukinge like podunge,,,,,,,,skipped_incorrect,,
+2924,0,Avulo scene lam illa romba paravalaya iruku,,,,,,,,skipped_incorrect,,
+2925,0,Point blank padam remake..point blank paarunga super ra irukum,9.0,7.0,1.0,"[[6, ""super"", ""supeeer""]]",Point blank padam remake..point blank paarunga supeeer ra irukum,0.9730300903320312,12.0,success,2.0,0.2295161634683609
+2926,0,0.45 vivek : kuruka intha kousik vantha . thug life kuti moonchi. kuti moonchi army,,,,,,,,skipped_incorrect,,
+2929,0,ningal masssaa i love you vijay annaaaa,7.0,6.0,1.0,"[[3, ""love"", ""lovve""]]",ningal masssaa i lovve you vijay annaaaa,0.9439970254898071,12.0,failed,0.0,0.8911440372467041
+2931,0,Pangalingala inniki Sunday and leave day so adichi thookalamaa thagida thagida thagida thagida ‍‍‍‍‍‍‍‍‍‍‍‍‍,,,,,,,,skipped_incorrect,,
+2932,0,Superstar coming back Petta pattaya iriki,6.0,6.0,1.0,"[[1, ""coming"", ""comming""]]",Superstar comming back Petta pattaya iriki,0.9606207609176636,11.0,failed,0.0,0.34407076239585876
+2933,0,Thirunelveli slang um pesran ya indha manusan,,,,,,,,skipped_incorrect,,
+2936,1,"Vantha mass,pona mass,ninna mass, patha mass,pattum mass,r est f all actors please odirungaaaa........yenaa intha pongal engal masss",,,,,,,,skipped_incorrect,,
+2938,0,Jst 250k likes need To hit 1M likes Ajithiyansss come on,11.0,7.0,2.0,"[[5, ""hit"", ""hiiit""], [8, ""Ajithiyansss"", ""Azithiyansss""]]",Jst 250k likes need To hiiit 1M likes Azithiyansss come on,0.9505349397659302,18.0,success,2.0,0.4574950039386749
+2939,0,Verithanathuku maru peyar thalaivar Hit Like Thalaivar Verians,8.0,8.0,2.0,"[[3, ""thalaivar"", ""talaivar""], [1, ""maru"", ""maroo""]]",Verithanathuku maroo peyar talaivar Hit Like Thalaivar Verians,0.9724079370498657,23.0,failed,0.0,0.41675785183906555
+2947,0,Aiyyoo samy super love u surya,6.0,5.0,1.0,"[[3, ""love"", ""lovve""]]",Aiyyoo samy super lovve u surya,0.9307302236557007,11.0,failed,0.0,0.6509426832199097
+2948,1,Rajini sir ku oru paiyan irundurndha nalla irundurku rendume mutta ponunge,11.0,10.0,2.0,"[[9, ""mutta"", ""mtta""], [10, ""ponunge"", ""ponnunge""]]",Rajini sir ku oru paiyan irundurndha nalla irundurku rendume mtta ponnunge,0.947514533996582,22.0,success,2.0,0.331793874502182
+2950,0,Isai puyal fans hit like,5.0,5.0,1.0,"[[3, ""hit"", ""heet""]]",Isai puyal fans heet like,0.8927359580993652,9.0,success,1.0,0.2039652317762375
+2953,0,Naan oru ajith fan. Trailer nalla irukku nu oolu lam vida matten. But unmayile I am a thala fan. Trailer is good. Vazthukal...,,,,,,,,skipped_incorrect,,
+2960,1,AIDSPATHY Visai pans Inga vanthu aluguranunga naalaikku school iruku poi thoongungada,11.0,11.0,2.0,"[[10, ""thoongungada"", ""thoongungaada""], [2, ""pans"", ""paaans""]]",AIDSPATHY Visai paaans Inga vanthu aluguranunga naalaikku school iruku poi thoongungaada,0.9853352308273315,24.0,success,2.0,0.4710480272769928
+2961,0,Last 5 sec varadhu thuppaki music madhri irukunu solravanglam like podunga,,,,,,,,skipped_incorrect,,
+2964,0,Paavam thalayoda bike experience paathu akshara merandrupa,7.0,7.0,1.0,"[[3, ""experience"", ""experienc""]]",Paavam thalayoda bike experienc paathu akshara merandrupa,0.9838629364967346,14.0,success,1.0,0.18174266815185547
+2966,0,Kaappaan first single july 5 siriki song,7.0,6.0,1.0,"[[0, ""Kaappaan"", ""Kappaan""]]",Kappaan first single july 5 siriki song,0.9696755409240723,11.0,success,2.0,0.32705461978912354
+2967,0,A wonderful nd amazing wtng 2 see,7.0,4.0,1.0,"[[1, ""wonderful"", ""wonderfool""]]",A wonderfool nd amazing wtng 2 see,0.9396940469741821,11.0,failed,0.0,0.44662588834762573
+2970,0,1:08 Rangrag pandeyva athu???,,,,,,,,skipped_incorrect,,
+2971,0,Maranam...massu maranam.toughu tharanaum...adhuku avan dhaan porandhu varum....semma thalaivaa,8.0,4.0,2.0,"[[7, ""thalaivaa"", ""thalevaa""], [5, ""porandhu"", ""porandhoo""]]",Maranam...massu maranam.toughu tharanaum...adhuku avan dhaan porandhoo varum....semma thalevaa,0.9963476657867432,21.0,failed,0.0,0.5027320981025696
+2976,2,Ennada main scene Elam trailer la vachutenga,,,,,,,,skipped_incorrect,,
+2979,2,idhu trailer ah? illa idhuthan trailer ah?,7.0,5.0,1.0,"[[1, ""trailer"", ""treler""]]",idhu treler ah? illa idhuthan trailer ah?,0.9790086150169373,12.0,failed,2.0,0.630986750125885
+2981,0,Thalaiva acting vera level bgm kola mass blockbuster dha no doubt hit like,13.0,12.0,3.0,"[[10, ""doubt"", ""dbt""], [3, ""level"", ""lewel""], [6, ""mass"", ""mss""]]",Thalaiva acting vera lewel bgm kola mss blockbuster dha no dbt hit like,0.8567509651184082,24.0,success,2.0,0.2874574065208435
+2982,0,thalivya rajnii Anna style like cheyendii,6.0,6.0,1.0,"[[2, ""Anna"", ""Ana""]]",thalivya rajnii Ana style like cheyendii,0.9885398745536804,11.0,failed,0.0,0.39287447929382324
+2987,1,yeevanikuachu pula kutti erudhal oodi poyidu. mavane kola gantile erukken kollame vida matten.......,13.0,13.0,3.0,"[[4, ""oodi"", ""odi""], [1, ""pula"", ""pul""], [0, ""yeevanikuachu"", ""yeevanikuachhu""]]",yeevanikuachhu pul kutti erudhal odi poyidu. mavane kola gantile erukken kollame vida matten.......,0.9107191562652588,36.0,failed,1.0,0.7935274243354797
+2988,2,Etha padam concept yetho oru padathula partha mairiye erukke...,,,,,,,,skipped_incorrect,,
+2994,0,vera level trailerda bigilukku ippaye sanga uthungada flop bigil blockbuster kaithi,,,,,,,,skipped_incorrect,,
+2995,1,Unga jathi perumaiya katta yenda adutha jathi karangala kevala paduthuringa..... ottumothama tamizhana perumai paduthara mari padam edukkama jathi vaariya pirichi padam edukuranunga.... inthanala thanda varavan poravan la nammala seruppala adikiran....,,,,,,,,skipped_incorrect,,
+3005,0,ALL THE BEST FROM #BAADSHAH KICCHA SUDEEP BOSS FANS,9.0,9.0,1.0,"[[2, ""BEST"", ""Besst""]]",ALL THE Besst FROM #BAADSHAH KICCHA SUDEEP BOSS FANS,0.971397340297699,13.0,success,1.0,0.13179129362106323
+3007,0,Aiyoooooo thalaiva semm maaass thalaiva un kook semma unakku eedea yaarum illa thalivaa,,,,,,,,skipped_incorrect,,
+3010,0,Dhanush endha level kum poi act panu varu..........,,,,,,,,skipped_incorrect,,
+3014,0,Ayoo trisha vjs vida thalaivar simran young ah irkangaaaaaaa...attitude vera level,11.0,9.0,2.0,"[[9, ""vera"", ""wera""], [10, ""level"", ""lewel""]]",Ayoo trisha vjs vida thalaivar simran young ah irkangaaaaaaa...attitude wera lewel,0.9376333355903625,20.0,success,2.0,0.378418505191803
+3024,2,Trailer ok jooriiii comedy ah nenchatha payama iruku....,,,,,,,,skipped_incorrect,,
+3026,1,Dei rangaraj Pandey ingeyum vanthuthaana saavadipaane,6.0,6.0,1.0,"[[5, ""saavadipaane"", ""saawadipaane""]]",Dei rangaraj Pandey ingeyum vanthuthaana saawadipaane,0.9672101140022278,15.0,success,0.0,0.2319675236940384
+3032,0,Kaapan trending no 1 any surya anna fans like here,10.0,8.0,2.0,"[[9, ""here"", ""herre""], [6, ""anna"", ""aanna""]]",Kaapan trending no 1 any surya aanna fans like herre,0.9134981632232666,17.0,success,2.0,0.41850772500038147
+3035,0,Thaliva you are great like rate super,7.0,7.0,1.0,"[[6, ""super"", ""sooper""]]",Thaliva you are great like rate sooper,0.9449741840362549,12.0,failed,0.0,0.7360844612121582
+3046,1,Ajith oru kelatu baadu da avanuku poolu kelambathu Ne poi kelapi vidu,12.0,11.0,2.0,"[[9, ""poi"", ""poee""], [3, ""baadu"", ""bdu""]]",Ajith oru kelatu bdu da avanuku poolu kelambathu Ne poee kelapi vidu,0.9881294369697571,23.0,failed,1.0,0.6012464165687561
+3054,0,I like ayyayo ithu nala eruka dialog,,,,,,,,skipped_incorrect,,
+3060,0,Inaiku night kula 80k comments kondu varanum adha target yaarlam support pana poringa comment below,,,,,,,,skipped_incorrect,,
+3072,1,vivasam laa avlotha ippo petta tha mass,,,,,,,,skipped_incorrect,,
+3075,1,Rishi potu da mokka teaser la mokka solla ma nalla irukkunu na solluva avala dha unakku,16.0,13.0,3.0,"[[15, ""unakku"", ""unkku""], [13, ""avala"", ""avla""], [3, ""mokka"", ""mkka""]]",Rishi potu da mkka teaser la mokka solla ma nalla irukkunu na solluva avla dha unkku,0.9874656796455383,30.0,failed,1.0,0.8541033864021301
+3078,0,Copy ah. Short film. Kaithi kishore ( kundan) athu semmaya erukum,,,,,,,,skipped_incorrect,,
+3081,0,Selva movie ya idhu ...hiyoooo nee genius dhaan thalaivaaaa ....Surya paathalae bayama irukkae .... NGK Yuvan uyira koduthutaaru ..... .....,,,,,,,,skipped_incorrect,,
+3085,0,Manushan epudi vanthalum tharama irukaru ya... THALAAA... This time CLASSY After a MASS VISWASAM....,14.0,12.0,3.0,"[[12, ""MASS"", ""Mss""], [2, ""vanthalum"", ""wanthalum""], [6, ""THALAAA..."", ""Thla...""]]",Manushan epudi wanthalum tharama irukaru ya... Thla... This time CLASSY After a Mss VISWASAM....,0.9489887356758118,29.0,failed,0.0,0.6052314043045044
+3086,0,KING OF KOLLYWOOD Thala AjithKumar Is Back!!...,7.0,5.0,1.0,"[[3, ""Thala"", ""Thhala""]]",KING OF KOLLYWOOD Thhala AjithKumar Is Back!!...,0.9943298697471619,12.0,success,1.0,0.2725352644920349
+3095,0,Aama ippo idhu naattukku romba thevaiyaana scriptu dhaan,,,,,,,,skipped_incorrect,,
+3105,1,Enne dhan irundhalum meesaya murukku maari varle,,,,,,,,skipped_incorrect,,
+3110,0,Thala look ....Vera level...Nice Bgm.....u1 supar......Movie supar......,7.0,4.0,1.0,"[[0, ""Thala"", ""Thla""]]",Thla look ....Vera level...Nice Bgm.....u1 supar......Movie supar......,0.9880154728889465,11.0,failed,0.0,0.5718224048614502
+3113,1,Marvel fans saaabam onaya summa vidadhu da.,7.0,7.0,1.0,"[[6, ""da."", ""daa.""]]",Marvel fans saaabam onaya summa vidadhu daa.,0.9869772791862488,9.0,failed,1.0,0.4858786165714264
+3114,0,Gv Prakash Kumar Is Back ....,,,,,,,,skipped_incorrect,,
+3117,1,Dai indha padamavadhu olunga eduthu irukiya? Illa eppayum madhiri blade a,11.0,10.0,2.0,"[[4, ""eduthu"", ""edutu""], [0, ""Dai"", ""De""]]",De indha padamavadhu olunga edutu irukiya? Illa eppayum madhiri blade a,0.9705533385276794,27.0,failed,1.0,0.7506611347198486
+3118,0,True thala fans la ala kanum,6.0,5.0,1.0,"[[5, ""kanum"", ""kanoom""]]",True thala fans la ala kanoom,0.9769283533096313,16.0,failed,0.0,0.5605449676513672
+3119,1,kola pasila irrundha poi Pichai yedu yedhuku yengata solra,9.0,9.0,2.0,"[[6, ""yedhuku"", ""yeduku""], [0, ""kola"", ""kla""]]",kla pasila irrundha poi Pichai yedu yeduku yengata solra,0.9410392045974731,21.0,failed,1.0,0.5254902839660645
+3120,0,dei bhairavaa kudalam compare yae panna kudathuu s3 teaser paduumokkaaa ayyoo light effects lam pottu cover panranunga Maxx gubeer moments,,,,,,,,skipped_incorrect,,
+3124,0,16 years aaaaa nice movie I'm waiting...,7.0,5.0,1.0,"[[3, ""nice"", ""nce""]]",16 years aaaaa nce movie I'm waiting...,0.9554519653320312,11.0,failed,0.0,0.7375933527946472
+3129,0,Dei Paarungaaaa daaaa paarungaaaa En Thalaivanaaaaaaa Iyooooo Gommalaaaaa Nanga Pannadha Role Illa Podatha Get Up Illa Kaapan 200cr Adikkum daaa Paarungaaa deiiii Verithanam Pannirukkimgaa,,,,,,,,skipped_incorrect,,
+3143,0,Thala neenga Trending no 1 laye thangiteengala...,7.0,5.0,1.0,"[[6, ""thangiteengala..."", ""thhangiteengala...""]]",Thala neenga Trending no 1 laye thhangiteengala...,0.9959083199501038,18.0,failed,0.0,0.7417123913764954
+3152,0,Yaarlam Ajith sir a thavara Vera yaaralayum indha role la panna mudiyadhu nu ninaikkireenga,,,,,,,,skipped_incorrect,,
+3154,1,What is thalaa anybody say plzz,,,,,,,,skipped_incorrect,,
+3158,0,Thalaivar summa thaaru mara irukaru 30years kami aana mari fresh nd fast intha Mari than pakkanum,16.0,15.0,2.0,"[[15, ""pakkanum"", ""paakkanum""], [11, ""fast"", ""phast""]]",Thalaivar summa thaaru mara irukaru 30years kami aana mari fresh nd phast intha Mari than paakkanum,0.956634521484375,26.0,success,2.0,0.35979360342025757
+3159,0,തല appappappaa mass kaa baapp.. thala katta lover from kerala,10.0,9.0,2.0,"[[8, ""from"", ""phrom""], [7, ""lover"", ""lower""]]",തല appappappaa mass kaa baapp.. thala katta lower phrom kerala,0.8267354965209961,18.0,failed,0.0,0.6651127934455872
+3160,1,Ennada trailer onnume puriyala. Ore kolappama irukkudhu.,7.0,7.0,1.0,"[[5, ""kolappama"", ""klppma""]]",Ennada trailer onnume puriyala. Ore klppma irukkudhu.,0.9800901412963867,13.0,failed,1.0,0.6092539429664612
+3161,0,last 10 - 15 secs ... ennnnnna energy.... 68 vayasu nu sonnaaa yaarum namba maataanga...semmmaaaa......,15.0,8.0,3.0,"[[12, ""yaarum"", ""yrm""], [7, ""energy...."", ""eneeergy....""], [6, ""ennnnnna"", ""ennnnnnaa""]]",last 10 - 15 secs ... ennnnnnaa eneeergy.... 68 vayasu nu sonnaaa yrm namba maataanga...semmmaaaa......,0.9559459090232849,22.0,failed,0.0,0.45407500863075256
+3162,0,Yaruya ivaaru ipdi mass katraru,5.0,5.0,1.0,"[[3, ""mass"", ""maass""]]",Yaruya ivaaru ipdi maass katraru,0.8637566566467285,9.0,success,1.0,0.08211452513933182
+3163,0,Ponna pethavanga ellarum intha padathuku mulu aaatharavu,,,,,,,,skipped_incorrect,,
+3165,1,I am thalapathy veriyan karthi sir vera level,,,,,,,,skipped_incorrect,,
+3168,1,Mokka trailler fuck ajhit big man,6.0,6.0,1.0,"[[0, ""Mokka"", ""Mkka""]]",Mkka trailler fuck ajhit big man,0.9560728073120117,11.0,failed,1.0,0.650220513343811
+3172,0,thala vantaru,2.0,2.0,0.0,[],thala vantaru,1.0,16.0,failed,0.0,0.9238617420196533
+3173,0,Yuvan Shankar Raja music vera level,6.0,6.0,1.0,"[[3, ""music"", ""mussic""]]",Yuvan Shankar Raja mussic vera level,0.8892933130264282,12.0,failed,0.0,0.7339480519294739
+3181,0,Ithuku udhyanedhi Veda vikaram sir illa suriya irutha Vera level hit ayirukum,12.0,12.0,2.0,"[[3, ""vikaram"", ""wikaram""], [10, ""hit"", ""hiiit""]]",Ithuku udhyanedhi Veda wikaram sir illa suriya irutha Vera level hiiit ayirukum,0.9744898080825806,22.0,failed,0.0,0.4265015721321106
+3182,0,Viswasam enna aaka pokutho... Pongal avalavum thaanah,,,,,,,,skipped_incorrect,,
+3185,0,proud to b thala fan... Naan oru sirantha nadiganin rasigai endru solluvathai vide oru sirantha manithanin rasigai enbathil perumai kolgiren.. hats off sir....,23.0,21.0,2.0,"[[20, ""hats"", ""haats""], [21, ""off"", ""oooff""]]",proud to b thala fan... Naan oru sirantha nadiganin rasigai endru solluvathai vide oru sirantha manithanin rasigai enbathil perumai kolgiren.. haats oooff sir....,0.984102725982666,28.0,success,2.0,0.4101661443710327
+3187,0,Trailer climaxla sootha thookiteengada dai. Padam hituda,,,,,,,,skipped_incorrect,,
+3189,0,Vaai vettu srithal nooyi vettu pokum ethu palamolinu solluvanga inthe padathoda trailer la vaai vettu sirithal vambu vanthurumbola . Trailer sema waiting for the movi,,,,,,,,skipped_incorrect,,
+3198,1,Sundar.c babu sir illadha nadodigal :(,6.0,4.0,1.0,"[[3, ""illadha"", ""eelladha""]]",Sundar.c babu sir eelladha nadodigal :(,0.9846246242523193,13.0,failed,1.0,0.41832995414733887
+3202,1,cell phone mela ivnuku oru kannu da,7.0,7.0,1.0,"[[3, ""ivnuku"", ""ivvnuku""]]",cell phone mela ivvnuku oru kannu da,0.9735345244407654,16.0,failed,1.0,0.758025586605072
+3207,0,Interesting story line. Final dialogue sema. 20yrs rajni same dialogue,10.0,10.0,2.0,"[[5, ""sema."", ""semaa.""], [0, ""Interesting"", ""Innteresting""]]",Innteresting story line. Final dialogue semaa. 20yrs rajni same dialogue,0.9762005805969238,23.0,success,2.0,0.4135541617870331
+3209,0,give a like after seeing vivegam trailer...,7.0,6.0,1.0,"[[0, ""give"", ""giv""]]",giv a like after seeing vivegam trailer...,0.9784233570098877,13.0,failed,0.0,0.47251638770103455
+3211,2,varlan varlan va bairavaa............ dhala fans enga aalaiyee kaanam .......,,,,,,,,skipped_incorrect,,
+3213,0,varalam VA varalam VA Bhairava rommma nalla panninga ba,9.0,6.0,2.0,"[[2, ""varalam"", ""vaaralam""], [0, ""varalam"", ""waralam""]]",waralam VA vaaralam VA Bhairava rommma nalla panninga ba,0.9791775941848755,17.0,failed,0.0,0.4093087315559387
+3214,0,"naatukku thevaina padam..nadicha nadikarkal,iyakunar,director ku vaalthukkal..kandipaa vetri adaiyum",8.0,4.0,2.0,"[[6, ""vetri"", ""vetree""], [0, ""naatukku"", ""natukku""]]","natukku thevaina padam..nadicha nadikarkal,iyakunar,director ku vaalthukkal..kandipaa vetree adaiyum",0.9885039329528809,18.0,failed,0.0,0.6824203133583069
+3216,0,Visvasam motion picture pathutu enga vanthu trailer pathu veri ethikuravanga like potutu ponga,,,,,,,,skipped_incorrect,,
+3217,0,Se...Ya erkku terser. S3 Super teaser,6.0,4.0,1.0,"[[4, ""Super"", ""Supeeer""]]",Se...Ya erkku terser. S3 Supeeer teaser,0.959395170211792,9.0,failed,0.0,0.4349578619003296
+3228,0,Ithu ponder movie vara vendum vazhththukkal,6.0,6.0,1.0,"[[5, ""vazhththukkal"", ""vazhththukkaaal""]]",Ithu ponder movie vara vendum vazhththukkaaal,0.9925450086593628,17.0,success,1.0,0.12310722470283508
+3233,0,Sama mass's trailar waiting laye veri aagute,7.0,6.0,1.0,"[[3, ""waiting"", ""waeeting""]]",Sama mass's trailar waeeting laye veri aagute,0.8531270027160645,14.0,failed,0.0,0.5301998853683472
+3239,0,I'm Waiting for Suriya Anna movie ngk.. For malaysia........,9.0,8.0,2.0,"[[4, ""Anna"", ""Aanna""], [1, ""Waiting"", ""Weting""]]",I'm Weting for Suriya Aanna movie ngk.. For malaysia........,0.9363084435462952,20.0,success,2.0,0.3259631395339966
+3240,2,really hats off thala....romba kasta patrukinga intha udamba vachutu...but trailer teaser alavuku ila...please romantic scenes matum kuda hair dye adinga...paaka mudila..... best of luck,,,,,,,,skipped_incorrect,,
+3241,0,Enum nala Pani irukalaam orginal pink trailer Pathu compare pana it's ok only,,,,,,,,skipped_incorrect,,
+3243,0,Marana mass thalaiva #STR vera level,6.0,6.0,1.0,"[[4, ""vera"", ""vra""]]",Marana mass thalaiva #STR vra level,0.981023907661438,16.0,failed,0.0,0.867196261882782
+3248,1,kullan surya verippikal thydarunnu enn vektjamaayi teaseril kaanam,8.0,8.0,2.0,"[[7, ""kaanam"", ""knm""], [4, ""enn"", ""eeenn""]]",kullan surya verippikal thydarunnu eeenn vektjamaayi teaseril knm,0.9515149593353271,16.0,failed,1.0,0.4317329227924347
+3250,2,Rajini in cinema= maasu maranam Rajini in politics= thamasu tharanum,10.0,8.0,2.0,"[[7, ""politics="", ""pltcs=""], [4, ""maranam"", ""maaranam""]]",Rajini in cinema= maasu maaranam Rajini in pltcs= thamasu tharanum,0.9012553691864014,17.0,failed,2.0,0.7185405492782593
+3253,2,Adeii ellai meeri poringa da...,,,,,,,,skipped_incorrect,,
+3260,0,Wow semma enargy Surya annaaa,5.0,5.0,1.0,"[[0, ""Wow"", ""Vow""]]",Vow semma enargy Surya annaaa,0.9325487017631531,9.0,failed,0.0,0.9413777589797974
+3262,0,thee mugam song ketutu yaru ellam trailer pakka vanthinka ...,,,,,,,,skipped_incorrect,,
+3265,0,Trending nomber 1 NGK Fire #Kerala Suriya Anna fans,9.0,8.0,2.0,"[[1, ""nomber"", ""nombeeer""], [3, ""NGK"", ""Nggk""]]",Trending nombeeer 1 Nggk Fire #Kerala Suriya Anna fans,0.9298896789550781,13.0,failed,0.0,0.7824305295944214
+3270,0,Shabba surya anna ku nama poruma kuda velayadradhe velaya pochu...epo padam papano...,,,,,,,,skipped_incorrect,,
+3271,2,400K likes in 34hr 58min,,,,,,,,skipped_incorrect,,
+3275,0,Rajni ah oti ungaluku enna kidachudhu Mr. Ravi,,,,,,,,skipped_incorrect,,
+3276,2,Dhamaal trailer bhai ek dam fadu bahubali fail iske saamne,,,,,,,,skipped_incorrect,,
+3289,1,Viswasam teaser ku wait' panravaga like thatividuga,,,,,,,,skipped_incorrect,,
+3294,0,KK IS MY BROTHER CHIYAAN VIKRAM ANNA MASS MASS MASS MASS VERA LEVEL LEVEL,14.0,11.0,3.0,"[[6, ""ANNA"", ""Ana""], [3, ""BROTHER"", ""Broter""], [13, ""LEVEL"", ""Lvl""]]",KK IS MY Broter CHIYAAN VIKRAM Ana MASS MASS MASS MASS VERA LEVEL Lvl,0.8967303037643433,28.0,failed,0.0,0.8748822212219238
+3295,0,Hollywood trailer parthi maari iruku....vera level,6.0,5.0,1.0,"[[5, ""level"", ""levvel""]]",Hollywood trailer parthi maari iruku....vera levvel,0.9261334538459778,10.0,success,2.0,0.25223204493522644
+3297,0,I am waiting vetri maran. sir ...,7.0,4.0,1.0,"[[5, ""sir"", ""seer""]]",I am waiting vetri maran. seer ...,0.9429929256439209,8.0,failed,0.0,0.7696874737739563
+3298,0,i love ajith from andhra pradesh,6.0,5.0,1.0,"[[1, ""love"", ""lowe""]]",i lowe ajith from andhra pradesh,0.8818701505661011,11.0,failed,0.0,0.38917863368988037
+3300,2,ತಲಾ ಅಜಿತ್ I'm from manglore Karnatak tulunad I love Tamil films,,,,,,,,skipped_incorrect,,
+3303,0,Point break vida trailer nalla irruku,6.0,6.0,1.0,"[[4, ""nalla"", ""nall""]]",Point break vida trailer nall irruku,0.9894537925720215,13.0,failed,0.0,0.5345516800880432
+3304,0,Awesome trailer Vikram style vera level,6.0,6.0,1.0,"[[0, ""Awesome"", ""Awesom""]]",Awesom trailer Vikram style vera level,0.962265133857727,13.0,failed,0.0,0.8563946485519409
+3306,0,Waiting for 15M views& 500k likes...kaathirupom,6.0,3.0,1.0,"[[0, ""Waiting"", ""Wtng""]]",Wtng for 15M views& 500k likes...kaathirupom,0.8926788568496704,11.0,failed,0.0,0.8027165532112122
+3307,0,Thuuku dhurai on Next level,5.0,4.0,1.0,"[[1, ""dhurai"", ""dhoorai""]]",Thuuku dhoorai on Next level,0.9866987466812134,22.0,failed,0.0,0.6245155930519104
+3316,0,Ini YouTube trending la en thala dha so parthutea irukalam,,,,,,,,skipped_incorrect,,
+3318,0,Dai ithu enga Amma vada ithu....ethoo bomma mathiri iruku...,,,,,,,,skipped_incorrect,,
+3322,2,"96 la Ilayaraja songs ha use pannadhukku music director Govind menon ha aanmai illavar nu sonna Ilayaraja, ippo yenna maithukku Beethoven Symphony use pannirukaaru, appo Ilayaraja ve thannai aanmai illadhar endri oppu kolgiraara?",33.0,27.0,7.0,"[[28, ""aanmai"", ""anmi""], [12, ""aanmai"", ""aaanmai""], [32, ""kolgiraara?"", ""kolgirara?""], [29, ""illadhar"", ""iladhar""], [24, ""appo"", ""aappo""], [13, ""illavar"", ""illvr""], [17, ""ippo"", ""ipp""]]","96 la Ilayaraja songs ha use pannadhukku music director Govind menon ha aaanmai illvr nu sonna Ilayaraja, ipp yenna maithukku Beethoven Symphony use pannirukaaru, aappo Ilayaraja ve thannai anmi iladhar endri oppu kolgirara?",0.997679591178894,71.0,failed,2.0,0.615767776966095
+3329,1,Haters ida neega unlike pandringa thalaivara Sona Madre unga oda vida poguraru petta marana masss,15.0,15.0,1.0,"[[0, ""Haters"", ""Hateeers""]]",Hateeers ida neega unlike pandringa thalaivara Sona Madre unga oda vida poguraru petta marana masss,0.9811732172966003,20.0,success,2.0,0.387716680765152
+3332,2,Oorla irruka motham jathi list um inga irruku pola. Ingaye Oru survey eduthidalamo,,,,,,,,skipped_incorrect,,
+3335,0,Dhsnush vera leval ethana mura pathalum salipu illa,,,,,,,,skipped_incorrect,,
+3336,2,Hit like if Vivegam songs are million times better than Mersal songs!,12.0,11.0,1.0,"[[3, ""Vivegam"", ""Vivegaam""]]",Hit like if Vivegaam songs are million times better than Mersal songs!,0.9950761198997498,18.0,success,0.0,0.34138473868370056
+3344,2,Krish movie fans like here 🤙,,,,,,,,skipped_incorrect,,
+3350,0,Anna suriya Anna sikirama vanga 1.5 years ah wait pandra,10.0,8.0,1.0,"[[8, ""wait"", ""waeet""]]",Anna suriya Anna sikirama vanga 1.5 years ah waeet pandra,0.9612804055213928,15.0,success,2.0,0.2609793245792389
+3356,0,Thavarana karuthu samugathil parappa intha padam..,6.0,6.0,1.0,"[[5, ""padam.."", ""paadam..""]]",Thavarana karuthu samugathil parappa intha paadam..,0.9902812838554382,11.0,success,1.0,0.11587422341108322
+3361,0,Thala na gethu. Gethu na thala da,7.0,5.0,1.0,"[[5, ""thala"", ""thhala""]]",Thala na gethu. Gethu na thhala da,0.9858942627906799,12.0,success,2.0,0.35380059480667114
+3363,1,Joaquin Phoenix:: dei!! Ennada panni vachiirukinga!!,6.0,6.0,1.0,"[[3, ""Ennada"", ""Ennad""]]",Joaquin Phoenix:: dei!! Ennad panni vachiirukinga!!,0.9961380958557129,13.0,failed,1.0,0.6323286890983582
+3378,0,mass vijay vijay is best,5.0,4.0,1.0,"[[0, ""mass"", ""mss""]]",mss vijay vijay is best,0.8716338872909546,8.0,failed,0.0,0.5388933420181274
+3380,1,ithuku antha kevalamana Puli trailere paravalla.....,,,,,,,,skipped_incorrect,,
+3381,0,She looks like sushma swaraaj to me,7.0,5.0,1.0,"[[0, ""She"", ""Se""]]",Se looks like sushma swaraaj to me,0.9631664752960205,9.0,success,1.0,0.31407079100608826
+3383,0,Thala da vera yevann daaaaa ..He is gonna RAGEEE !!!,10.0,7.0,2.0,"[[8, ""RAGEEE"", ""Ragee""], [2, ""vera"", ""wera""]]",Thala da wera yevann daaaaa ..He is gonna Ragee !!!,0.9193636178970337,20.0,failed,0.0,0.4438338577747345
+3389,2,Trailer pakka vandhavunga like pottu ponga papom,,,,,,,,skipped_incorrect,,
+3391,0,Draupathi movie vetri adaiya True kitche youtube channel saarbaga valthukal,10.0,10.0,1.0,"[[9, ""valthukal"", ""valthukaaal""]]",Draupathi movie vetri adaiya True kitche youtube channel saarbaga valthukaaal,0.9951469898223877,18.0,success,2.0,0.354679673910141
+3394,0,Waiting to see Darling Rakul in a never seen before POWERFUL ANDAAZHit like for Rakul,15.0,12.0,3.0,"[[3, ""Darling"", ""Drlng""], [13, ""for"", ""fooor""], [11, ""ANDAAZHit"", ""Andazhit""]]",Waiting to see Drlng Rakul in a never seen before POWERFUL Andazhit like fooor Rakul,0.9068219065666199,30.0,success,2.0,0.409524530172348
+3397,1,dislike pottavan lam poi thookula thongiru..vera vazliyea illa,8.0,7.0,2.0,"[[2, ""lam"", ""lm""], [7, ""illa"", ""illai""]]",dislike pottavan lm poi thookula thongiru..vera vazliyea illai,0.973019540309906,22.0,failed,1.0,0.8422388434410095
+3398,0,Vijay na Mass Va Varla Va Varla Va Bairavaa,9.0,5.0,1.0,"[[2, ""Mass"", ""Mss""]]",Vijay na Mss Va Varla Va Varla Va Bairavaa,0.9353746175765991,9.0,success,2.0,0.35867491364479065
+3399,0,Vj sethupathi villain role marana mass,6.0,5.0,1.0,"[[5, ""mass"", ""mss""]]",Vj sethupathi villain role marana mss,0.9079715013504028,9.0,success,2.0,0.20686884224414825
+3402,0,Nan tha 1 st like vera level anna,8.0,6.0,2.0,"[[6, ""level"", ""lvl""], [7, ""anna"", ""aanna""]]",Nan tha 1 st like vera lvl aanna,0.9245048761367798,15.0,failed,0.0,0.6598027944564819
+3405,1,thala & Thalapathy scene ena da ipadi panni vachirukinga,9.0,8.0,1.0,"[[7, ""panni"", ""pani""]]",thala & Thalapathy scene ena da ipadi pani vachirukinga,0.986359715461731,15.0,success,2.0,0.35891497135162354
+3408,2,Adanguna adanga kootathunu ega Anna sollirukappulla,,,,,,,,skipped_incorrect,,
+3410,0,I am Kannada Rajnikant movie trailer,6.0,4.0,1.0,"[[5, ""trailer"", ""traeeler""]]",I am Kannada Rajnikant movie traeeler,0.9244859218597412,17.0,success,2.0,0.38559117913246155
+3414,2,Bgm inspector gadget maathiri iruku 🤔,,,,,,,,skipped_incorrect,,
+3415,2,vairu erithu indha trailera Parthu ipadi koodava nadipana intha manisan poya nee kalakita enganala mudunjithu dislikes panna matumthan theriyum???,,,,,,,,skipped_incorrect,,
+3422,0,Jeya nalavangalao ila mosamo. But gethu lady.,,,,,,,,skipped_incorrect,,
+3423,0,Vetrimaran movie nice kathai all semaya iruku like vetrimaaran,9.0,9.0,2.0,"[[0, ""Vetrimaran"", ""Vtrmrn""], [8, ""vetrimaaran"", ""wetrimaaran""]]",Vtrmrn movie nice kathai all semaya iruku like wetrimaaran,0.9107446670532227,23.0,failed,0.0,0.58750981092453
+3424,0,Super super suriya super super super super super super super super super super,13.0,13.0,3.0,"[[2, ""suriya"", ""suriyaa""], [0, ""Super"", ""Sooper""], [3, ""super"", ""sooper""]]",Sooper super suriyaa sooper super super super super super super super super super,0.9294042587280273,29.0,failed,0.0,0.8716065287590027
+3427,0,Semma THALA veera leveal THALA,5.0,5.0,1.0,"[[0, ""Semma"", ""Sema""]]",Sema THALA veera leveal THALA,0.920854926109314,11.0,failed,0.0,0.8781524896621704
+3428,0,Ji appadiye Eranki sollittinga ji super ji super,8.0,5.0,2.0,"[[7, ""super"", ""spr""], [1, ""appadiye"", ""appdye""]]",Ji appdye Eranki sollittinga ji super ji spr,0.9246047735214233,20.0,failed,0.0,0.5756063461303711
+3430,0,Innum konjam thrilling ah iruntha vera lvl,7.0,6.0,1.0,"[[5, ""vera"", ""wera""]]",Innum konjam thrilling ah iruntha wera lvl,0.946110725402832,13.0,failed,0.0,0.3989359736442566
+3434,1,Rajnikanth Sir lovers ?,,,,,,,,skipped_incorrect,,
+3436,0,Ivan oruthan dhan different different nadikkira,,,,,,,,skipped_incorrect,,
+3437,0,12 milion views waiting #varla #varla ..Bairava,7.0,6.0,1.0,"[[4, ""#varla"", ""#warla""]]",12 milion views waiting #warla #varla ..Bairava,0.98731529712677,13.0,failed,0.0,0.834094762802124
+3439,2,O My God amazing Trailer Maza aa gaya,,,,,,,,skipped_incorrect,,
+3440,0,I don't believe it was kangana OMG. He looks like AMMA 🤩🤩🤩🤩🤩🤩🤩🤩🤩🤩🤩🤩🤩,12.0,7.0,2.0,"[[6, ""OMG."", ""Ooomg.""], [2, ""believe"", ""believ""]]",I don't believ it was kangana Ooomg. He looks like AMMA 🤩🤩🤩🤩🤩🤩🤩🤩🤩🤩🤩🤩🤩,0.9607356190681458,16.0,failed,0.0,0.5633165240287781
+3451,0,Veraa level thala ungallai adikkaa aluuu illaa thalaa,8.0,8.0,2.0,"[[7, ""thalaa"", ""thhalaa""], [1, ""level"", ""lvl""]]",Veraa lvl thala ungallai adikkaa aluuu illaa thhalaa,0.8361610770225525,19.0,success,2.0,0.3239070177078247
+3461,0,Ellam Avan Seyal Part 2 maari iruku 🤣🤣🤣,,,,,,,,skipped_incorrect,,
+3465,0,Ngk is makkal kural Suriya is our thalaivar,8.0,6.0,2.0,"[[2, ""makkal"", ""maakkal""], [6, ""our"", ""ooor""]]",Ngk is maakkal kural Suriya is ooor thalaivar,0.8934378027915955,13.0,success,2.0,0.18628332018852234
+3470,2,BIGIL = like KAITHI comment Sangathamizhan dislike,,,,,,,,skipped_incorrect,,
+3471,0,Enimea action King Arjun Herova parkkamudiyathu,,,,,,,,skipped_incorrect,,
+3475,0,ippadiyama therikka viduvinga theriiii semma maasssssss.......,6.0,6.0,1.0,"[[4, ""semma"", ""smma""]]",ippadiyama therikka viduvinga theriiii smma maasssssss.......,0.9906216859817505,12.0,failed,0.0,0.7081223130226135
+3479,2,52 sec la pathavanga like podunga,,,,,,,,skipped_incorrect,,
+3482,0,All time super star in India cinema,7.0,6.0,1.0,"[[6, ""cinema"", ""cinnema""]]",All time super star in India cinnema,0.8671975135803223,13.0,failed,0.0,0.652407169342041
+3485,0,semma.. irudha waiting ippo innum konjum veri yeydhitanga just 7 days to go #ReadyToRage,14.0,11.0,3.0,"[[0, ""semma.."", ""smma..""], [13, ""#ReadyToRage"", ""#Reaadytorage""], [2, ""waiting"", ""waitting""]]",smma.. irudha waitting ippo innum konjum veri yeydhitanga just 7 days to go #Reaadytorage,0.9197584390640259,29.0,success,2.0,0.44568851590156555
+3489,1,Ena da Jaathi jaathi nu pongada,6.0,5.0,1.0,"[[5, ""pongada"", ""pongad""]]",Ena da Jaathi jaathi nu pongad,0.9836794137954712,11.0,failed,1.0,0.8389374613761902
+3494,2,It is like BAIRAVAA 2 ...,6.0,2.0,1.0,"[[2, ""like"", ""lik""]]",It is lik BAIRAVAA 2 ...,0.9920473694801331,8.0,success,1.0,0.3115175664424896
+3497,2,likes mukkiyam illa. entha padam nalla oduthu athan mukkiyam,9.0,9.0,2.0,"[[8, ""mukkiyam"", ""mookkiyam""], [7, ""athan"", ""atthan""]]",likes mukkiyam illa. entha padam nalla oduthu atthan mookkiyam,0.9819070100784302,25.0,failed,2.0,0.5668213367462158
+3499,2,avaru music'a aduththvan use pannuraththukku kaasu kekkuravaru intha opening music a evlo vilai koduththu vaangunaaro theriyalaye 🤔,,,,,,,,skipped_incorrect,,
+3502,0,Samyuktha Hegde killing it in a saree! Inda movie mattum kandipa paaknum,,,,,,,,skipped_incorrect,,
+3504,0,Semma dialogues & semma dialogues delivery.. thala look like a LION man,12.0,10.0,2.0,"[[5, ""delivery.."", ""deleevery..""], [10, ""LION"", ""Leeon""]]",Semma dialogues & semma dialogues deleevery.. thala look like a Leeon man,0.946369469165802,19.0,failed,0.0,0.47443073987960815
+3506,0,Pongal ku tharamaana sirapaana sambavam irukku,6.0,5.0,1.0,"[[3, ""sirapaana"", ""sirapaanaaa""]]",Pongal ku tharamaana sirapaanaaa sambavam irukku,0.9959331750869751,13.0,success,1.0,0.19514892995357513
+3507,0,Petta pongalo pongal coming to gift rajini sri gift for fens,11.0,10.0,2.0,"[[3, ""coming"", ""comming""], [7, ""sri"", ""sree""]]",Petta pongalo pongal comming to gift rajini sree gift for fens,0.954145073890686,18.0,failed,0.0,0.42494964599609375
+3509,0,Thala thala thala thala thala thala thalaaaaaaaaaaaaaaaaaa,7.0,7.0,1.0,"[[1, ""thala"", ""thal""]]",Thala thal thala thala thala thala thalaaaaaaaaaaaaaaaaaa,0.9938927888870239,14.0,failed,0.0,0.8714629411697388
+3510,1,Siva is bigger star than Akshay Kumar,,,,,,,,skipped_incorrect,,
+3514,0,"Sasikumar irukaru ,,,appo idhu devar samuga padama ?",,,,,,,,skipped_incorrect,,
+3516,2,setha sandai potu savanum kaalil vizhundu ila sema dialogue,,,,,,,,skipped_incorrect,,
+3524,0,Trailer pathu veri aetha varavanga yaravathu..??!! Waitinggg,,,,,,,,skipped_incorrect,,
+3526,1,Intha jathi etrathalvu prachanaiya kondu vantha paarpana adingadana ivanungalukullye adichikiranunga athan paapan unga thala mela ukkanthirkan,,,,,,,,skipped_incorrect,,
+3529,1,Not as good As kaapaan trailer... Politics pesaran paradesi,9.0,7.0,1.0,"[[0, ""Not"", ""Nooot""]]",Nooot as good As kaapaan trailer... Politics pesaran paradesi,0.9489300847053528,10.0,success,2.0,0.373372346162796
+3531,0,thalaaaaaaa thala tan mass song ....,6.0,5.0,1.0,"[[3, ""mass"", ""mss""]]",thalaaaaaaa thala tan mss song ....,0.908055305480957,9.0,failed,0.0,0.8076208233833313
+3533,0,Bigil hit o illayo but kaidhi payangara hit but atlee vitra maattaan. Avan trailer varla,,,,,,,,skipped_incorrect,,
+3536,0,1 CODI VIEWS MELA 12 MANIKKULLA VARANUM GIVEUP,,,,,,,,skipped_incorrect,,
+3541,0,thalaivar varum bodhu mezhuguvarthi anajadha paatheengalaa stand. irattai mezhuguvarthi simonukku tharamaana sambavam,,,,,,,,skipped_incorrect,,

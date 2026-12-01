@@ -1,0 +1,38 @@
+nohup: ignoring input
+09:29:21 DONE mbert hinglish_sentiment time=0.2min
+09:29:21    [all] pairs=1931 drop+=0.0265 drop0=0.0366 flip+=0.064 flip0=0.089 drift+=0.0168 drift0=0.0211 wilcoxon_p=1.00e+00 mcnemar_p=1.00e+00
+09:29:21    [same_edit_dist] pairs=790 drop+=0.0300 drop0=0.0392 flip+=0.065 flip0=0.091 drift+=0.0187 drift0=0.0229 wilcoxon_p=1.00e+00 mcnemar_p=1.00e+00
+09:29:35 DONE muril hinglish_sentiment time=0.2min
+09:29:35    [all] pairs=1981 drop+=0.0192 drop0=0.0226 flip+=0.059 flip0=0.065 drift+=0.0111 drift0=0.0123 wilcoxon_p=1.00e+00 mcnemar_p=8.79e-01
+09:29:35    [same_edit_dist] pairs=804 drop+=0.0245 drop0=0.0225 flip+=0.071 flip0=0.068 drift+=0.0139 drift0=0.0126 wilcoxon_p=9.36e-01 mcnemar_p=4.47e-01
+09:29:50 DONE xlmr  hinglish_sentiment time=0.2min
+09:29:50    [all] pairs=2069 drop+=0.0382 drop0=0.0389 flip+=0.079 flip0=0.078 drift+=0.0143 drift0=0.0148 wilcoxon_p=9.41e-01 mcnemar_p=5.00e-01
+09:29:50    [same_edit_dist] pairs=879 drop+=0.0472 drop0=0.0416 flip+=0.101 flip0=0.086 drift+=0.0177 drift0=0.0169 wilcoxon_p=1.75e-01 mcnemar_p=7.99e-02
+09:29:58 DONE mbert hinglish_hate      time=0.1min
+09:29:58    [all] pairs=993 drop+=0.0303 drop0=0.0374 flip+=0.065 flip0=0.075 drift+=0.0183 drift0=0.0203 wilcoxon_p=9.99e-01 mcnemar_p=8.86e-01
+09:29:58    [same_edit_dist] pairs=380 drop+=0.0427 drop0=0.0397 flip+=0.076 flip0=0.079 drift+=0.0220 drift0=0.0216 wilcoxon_p=5.67e-01 mcnemar_p=6.49e-01
+09:30:05 DONE muril hinglish_hate      time=0.1min
+09:30:05    [all] pairs=949 drop+=0.0032 drop0=0.0048 flip+=0.057 flip0=0.068 drift+=0.0058 drift0=0.0085 wilcoxon_p=1.00e+00 mcnemar_p=9.64e-01
+09:30:05    [same_edit_dist] pairs=441 drop+=0.0054 drop0=0.0053 flip+=0.082 flip0=0.070 drift+=0.0098 drift0=0.0100 wilcoxon_p=1.00e+00 mcnemar_p=1.51e-01
+09:30:13 DONE xlmr  hinglish_hate      time=0.1min
+09:30:13    [all] pairs=997 drop+=0.0149 drop0=0.0183 flip+=0.037 flip0=0.045 drift+=0.0020 drift0=0.0027 wilcoxon_p=9.77e-01 mcnemar_p=9.13e-01
+09:30:13    [same_edit_dist] pairs=402 drop+=0.0216 drop0=0.0213 flip+=0.035 flip0=0.047 drift+=0.0031 drift0=0.0032 wilcoxon_p=1.90e-01 mcnemar_p=9.28e-01
+09:30:26 DONE mbert tamil_sentiment    time=0.2min
+09:30:26    [all] pairs=1923 drop+=0.0266 drop0=0.0391 flip+=0.058 flip0=0.070 drift+=0.0446 drift0=0.0511 wilcoxon_p=1.00e+00 mcnemar_p=9.84e-01
+09:30:26    [same_edit_dist] pairs=721 drop+=0.0419 drop0=0.0457 flip+=0.079 flip0=0.087 drift+=0.0564 drift0=0.0580 wilcoxon_p=7.69e-01 mcnemar_p=8.39e-01
+09:30:38 DONE muril tamil_sentiment    time=0.2min
+09:30:38    [all] pairs=1736 drop+=0.0130 drop0=0.0178 flip+=0.056 flip0=0.058 drift+=0.0099 drift0=0.0102 wilcoxon_p=1.00e+00 mcnemar_p=6.50e-01
+09:30:38    [same_edit_dist] pairs=556 drop+=0.0197 drop0=0.0192 flip+=0.065 flip0=0.065 drift+=0.0131 drift0=0.0107 wilcoxon_p=6.66e-01 mcnemar_p=5.68e-01
+09:30:50 DONE xlmr  tamil_sentiment    time=0.2min
+09:30:50    [all] pairs=1792 drop+=0.0310 drop0=0.0364 flip+=0.077 flip0=0.094 drift+=0.0296 drift0=0.0304 wilcoxon_p=9.45e-01 mcnemar_p=9.95e-01
+09:30:50    [same_edit_dist] pairs=705 drop+=0.0380 drop0=0.0422 flip+=0.095 flip0=0.101 drift+=0.0324 drift0=0.0326 wilcoxon_p=6.83e-01 mcnemar_p=7.44e-01
+09:31:05 DONE mbert tamil_offensive    time=0.3min
+09:31:05    [all] pairs=2309 drop+=0.0209 drop0=0.0272 flip+=0.030 flip0=0.045 drift+=0.0274 drift0=0.0330 wilcoxon_p=1.00e+00 mcnemar_p=1.00e+00
+09:31:05    [same_edit_dist] pairs=899 drop+=0.0289 drop0=0.0327 flip+=0.039 flip0=0.058 drift+=0.0388 drift0=0.0401 wilcoxon_p=9.86e-01 mcnemar_p=9.99e-01
+09:31:19 DONE muril tamil_offensive    time=0.2min
+09:31:19    [all] pairs=2177 drop+=0.0154 drop0=0.0166 flip+=0.031 flip0=0.031 drift+=0.0071 drift0=0.0087 wilcoxon_p=2.55e-01 mcnemar_p=5.00e-01
+09:31:19    [same_edit_dist] pairs=727 drop+=0.0179 drop0=0.0186 flip+=0.039 flip0=0.037 drift+=0.0080 drift0=0.0091 wilcoxon_p=5.88e-01 mcnemar_p=5.00e-01
+09:31:35 DONE xlmr  tamil_offensive    time=0.3min
+09:31:35    [all] pairs=2309 drop+=0.0255 drop0=0.0313 flip+=0.045 flip0=0.048 drift+=0.0132 drift0=0.0140 wilcoxon_p=6.39e-01 mcnemar_p=7.42e-01
+09:31:35    [same_edit_dist] pairs=921 drop+=0.0310 drop0=0.0302 flip+=0.052 flip0=0.049 drift+=0.0157 drift0=0.0151 wilcoxon_p=2.38e-01 mcnemar_p=3.85e-01
+09:31:35 ALL DONE

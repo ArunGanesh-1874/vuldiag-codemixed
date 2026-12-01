@@ -1,0 +1,52 @@
+nohup: ignoring input
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at google/muril-base-cased and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+Device: cuda
+GPU: NVIDIA RTX A4000
+Loading data...
+Train: 2324 | Dev: 498 | Test: 498
+Label distribution:
+not_hate    1162
+hate        1162
+Name: label, dtype: int64
+
+Loading tokenizer: google/muril-base-cased
+Loading model: google/muril-base-cased
+
+Starting training...
+Epoch 1 | Step 50/73 | Loss: 0.6933
+
+Epoch 1 complete | Dev F1: 0.3333 | Dev Loss: 0.6931
+✅ Best model saved (F1=0.3333)
+Epoch 2 | Step 50/73 | Loss: 0.6932
+
+Epoch 2 complete | Dev F1: 0.6094 | Dev Loss: 0.6922
+✅ Best model saved (F1=0.6094)
+Epoch 3 | Step 50/73 | Loss: 0.6920
+
+Epoch 3 complete | Dev F1: 0.6401 | Dev Loss: 0.6872
+✅ Best model saved (F1=0.6401)
+Epoch 4 | Step 50/73 | Loss: 0.6833
+
+Epoch 4 complete | Dev F1: 0.6488 | Dev Loss: 0.6692
+✅ Best model saved (F1=0.6488)
+Epoch 5 | Step 50/73 | Loss: 0.6691
+
+Epoch 5 complete | Dev F1: 0.6434 | Dev Loss: 0.6684
+
+Loading best model for test evaluation...
+
+==================================================
+FINAL TEST F1 (macro): 0.6492
+==================================================
+
+Classification Report:
+              precision    recall  f1-score   support
+
+        hate       0.69      0.55      0.61       249
+    not_hate       0.63      0.75      0.68       249
+
+    accuracy                           0.65       498
+   macro avg       0.66      0.65      0.65       498
+weighted avg       0.66      0.65      0.65       498
+

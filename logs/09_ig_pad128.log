@@ -1,0 +1,14 @@
+nohup: ignoring input
+07:23:56 DONE mbert hinglish_sentiment records=1319 orig=519 median|delta|=0.0004 median_rel=0.0005 rel<0.05=0.99 time=4.3min
+07:28:00 DONE muril hinglish_sentiment records=1323 orig=523 median|delta|=0.1533 median_rel=0.2308 rel<0.05=0.17 time=4.1min
+07:32:11 DONE xlmr  hinglish_sentiment records=1318 orig=518 median|delta|=0.3345 median_rel=0.2997 rel<0.05=0.11 time=4.2min
+07:35:27 DONE mbert hinglish_hate      records=1133 orig=333 median|delta|=0.0007 median_rel=0.0012 rel<0.05=0.96 time=3.3min
+07:38:20 DONE muril hinglish_hate      records=1118 orig=318 median|delta|=0.0003 median_rel=0.0094 rel<0.05=0.77 time=2.9min
+07:41:15 DONE xlmr  hinglish_hate      records=1134 orig=334 median|delta|=0.1212 median_rel=0.2370 rel<0.05=0.15 time=2.9min
+07:43:33 DONE mbert tamil_sentiment    records=1315 orig=515 median|delta|=0.0007 median_rel=0.0005 rel<0.05=1.00 time=2.3min
+07:45:44 DONE muril tamil_sentiment    records=1297 orig=497 median|delta|=0.0005 median_rel=0.0010 rel<0.05=0.96 time=2.2min
+07:47:50 DONE xlmr  tamil_sentiment    records=1295 orig=495 median|delta|=0.2137 median_rel=0.2453 rel<0.05=0.14 time=2.1min
+07:50:15 DONE mbert tamil_offensive    records=1351 orig=551 median|delta|=0.0002 median_rel=0.0003 rel<0.05=0.99 time=2.4min
+07:52:40 DONE muril tamil_offensive    records=1367 orig=567 median|delta|=0.1879 median_rel=0.2156 rel<0.05=0.24 time=2.4min
+07:54:57 DONE xlmr  tamil_offensive    records=1349 orig=549 median|delta|=0.1480 median_rel=0.1434 rel<0.05=0.22 time=2.3min
+07:54:58 ALL DONE in 35.3 min

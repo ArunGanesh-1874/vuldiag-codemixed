@@ -1,0 +1,13 @@
+model,task,norm_dense,norm_out,L_upper,L_pairwise
+mbert,hinglish_sentiment,8.0113,0.5747,4.6039,6.4303
+muril,hinglish_sentiment,4.2659,0.8183,3.4909,4.9328
+xlmr,hinglish_sentiment,1.1153,0.5791,0.6459,0.9064
+mbert,hinglish_hate,8.0134,0.566,4.536,6.413
+muril,hinglish_hate,1.0784,0.5773,0.6225,0.8802
+xlmr,hinglish_hate,1.1141,0.5757,0.6414,0.9001
+mbert,tamil_sentiment,8.0113,0.5759,4.6134,6.435
+muril,tamil_sentiment,3.2576,0.7555,2.4611,3.4145
+xlmr,tamil_sentiment,1.1141,0.5777,0.6436,0.9031
+mbert,tamil_offensive,8.0114,0.5623,4.5049,6.3675
+muril,tamil_offensive,4.4973,0.7792,3.5044,4.9558
+xlmr,tamil_offensive,1.1155,0.5732,0.6394,0.8964
