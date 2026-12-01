@@ -1,0 +1,13 @@
+model,attack,H-Hate,H-Sent,T-Off,T-Sent
+MuRIL,dwb,10.0,9.0,9.0,5.0
+MuRIL,rn,10.0,9.0,9.0,6.0
+MuRIL,rn_rand,9.0,7.0,4.0,0.0
+MuRIL,tf,11.0,9.0,9.0,8.0
+XLM-R,dwb,,11.0,10.0,11.0
+XLM-R,rn,,11.0,10.0,10.0
+XLM-R,rn_rand,,9.0,9.0,7.0
+XLM-R,tf,,11.0,9.0,10.0
+mBERT,dwb,,,,11.0
+mBERT,rn,,,,11.0
+mBERT,rn_rand,9.0,2.0,7.0,6.0
+mBERT,tf,,,,12.0

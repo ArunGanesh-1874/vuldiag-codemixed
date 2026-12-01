@@ -1,0 +1,20 @@
+\begin{table}
+\centering
+\caption{Standardized effects (per 1 SD) on the difference in confidence drop between paired variants of the same word; cluster-robust 95\% CI.}
+\label{tab:table3_controlled_pairs_std}
+\begin{tabular}{llrrrrr}
+\toprule
+model &     predictor &  beta\_std &  ci\_low &  ci\_high &     p &    n \\
+\midrule
+mBERT & Identity loss &     0.016 &   0.014 &    0.018 & 0.000 & 7156 \\
+mBERT &   Piece count &     0.001 &  -0.002 &    0.003 & 0.547 & 7156 \\
+mBERT & Edit distance &    -0.000 &  -0.001 &    0.001 & 0.588 & 7156 \\
+MuRIL & Identity loss &     0.010 &   0.009 &    0.012 & 0.000 & 6843 \\
+MuRIL &   Piece count &     0.002 &   0.000 &    0.004 & 0.020 & 6843 \\
+MuRIL & Edit distance &    -0.002 &  -0.004 &   -0.001 & 0.004 & 6843 \\
+XLM-R & Identity loss &     0.015 &   0.013 &    0.018 & 0.000 & 7167 \\
+XLM-R &   Piece count &     0.002 &  -0.000 &    0.005 & 0.108 & 7167 \\
+XLM-R & Edit distance &    -0.001 &  -0.004 &    0.001 & 0.288 & 7167 \\
+\bottomrule
+\end{tabular}
+\end{table}

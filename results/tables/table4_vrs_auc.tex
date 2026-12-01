@@ -1,0 +1,23 @@
+\begin{table}
+\centering
+\caption{Vulnerability Risk Score: AUC compared with margin-only baseline.}
+\label{tab:table4_vrs_auc}
+\begin{tabular}{llrr}
+\toprule
+label &                                   setting &   VRS &  margin\_only \\
+\midrule
+ y\_rn & within model-task (5-fold CV, mean of 12) & 0.826 &        0.808 \\
+ y\_rn &           leave-one-model-out: test mBERT & 0.861 &        0.803 \\
+ y\_rn &           leave-one-model-out: test MuRIL & 0.797 &        0.715 \\
+ y\_rn &           leave-one-model-out: test XLM-R & 0.826 &        0.788 \\
+ y\_rn &         cross-language: hinglish -> tamil & 0.786 &        0.843 \\
+ y\_rn &         cross-language: tamil -> hinglish & 0.653 &        0.618 \\
+y\_any & within model-task (5-fold CV, mean of 12) & 0.833 &        0.804 \\
+y\_any &           leave-one-model-out: test mBERT & 0.884 &        0.819 \\
+y\_any &           leave-one-model-out: test MuRIL & 0.787 &        0.691 \\
+y\_any &           leave-one-model-out: test XLM-R & 0.802 &        0.775 \\
+y\_any &         cross-language: hinglish -> tamil & 0.705 &        0.805 \\
+y\_any &         cross-language: tamil -> hinglish & 0.670 &        0.565 \\
+\bottomrule
+\end{tabular}
+\end{table}

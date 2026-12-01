@@ -1,0 +1,59 @@
+\begin{table}
+\centering
+\caption{Attack success rate, perturbation size, semantic similarity (LaBSE) and queries.}
+\label{tab:table2_attack_success}
+\begin{tabular}{lllrrrrr}
+\toprule
+model &   task &  attack &  attacked &  success\_rate &  words\_changed &  labse &  queries \\
+\midrule
+mBERT & H-Sent &      RN &       662 &         0.781 &          2.776 &  0.966 &   27.653 \\
+mBERT & H-Sent &     DWB &       662 &         0.822 &          2.544 &  0.968 &   33.399 \\
+mBERT & H-Sent &      TF &       661 &         0.864 &          2.383 &  0.959 &   69.413 \\
+mBERT & H-Sent & RN-rand &       662 &         0.154 &          5.094 &  0.953 &    2.000 \\
+MuRIL & H-Sent &      RN &       691 &         0.747 &          2.920 &  0.970 &   29.525 \\
+MuRIL & H-Sent &     DWB &       691 &         0.799 &          2.698 &  0.972 &   36.003 \\
+MuRIL & H-Sent &      TF &       690 &         0.819 &          2.514 &  0.961 &   72.404 \\
+MuRIL & H-Sent & RN-rand &       691 &         0.140 &          5.127 &  0.953 &    2.000 \\
+XLM-R & H-Sent &      RN &       708 &         0.774 &          2.780 &  0.968 &   28.497 \\
+XLM-R & H-Sent &     DWB &       708 &         0.811 &          2.644 &  0.970 &   34.654 \\
+XLM-R & H-Sent &      TF &       707 &         0.808 &          2.482 &  0.959 &   72.950 \\
+XLM-R & H-Sent & RN-rand &       708 &         0.157 &          5.138 &  0.952 &    2.000 \\
+mBERT & H-Hate &      RN &       337 &         0.614 &          2.638 &  0.953 &   30.211 \\
+mBERT & H-Hate &     DWB &       337 &         0.674 &          2.353 &  0.952 &   34.255 \\
+mBERT & H-Hate &      TF &       337 &         0.736 &          2.113 &  0.944 &   59.902 \\
+mBERT & H-Hate & RN-rand &       337 &         0.089 &          4.131 &  0.946 &    2.000 \\
+MuRIL & H-Hate &      RN &       325 &         0.406 &          3.105 &  0.953 &   34.391 \\
+MuRIL & H-Hate &     DWB &       325 &         0.428 &          3.102 &  0.943 &   42.665 \\
+MuRIL & H-Hate &      TF &       325 &         0.511 &          2.760 &  0.927 &   83.040 \\
+MuRIL & H-Hate & RN-rand &       325 &         0.058 &          4.000 &  0.944 &    2.000 \\
+XLM-R & H-Hate &      RN &       339 &         0.348 &          3.286 &  0.941 &   33.587 \\
+XLM-R & H-Hate &     DWB &       339 &         0.413 &          3.171 &  0.938 &   40.885 \\
+XLM-R & H-Hate &      TF &       339 &         0.472 &          2.944 &  0.923 &   82.292 \\
+XLM-R & H-Hate & RN-rand &       339 &         0.059 &          3.991 &  0.945 &    2.000 \\
+mBERT & T-Sent &      RN &       687 &         0.393 &          1.409 &  0.949 &   16.432 \\
+mBERT & T-Sent &     DWB &       687 &         0.441 &          1.377 &  0.946 &   18.907 \\
+mBERT & T-Sent &      TF &       658 &         0.462 &          1.302 &  0.925 &   45.307 \\
+mBERT & T-Sent & RN-rand &       687 &         0.082 &          1.693 &  0.945 &    2.000 \\
+MuRIL & T-Sent &      RN &       657 &         0.385 &          1.408 &  0.948 &   16.202 \\
+MuRIL & T-Sent &     DWB &       657 &         0.443 &          1.387 &  0.943 &   18.909 \\
+MuRIL & T-Sent &      TF &       629 &         0.509 &          1.277 &  0.929 &   45.418 \\
+MuRIL & T-Sent & RN-rand &       657 &         0.085 &          1.664 &  0.945 &    2.000 \\
+XLM-R & T-Sent &      RN &       633 &         0.463 &          1.398 &  0.948 &   16.081 \\
+XLM-R & T-Sent &     DWB &       633 &         0.506 &          1.374 &  0.945 &   18.742 \\
+XLM-R & T-Sent &      TF &       610 &         0.630 &          1.216 &  0.926 &   42.885 \\
+XLM-R & T-Sent & RN-rand &       633 &         0.096 &          1.659 &  0.945 &    2.000 \\
+mBERT &  T-Off &      RN &       830 &         0.255 &          1.571 &  0.936 &   17.118 \\
+mBERT &  T-Off &     DWB &       830 &         0.311 &          1.537 &  0.930 &   20.333 \\
+mBERT &  T-Off &      TF &       783 &         0.322 &          1.457 &  0.914 &   51.579 \\
+mBERT &  T-Off & RN-rand &       830 &         0.041 &          1.748 &  0.946 &    2.000 \\
+MuRIL &  T-Off &      RN &       831 &         0.248 &          1.605 &  0.938 &   17.314 \\
+MuRIL &  T-Off &     DWB &       831 &         0.297 &          1.597 &  0.933 &   20.884 \\
+MuRIL &  T-Off &      TF &       782 &         0.352 &          1.453 &  0.913 &   53.318 \\
+MuRIL &  T-Off & RN-rand &       831 &         0.042 &          1.774 &  0.947 &    2.000 \\
+XLM-R &  T-Off &      RN &       829 &         0.315 &          1.544 &  0.942 &   17.169 \\
+XLM-R &  T-Off &     DWB &       829 &         0.374 &          1.530 &  0.937 &   20.370 \\
+XLM-R &  T-Off &      TF &       783 &         0.456 &          1.379 &  0.919 &   49.567 \\
+XLM-R &  T-Off & RN-rand &       829 &         0.047 &          1.791 &  0.946 &    2.000 \\
+\bottomrule
+\end{tabular}
+\end{table}

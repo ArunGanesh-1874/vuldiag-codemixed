@@ -1,0 +1,23 @@
+\begin{table}
+\centering
+\caption{Clean macro-F1 and accuracy (full test set) and macro-F1 on the romanized analysis sample.}
+\label{tab:table1_clean}
+\begin{tabular}{llrrrr}
+\toprule
+model &   task &  f1\_full &  acc\_full &  f1\_sample &  n\_sample \\
+\midrule
+mBERT & H-Sent &    0.675 &     0.671 &      0.667 &      1000 \\
+MuRIL & H-Sent &    0.693 &     0.689 &      0.694 &      1000 \\
+XLM-R & H-Sent &    0.705 &     0.701 &      0.711 &      1000 \\
+mBERT & H-Hate &    0.675 &     0.677 &      0.675 &       498 \\
+MuRIL & H-Hate &    0.649 &     0.653 &      0.649 &       498 \\
+XLM-R & H-Hate &    0.681 &     0.681 &      0.681 &       498 \\
+mBERT & T-Sent &    0.552 &     0.697 &      0.526 &      1000 \\
+MuRIL & T-Sent &    0.522 &     0.649 &      0.528 &      1000 \\
+XLM-R & T-Sent &    0.534 &     0.630 &      0.529 &      1000 \\
+mBERT &  T-Off &    0.756 &     0.827 &      0.775 &      1000 \\
+MuRIL &  T-Off &    0.766 &     0.834 &      0.771 &      1000 \\
+XLM-R &  T-Off &    0.781 &     0.830 &      0.785 &      1000 \\
+\bottomrule
+\end{tabular}
+\end{table}

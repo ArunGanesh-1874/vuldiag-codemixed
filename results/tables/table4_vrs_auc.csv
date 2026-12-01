@@ -1,0 +1,13 @@
+label,setting,VRS,margin_only
+y_rn,"within model-task (5-fold CV, mean of 12)",0.825955046284753,0.8078470645404053
+y_rn,leave-one-model-out: test mBERT,0.8605616953400933,0.8026986568430114
+y_rn,leave-one-model-out: test MuRIL,0.7966380403484303,0.7145745270385178
+y_rn,leave-one-model-out: test XLM-R,0.8258117234099378,0.787794897556881
+y_rn,cross-language: hinglish -> tamil,0.7857735745441288,0.8425024869799287
+y_rn,cross-language: tamil -> hinglish,0.6526877990063789,0.6181477704857703
+y_any,"within model-task (5-fold CV, mean of 12)",0.8332369811512642,0.804456226825518
+y_any,leave-one-model-out: test mBERT,0.8839623876250542,0.8185630322216495
+y_any,leave-one-model-out: test MuRIL,0.7871329302554133,0.6910725540256161
+y_any,leave-one-model-out: test XLM-R,0.8020317557519026,0.7753433645350363
+y_any,cross-language: hinglish -> tamil,0.7052715561934426,0.8051001419182496
+y_any,cross-language: tamil -> hinglish,0.6696289404429786,0.5653946231519026
